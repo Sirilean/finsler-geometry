@@ -1,8 +1,11 @@
-53f5d13ed418582a2b0922386063cf648eb46d2b97b9d3511bcc1c6583622a44  ./README.md
+cbace9178416c6699666e7b5f38cc336ca285701d9eacbcb15fbd0b72822994f  ./README.md
 5e18cce65865e6cb5ad73c1286b14ca1b3358c0b96312311060eb40d6c9f82b8  ./closed-high-dimensional/arxiv-2611.35968v1.pdf
 5e76934e020df5800e47bfd26d506fb33d5131f5f3f71e5317fbae6eaf0cabf0  ./closed-high-dimensional/formalization/BUILD.md
 428746f0b32ac381b48430d971c06af51a47a4b99ccb331329455ad12f424759  ./closed-high-dimensional/formalization/NativeClosedTheorem.lean
 f38490a74a9af5e6f97ba2816e1edca1d798ea61d02e8fadcadaea629a3993ed  ./closed-high-dimensional/lean-source.zip
+a4ec35e1b1b84ce426bb384737695c619bd6ad81f9951eb1dbbf1b92a76a46ee  ./closed-high-dimensional/working-revision-2026-12-04/README.md
+a576d92343e04cfc490bbf5ce5ac90bae21676f25ae005557b565d1dfaf0235d  ./closed-high-dimensional/working-revision-2026-12-04/manuscript.pdf
+73ec787aeaa92e565b6e0da86445e19cda439dfde6e724b29d1ccd58b9275040  ./closed-high-dimensional/working-revision-2026-12-04/manuscript.tex
 68c3d31d5ee5bef5b2a0a5f54124296005199867295834c6b3f53c9dc727d85b  ./compact-2d/formalization/BUILD.md
 00bf9feace39e0ffffaa798ca87c4a00197df81c1727a788c7708b037c2581d5  ./compact-2d/formalization/NativeSeedPureClosedActual.lean
 6b76550dc12b46d160b8f66c01c6960ba2442165d515f9e0e36858132d24a70c  ./compact-2d/latex-source.zip
@@ -13,3 +16,6 @@ a1935f56246297ea214ff468874d87a0690f5251762ada83a8559a15e0779330  ./open-high-di
 be615630fd1e6e05786474951e97b1424380345965c272ffd41d965f7ca0a12e  ./open-high-dimensional/formalization/BUILD.md
 9796b38f5374d9ecc1762814b0425928c2e948c4be469f9815f81f22d0dafa29  ./open-high-dimensional/formalization/NativeOriginalNonclosedGlobalAtlas.lean
 c61a9ac3186f9f6cfd9473ac9c7ba11ee401de1840c3c71b51992fe8b74502e7  ./open-high-dimensional/lean-source.zip
+863e9dfa3a91e3e7bfa69992ed4bb428481545df944adf6287d937cfdc9d42cb  ./open-high-dimensional/working-revision-2026-12-04/README.md
+0fe426ea169351442f92d912411be6e82e268c15d26a1a80e9ca786316190dfc  ./open-high-dimensional/working-revision-2026-12-04/manuscript.pdf
+4f17a07086f8b9f1fdb095b010bdd31381700656ee7dbd46b5e0d2709773464c  ./open-high-dimensional/working-revision-2026-12-04/manuscript.tex
