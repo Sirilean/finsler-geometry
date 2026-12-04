@@ -1,4 +1,4 @@
-cbace9178416c6699666e7b5f38cc336ca285701d9eacbcb15fbd0b72822994f  ./README.md
+3c45e5cf42d1dcb2daa7407ee38db1633598b4adfaac5cf6208d7723c6ef9ed4  ./README.md
 5e18cce65865e6cb5ad73c1286b14ca1b3358c0b96312311060eb40d6c9f82b8  ./closed-high-dimensional/arxiv-2611.35968v1.pdf
 5e76934e020df5800e47bfd26d506fb33d5131f5f3f71e5317fbae6eaf0cabf0  ./closed-high-dimensional/formalization/BUILD.md
 428746f0b32ac381b48430d971c06af51a47a4b99ccb331329455ad12f424759  ./closed-high-dimensional/formalization/NativeClosedTheorem.lean
@@ -11,7 +11,6 @@ a576d92343e04cfc490bbf5ce5ac90bae21676f25ae005557b565d1dfaf0235d  ./closed-high-
 6b76550dc12b46d160b8f66c01c6960ba2442165d515f9e0e36858132d24a70c  ./compact-2d/latex-source.zip
 79bcd7ac2b699d6c6e34beb54bee9500e0cf58cef328a0da467578c1e8c2ffe1  ./compact-2d/lean-source.zip
 00ef2720192a827b8405aad972547544eb8c10e620491e9b0f3723dfdd14560d  ./compact-2d/manuscript.pdf
-61ffd8b90164f65c49d83ec5eb31ac529ea049d3e68aec044fb210f1051aa3f2  ./noncompact-3d/2026-12-04-central-section-and-fold.md
 a1935f56246297ea214ff468874d87a0690f5251762ada83a8559a15e0779330  ./open-high-dimensional/arxiv-2612.05320v1.pdf
 be615630fd1e6e05786474951e97b1424380345965c272ffd41d965f7ca0a12e  ./open-high-dimensional/formalization/BUILD.md
 9796b38f5374d9ecc1762814b0425928c2e948c4be469f9815f81f22d0dafa29  ./open-high-dimensional/formalization/NativeOriginalNonclosedGlobalAtlas.lean
