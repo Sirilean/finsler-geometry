@@ -61,12 +61,6 @@
 \begin{document}
 \maketitle
 
-\begin{center}
-\small\textbf{Working revision of arXiv:2612.05320v1 (December 2026; language revised).}\\
-Temporary archival copy only. This draft is not a replacement on arXiv or a journal submission.
-\end{center}
-
-
 \begin{abstract}
 We prove that every regular, smooth, strongly convex Landsberg metric on an open manifold of dimension at least four is Berwald. We distinguish two cases according to whether the identity component of the intrinsic isometry group of the indicatrix acts transitively. In the transitive case, an indicatrix over the non-Berwald region has unit angular curvature. Linearity of the nonlinear curvature fields and a continuation argument yield a contradiction. In the nontransitive case, polar comparisons show that the canonical nonlinear curvature vanishes on the non-Berwald region. The resulting horizontal product has constant angular curvature on each full-insertion component. To exclude curvature one, we extend the component to an entire indicatrix of curvature one. For other curvature values, we use the augmented Cartan algebra, two local contractions and reconstruction at protected spectral endpoints. Compactness is used on individual indicatrices and in local estimates, not on the base manifold.
 \end{abstract}
@@ -304,7 +298,7 @@ Only the starting fibre has been assumed to have deficient maximal rank. No rank
 If $C_x$ vanishes identically on an entire fibre, then its actual Berwald tensor $B_x$ vanishes identically.
 \end{lemma}
 \begin{proof}
-At each point of that fibre the variation argument in the preceding proof makes every $B_{uv}$ commute. If $B_x$ were nonzero, Lemma~\ref{lem:fullinsertion} would give a nonempty full-rank set, and Proposition~\ref{prop:LLsmooth} would give a point in it with scalar self-adjoint common commutant. A commuting family of self-adjoint operators in dimension $m\ge3$ has a common orthonormal eigenbasis and therefore a nontrivial commuting orthogonal projection. This is a contradiction.
+At each point of that fibre the variation argument in the preceding proof shows that the operators $B_{uv}$ commute. If $B_x$ were nonzero, Lemma~\ref{lem:fullinsertion} would give a nonempty full-rank set. By Proposition~\ref{prop:LLsmooth}, at some point of that set the only self-adjoint maps commuting with every $B_{uv}$ would be scalar multiples of the identity. A commuting family of self-adjoint operators in dimension $m\ge3$ has a common orthonormal eigenbasis and therefore a nontrivial commuting orthogonal projection. This is a contradiction.
 \end{proof}
 
 \begin{lemma}[Scalar projection]\label{lem:scalar-projection}
@@ -540,9 +534,9 @@ Let $\mathcal U$ be a nonempty connected component of $\mathcal F$, and assume
 \[
  R^h=R_0\qquad\text{throughout }\mathcal U.
 \]
-The aim is to exclude such a component. No constant-curvature assertion is assumed outside $\mathcal U$, and in particular the whole indicatrix need not initially be round. The component hypothesis will be used at a finite endpoint: once the actual Berwald insertion rank is restored there, the incoming path and its endpoint lie in the same component of $\mathcal F$, hence in $\mathcal U$.
+To rule out $\mathcal U$, we first recover full Berwald insertion rank at a finite endpoint of an incoming path. The path and endpoint then lie in the same component of $\mathcal F$, so the unit-curvature identity holds there.
 
-Relative generic irreducibility from Proposition~\ref{prop:LLsmooth}\textup{(ii)} is used on fixed-fibre full-insertion patches, first in the Cartan rank argument and again to obtain the complete edge graph in Lemma~\ref{rd:dense-configuration}. Proposition~\ref{prop:scalar-component} is available in the common conditional preliminaries, but its curvature-isotropy and scalar-constancy conclusions are not needed in this continuation proof. In each application, the required unit-curvature identity on the selected component will already have been established.
+We apply the relative generic irreducibility of Proposition~\ref{prop:LLsmooth}\textup{(ii)} on fixed-fibre full-insertion patches: first to establish full Cartan rank and then to obtain the complete edge graph in Lemma~\ref{rd:dense-configuration}.
 
 \begin{definition}\label{rd:axes}
 On a set where $R^h=R_0$, the endomorphisms $C_X$ are commuting and self-adjoint. Orthonormal vectors $e_1,\ldots,e_r$ are called pure axes if
@@ -889,7 +883,15 @@ The cone connection satisfies $\mathcal D^{\mathrm{cone}}_Xy=X$ and
 \[
  \mathcal D^{\mathrm{cone}}_XW=\mathcal D^h_XW-h(X,W)y
 \]
-for angular $W$. Differentiate~\eqref{rd:M-star}. Its purely angular terms cancel by~\eqref{rd:concircular}; its one-radial terms cancel by the displayed equation for $\mathcal D^h w'$; its two-radial terms cancel by the equation for $d$. Thus $M^*$ is parallel with respect to $\mathcal D^{\mathrm{cone}}$. Finally $\nabla^g$ and $C^\sharp$ are smooth on the full slit, so the connection is defined smoothly beyond the open set where the identity was proved.
+for angular $W$. Differentiating~\eqref{rd:M-star} and grouping terms by the number of radial factors gives
+\begin{align*}
+ \mathcal D^{\mathrm{cone}}_XM^*
+ &=\big(\mathcal D^h_XK^*-X\odot w'\big)\\
+ &\quad+y\odot\big(dX-\mathcal D^h_Xw'-K^*h(X,\cdot)\big)\\
+ &\quad+\big(Xd+2h(X,w')\big)y\otimes y=0.
+\end{align*}
+The first line vanishes by~\eqref{rd:concircular}, and the next two
+by the equations for $\mathcal D^h_Xw'$ and $Xd$, respectively. Finally $\nabla^g$ and $C^\sharp$ are smooth on the full slit, so the connection is defined smoothly beyond the open set where the identity was proved.
 \end{proof}
 
 The quantities $u,z,b,\ell_i$ and $M^*$ have invariant descriptions on the open set where the $\alpha$ graph is connected. To continue them there, choose a spanning tree with nonzero edges and integrate the tree quotients $(\rho_i-\rho_j)/\alpha_{ij}$ to obtain the normalized $\tau_i$. On the dense set of Lemma~\ref{rd:dense-configuration} this agrees with~\eqref{rd:tau}; therefore any two tree choices agree on their overlaps by continuity. Recover $b,\ell_i$ by the actual derivatives above, and $d$ by a trace in the proof of Lemma~\ref{rd:parallel-tensor}. All identities persist on this larger open set by density. Sign changes or permutations of pure axes leave the tensors unchanged.
@@ -975,8 +977,8 @@ Let
  \mathcal V=\{x\in\mathcal O:R_x\not\equiv0\}.
 \]
 Nonvanishing on a fibre means nonvanishing at some nonzero reference
-vector. Both sets are open. The nontransitive fibrewise curvature
-theorem of~\cite[Theorem~5.1]{LiClosed}, gives
+vector. Both sets are open. By~\cite[Theorem~5.1]{LiClosed}, the nonlinear
+curvature fields are linear in the original fibre coordinates:
 \begin{equation}\label{cx:linear-curvature}
  R_x(u,v)(y)=A_x(u,v)y
  \qquad(x\in U,\ y\in T_xM\setminus0).
@@ -1676,11 +1678,16 @@ $R^g(X,Y)=-[C_X,C_Y]$.  Consequently
 \begin{equation}\label{nu:gauss}
  [C_X,C_Y]=(1-\kappa)R_0(X,Y)=-L^{-1}R_0(X,Y).
 \end{equation}
-Substitution of \eqref{nu:product} shows that the angular part of the
-associator $(X*Y)*Z-X*(Y*Z)$ is precisely the left side of
-\eqref{nu:gauss} plus $L^{-1}R_0(X,Y)Z$, after interchanging $X,Z$
-if necessary; its $e$ component is zero by symmetry of $C$.
-Associators with a unit entry vanish.  This proves associativity.
+For $X,Y,Z\in W$, substitution of \eqref{nu:product} gives
+\begin{align*}
+ \big((X*Y)*Z-X*(Y*Z)\big)_W
+ &=C_ZC_XY-C_XC_ZY
+   +L^{-1}\big(h(X,Y)Z-h(Y,Z)X\big)\\
+ &=\big([C_Z,C_X]+L^{-1}R_0(Z,X)\big)Y=0
+\end{align*}
+by \eqref{nu:gauss}. The coefficient of $e$ is
+$L^{-1}(C(X,Y,Z)-C(Y,Z,X))=0$ by symmetry.
+Associators with a unit entry vanish.
 
 If $L>0$, every multiplication operator $\mathcal L_U(V)=U*V$ is
 self-adjoint for a positive definite metric.  Associativity makes these
@@ -1695,7 +1702,7 @@ Every common eigenspace is thus a real one-dimensional ideal.  This
 proves the last assertion and excludes nilpotent factors.
 \end{proof}
 
-For clarity, a finite-dimensional commutative real algebra is called
+A finite-dimensional commutative real algebra is called
 \emph{semisimple} here if it is a finite product of real and complex fields.
 In the Lorentzian case a semisimple algebra with invariant nondegenerate
 pairing has either $n$ real one-dimensional ideals, exactly one negative,
@@ -1706,8 +1713,8 @@ indices, and each negative real factor contributes one negative index.
 
 On a semisimple open subset choose smooth primitive lines after complexifying
 if necessary.  A separating multiplication operator produces their smooth
-projectors.  Choose vectors orthonormal with respect to the bilinear form $f_i$ and nonzero functions
-$a_i$ so that
+projectors. Choose generators $f_i$ of the primitive lines that are
+orthonormal for the augmented pairing, and nonzero functions $a_i$, so that
 \begin{equation}\label{nu:frame}
  \ip{f_i}{f_j}=\delta_{ij},\quad
  f_i*f_j=0\ (i\ne j),\quad f_i*f_i=a_i^{-1}f_i,
@@ -1762,7 +1769,7 @@ $i\ne j$, such that
  \qquad
  T=-\sum_{i<j}q_iq_j\beta_{ij}(\mu_i-\mu_j)^4.
 \end{equation}
-For $D=H,V$ and respectively $s=\alpha,\beta$, if
+For $(D,s)=(H,\alpha)$ or $(V,\beta)$, if
 $\omega_{ij}(D)=\ip{f_i}{\nabla_Df_j}$, then
 \begin{equation}\label{nu:rotation}
  \omega_{ij}(D_X)=s_{ij}(a_iX_j-a_jX_i),\qquad
@@ -1799,7 +1806,8 @@ and the radial identities
 Extend $B,T$ by zero on insertion of $e$.  Differentiation of a
 diagonal augmented cubic, followed by the symmetry of the derivative
 quartic, shows that a component with three distinct primitive labels
-vanishes.  On two labels, unit-nullity gives, for example,
+vanishes. For components supported on two distinct labels, vanishing upon
+insertion of the unit gives
 \[
  B_{iiij}=(a_j/a_i)\alpha_{ij},\quad B_{iijj}=-\alpha_{ij},
  \quad B_{ijjj}=(a_i/a_j)\alpha_{ij}.
@@ -1810,8 +1818,7 @@ cubic derivative at $(f_i,f_i,f_j)$ equals $-a_i^{-1}\omega_{ij}$;
 this proves \eqref{nu:rotation}.  Differentiating $e=\sum a_if_i$
 gives the second equation there.
 
-For completeness, the scalar brackets used in the curvature computation
-are, for $k\ne i$,
+The scalar brackets used in the curvature computation are, for $k\ne i$,
 \begin{align}
  [H_k,V_i]={}&a_k(\beta_{ik}-L^{-1})H_i
        -a_i\alpha_{ik}V_k-a_iH_k/L-a_ia_kH_\circ/L,\notag\\
@@ -1831,16 +1838,38 @@ Now evaluate the $(i,j)$ entry of
   +[\omega(D_k),\omega(\widetilde D_i)]
   -\omega([D_k,\widetilde D_i]).
 \]
-For the four choices $HH,HV,VH,VV$ the curvature entries are
-$0,0,0,\kappa a_ja_k/L$.  The bracket entries contain, respectively,
+For distinct $i,j,k$, let $s$ and $t$ be the coefficients associated
+with $D$ and $\widetilde D$, respectively. Since
+$\ip{E_k}{f_\ell}=\delta_{k\ell}-a_ka_\ell/L$, \eqref{nu:rotation} gives
+$\omega_{ij}(D_k)=s_{ij}(a_i\delta_{jk}-a_j\delta_{ik})$.
+Consequently the derivative and matrix-commutator terms are
+\begin{align*}
+ \big(D_k\omega(\widetilde D_i)-\widetilde D_i\omega(D_k)\big)_{ij}
+   &=-a_j D_k t_{ij}+a_ja_k s_{jk}t_{ij},\\
+ [\omega(D_k),\omega(\widetilde D_i)]_{ij}
+   &=-a_ja_k s_{jk}t_{ik}.
+\end{align*}
+Using \eqref{nu:scalar-brackets}, the remaining entries, divided by
+$a_ja_k$, are
 \[
- -a_ja_k\big(\alpha_{ik}\alpha_{ij},
- (\beta_{ik}-L^{-1})\alpha_{ij},
- \alpha_{ik}\beta_{ij}+\alpha_{ij}/L,
- \beta_{ik}\beta_{ij}\big).
+ \begin{array}{c|cc}
+ (D,\widetilde D) &
+   -\omega_{ij}([D_k,\widetilde D_i])/(a_ja_k) &
+    R^\omega(D_k,\widetilde D_i)_{ij}/(a_ja_k)\\ \hline
+ (H,H) & \alpha_{ik}\alpha_{ij} & 0\\
+ (H,V) & (\beta_{ik}-L^{-1})\alpha_{ij} & 0\\
+ (V,H) & \alpha_{ik}\beta_{ij}+\alpha_{ij}/L & 0\\
+ (V,V) & \beta_{ik}\beta_{ij} & \kappa/L
+ \end{array}
 \]
-The derivative entry and matrix-commutator entry cancel the remaining
-two products and yield \eqref{nu:four-rows} after division by $a_j$.
+For instance, the $HH$ row reads
+\[
+ 0=-a_jH_k\alpha_{ij}
+   +a_ja_k\big(\alpha_{jk}\alpha_{ij}-\alpha_{jk}\alpha_{ik}
+              +\alpha_{ik}\alpha_{ij}\big).
+\]
+Dividing by $a_j$ gives the first equation of \eqref{nu:four-rows};
+the other three rows give the remaining equations in the same way.
 For the same-axis mixed row one obtains
 $H_i\beta_{ij}-V_i\alpha_{ij}
 =(a_i^{-1}-2a_i/L)\alpha_{ij}$.
@@ -2190,8 +2219,8 @@ $\zeta\ne0$.
 \end{lemma}
 
 \begin{proof}
-We include the intermediate identities because the radial term in
-the mixed bracket is essential.  For fixed $i\ne j$, apply
+The radial term in the mixed bracket enters the coefficient comparison
+below. For fixed $i\ne j$, apply
 \eqref{nu:scalar-brackets} to two distinct complementary times and
 use \eqref{nu:all-times}.  Comparing their affine coefficients gives
 \begin{align}
@@ -2764,7 +2793,6 @@ $\mathcal L_X$.  Unit cyclicity gives
 Continuity of the curvature gives the same $\kappa$ at the
 endpoint, so Gauss gives associativity there.
 Equation \eqref{nu:membership} passes to the limit.
-This argument does not assume that $M$ extends beyond the endpoint.
 
 In the first protected case the isolated simple real root has
 a rank-one real Riesz projector at the endpoint.
