@@ -54,21 +54,21 @@
 \newcommand{\ad}{\operatorname{ad}}
 
 
-\hypersetup{pdftitle={The Landsberg-Berwald problem on open manifolds},pdfauthor={Zhuoqi Li, Jianyu Mao, Linfeng Zhou}}
-\title{The Landsberg-Berwald problem\\on open manifolds}
+\hypersetup{pdftitle={The Landsberg--Berwald problem on open manifolds},pdfauthor={Zhuoqi Li, Jianyu Mao, Linfeng Zhou}}
+\title{The Landsberg--Berwald problem\\on open manifolds}
 \author{Zhuoqi Li \and Jianyu Mao \and Linfeng Zhou}
 \date{}
 \begin{document}
 \maketitle
 
 \begin{center}
-\small\textbf{Working revision of arXiv:2612.05320v1 (4 December 2026).}\\
+\small\textbf{Working revision of arXiv:2612.05320v1 (December 2026; language revised).}\\
 Temporary archival copy only. This draft is not a replacement on arXiv or a journal submission.
 \end{center}
 
 
 \begin{abstract}
-We prove smooth Landsberg--Berwald rigidity in dimension at least four by separating the transitive and nontransitive actions of the connected intrinsic isometry group of the indicatrix. Landsberg parallel translation preserves this distinction on each connected base component. The fibrewise theorems established in the closed case are used directly. In the transitive case, a potentially non-Berwald fibre has unit angular curvature; linear curvature symmetries and a unit-curvature continuation argument give the contradiction. In the nontransitive case, polar comparisons for the linear curvature group first make the canonical nonlinear curvature vanish on the non-Berwald region. The resulting horizontal product has full-insertion components of constant angular curvature. Unit curvature is excluded by continuation to a homogeneous whole indicatrix, while the other values are excluded by the augmented Cartan algebra, two local contractions and reconstruction at protected spectral endpoints. All terminal compactness arguments take place on an individual indicatrix.
+We prove that every regular, smooth, strongly convex Landsberg metric on an open manifold of dimension at least four is Berwald. We distinguish two cases according to whether the identity component of the intrinsic isometry group of the indicatrix acts transitively. In the transitive case, an indicatrix over the non-Berwald region has unit angular curvature. Linearity of the nonlinear curvature fields and a continuation argument yield a contradiction. In the nontransitive case, polar comparisons show that the canonical nonlinear curvature vanishes on the non-Berwald region. The resulting horizontal product has constant angular curvature on each full-insertion component. To exclude curvature one, we extend the component to an entire indicatrix of curvature one. For other curvature values, we use the augmented Cartan algebra, two local contractions and reconstruction at protected spectral endpoints. Compactness is used on individual indicatrices and in local estimates, not on the base manifold.
 \end{abstract}
 \noindent\textbf{Keywords.} Finsler metric; Landsberg metric; Berwald curvature; open manifold; indicatrix; Hessian metric; rigidity.
 
@@ -77,9 +77,9 @@ We prove smooth Landsberg--Berwald rigidity in dimension at least four by separa
 \clearpage
 \section{Introduction}\label{sec:introduction}
 
-An \emph{open manifold} means a smooth noncompact manifold without boundary. The Landsberg--Berwald problem asks whether a regular Landsberg metric must be Berwald. Here regularity requires continuity on $TM$, positivity and smoothness on $T^\circ M=TM\setminus0$, positive homogeneity, and a positive-definite fundamental tensor on every nonzero direction. We use the conventions of~\cite{BCS} and of the closed-case article~\cite{LiClosed}.
+In this paper, an \emph{open manifold} is a smooth noncompact manifold without boundary. The Landsberg--Berwald problem asks whether a regular Landsberg metric must be Berwald. Here regularity requires continuity on $TM$, positivity and smoothness on $T^\circ M=TM\setminus0$, positive homogeneity, and a positive-definite fundamental tensor at every nonzero tangent vector. We use the conventions of~\cite{BCS} and of the closed-case article~\cite{LiClosed}.
 
-For a Landsberg metric, the fibre differential of canonical nonlinear parallel translation preserves the fundamental tensor. Thus parallel translation identifies the entire indicatrices as Riemannian manifolds. The Berwald condition requires the translation itself to be linear in the original tangent spaces. The distinction is relevant because an intrinsic isometry of an indicatrix need not preserve its original affine derivative.
+For a Landsberg metric, the fibre differential of canonical nonlinear parallel translation preserves the fundamental tensor. Thus parallel translation identifies the indicatrices with one another as Riemannian manifolds. The Berwald condition requires the translation itself to be linear in the original tangent spaces. The distinction is relevant because an intrinsic isometry of an indicatrix need not preserve its original affine derivative.
 
 Write $(\Sigma_x,h_x)$ for the indicatrix and its angular metric, and set
 \[
@@ -106,11 +106,11 @@ The new argument begins on the open base set
 \[
  \mathcal O=\{x\in M:B_x\not\equiv0\}.
 \]
-Actual horizontal variation gives $\nabla^H C=B$. Together with the smooth deficient-rank theorem, this forces a full angular insertion point on every fibre over $\mathcal O$. It also gives the fixed-fibre implication $C_x\equiv0\Rightarrow B_x\equiv0$ and a scalar-projection criterion for the spray. These deductions use genuine canonical transport along short paths and require no flatness assumption.
+Horizontal variation gives $\nabla^H C=B$. Together with the smooth deficient-rank theorem, this forces a full angular insertion point on every fibre over $\mathcal O$. It also gives the fixed-fibre implication $C_x\equiv0\Rightarrow B_x\equiv0$ and a scalar-projection criterion for the spray. These deductions use genuine canonical transport along short paths and require no flatness assumption.
 
-In \emph{Case I}, $K_x$ is transitive. On $\mathcal O$ the entire angular metric has sectional curvature one, so the fibre Hessian cone is flat. A nonzero linear canonical curvature tensor would provide linear norm symmetries of this cone; the corresponding round-cone proposition makes the energy quadratic, contradicting the fixed-fibre implication above. Thus the canonical nonlinear curvature vanishes on $\mathcal O$. Its commuting horizontal flows give a canonical product, and the unit-curvature continuation theorem excludes the remaining full-insertion component. Case I uses no nonunit angular-curvature argument.
+In \emph{Case I}, $K_x$ is transitive. On $\mathcal O$ the entire angular metric has sectional curvature one, so the fibre Hessian cone is flat. A nonzero linear canonical curvature tensor would provide linear norm symmetries of this cone; the corresponding round-cone proposition makes the energy quadratic, contradicting the fixed-fibre implication above. Thus the canonical nonlinear curvature vanishes on $\mathcal O$. Its commuting horizontal flows give a canonical product, and the unit-curvature continuation theorem excludes the remaining full-insertion component.
 
-The unit-curvature theorem is stated independently of the isometry type. On an entire connected component of the full-insertion locus with angular curvature one, an integrated coefficient calculation produces a parallel tensor for $\nabla^g-C^\sharp/2$. This tensor controls Cartan rank at a finite endpoint; a separate contraction restores Berwald insertion rank. Disconnected coefficient graphs are handled by choosing one fixed base point along each angular ray. Uniform bounds then give a whole indicatrix of curvature one and full Cartan rank. Its Cartan trace vanishes at an extremum of a determinant potential, giving the required contradiction.
+The unit-curvature theorem is stated independently of the isometry type. On a connected component of the full-insertion locus with angular curvature one, an integrated coefficient calculation produces a parallel tensor for $\nabla^g-C^\sharp/2$. This tensor controls Cartan rank at a finite endpoint; a separate contraction restores Berwald insertion rank. Disconnected coefficient graphs are handled by choosing one fixed base point along each angular ray. Uniform bounds then give a whole indicatrix of curvature one and full Cartan rank. Its Cartan trace vanishes at an extremum of a determinant potential, giving the required contradiction.
 
 In \emph{Case II}, $K_x$ is nontransitive. After curvature linearity, smooth decomposition of the linear curvature group, averaged comparisons and polar-section geometry exclude nonzero canonical curvature on $\mathcal O$. Only at this stage do the canonical horizontal fields become commuting product derivatives. The local flat-rigidity argument now applies: on each full-insertion component the common angular metric has constant sectional curvature \(\kappa\). Theorem~\ref{rd:exclusion} excludes \(\kappa=1\). The remaining values are treated by the nonunit-curvature argument below.
 
@@ -120,17 +120,15 @@ For the nonunit values, the augmented Cartan algebra and two evaluations of the 
 \]
 on a semisimple local configuration. Positive nonunit curvature is therefore excluded locally, independently of the signature of the augmented form. For curvature below one, an everywhere nonsemisimple component is first ruled out. Protected spectral endpoints then admit reconstruction from the actual Cartan and Berwald tensors; spectral-gap extrema, an indicatrix divergence integral and compact phase levels exclude the remaining negative-curvature configurations.
 
-The two cases use curvature in different senses. The tensor $R$ denotes canonical nonlinear curvature over the base. The tensors $R^g$ and $R^h$ denote curvature of the fibre Hessian metric and its indicatrix metric. The constant $\kappa$ always refers to $R^h$; on unit angular directions $R^g=R^h-R_0$. In particular, vanishing $R$ does not assert Hessian flatness. It makes a canonical horizontal product available, whereas an arbitrary isometric trivialization of the indicatrices is available already from the Landsberg condition.
+The two cases use curvature in different senses. The tensor $R$ denotes canonical nonlinear curvature over the base. The tensors $R^g$ and $R^h$ denote curvature of the fibre Hessian metric and its indicatrix metric. The constant $\kappa$ always refers to $R^h$; on unit angular directions $R^g=R^h-R_0$. In particular, the vanishing of $R$ does not assert Hessian flatness. It makes a canonical horizontal product available, whereas an arbitrary isometric trivialization of the indicatrices is available already from the Landsberg condition.
 
-On a closed base, curvature linearity is followed by compact $R$-quadratic Landsberg rigidity~\cite{Crampin2011,Crampin2024}. On an open base that boundedness step is replaced by canonical curvature vanishing on $\mathcal O$ and continuation on one compact indicatrix. Whole-slit regularity supplies complete indicatrices and smooth limits. The restriction $m=n-1\ge3$ enters Schur's lemma and the rank and parameter counts. 
+On a closed base, curvature linearity is followed by compact $R$-quadratic Landsberg rigidity~\cite{Crampin2011,Crampin2024}. On an open base that boundedness step is replaced by canonical curvature vanishing on $\mathcal O$ and continuation on one compact indicatrix. Whole-slit regularity supplies complete indicatrices and smooth limits. The restriction $m=n-1\ge3$ enters Schur's lemma and the rank and parameter counts.
 
 \section*{Acknowledgement}
 \addcontentsline{toc}{section}{Acknowledgement}
 The authors gratefully acknowledge the support of the Fundamental and Interdisciplinary Disciplines Breakthrough Plan of the Ministry of Education of China (JYB2025XDXM112).
 
 The authors used AI tools to assist in exploring proof strategies and checking calculations. The authors are solely responsible for verifying all arguments and calculations and for the final content.
-
-
 
 
 \section{Conventions and fibrewise results from the closed case}\label{sec:preliminaries}
@@ -141,13 +139,13 @@ We use the conventions of~\cite{LiClosed}. Write $T^\circ M=TM\setminus0$ and, i
  g_{ij}=\partial_{y^i}\partial_{y^j}E,\qquad
  C_{ijk}=\tfrac12\partial_{y^k}g_{ij}.
 \end{equation}
-Regularity means that $F$ is continuous on $TM$, positive and smooth on $T^\circ M$, positively one-homogeneous, and has positive-definite $g$. Indices $i,j,k,l,m,p,q$ denote tensor components; $u,v,w$ denote fixed vectors. On one fibre $V=T_xM$, $D$ is its original flat affine derivative. The operator $C_u$ is determined by $g(C_uv,w)=C(u,v,w)$.
+Regularity means that $F$ is continuous on $TM$, positive and smooth on $T^\circ M$, positively one-homogeneous, and has a positive-definite fundamental tensor $g$. Indices $i,j,k,l,m,p,q$ denote tensor components; $u,v,w$ denote fixed vectors. On one fibre $V=T_xM$, $D$ is its original flat affine derivative. The operator $C_u$ is determined by $g(C_uv,w)=C(u,v,w)$.
 
 The indicatrix and its angular metric are
 \[
  \Sigma_x=\{F(x,y)=1\},\qquad h_x=g|_{T\Sigma_x},\qquad m=n-1.
 \]
-Positive homogeneity gives $g_y(y,\cdot)=p_y$ and $C_y(y,\cdot,\cdot)=0$. Radial normalization identifies $\Sigma_x$ with $S^{n-1}$; in particular it is compact independently of the base. With $r=F$ one has
+Positive homogeneity gives $g_y(y,\cdot)=p_y$ and $C_y(y,\cdot,\cdot)=0$. Radial normalization identifies $\Sigma_x$ with $S^{n-1}$; in particular, each indicatrix is compact even when the base is noncompact. With $r=F$ one has
 \begin{equation}\label{eq:cone}
  g=dr^2+r^2h,\qquad
  R^g(u,v)=-[C_u,C_v],\qquad
@@ -182,7 +180,7 @@ The metric is Berwald when $B^m{}_{ijk}=0$, equivalently when the spray is quadr
 The canonical connection is conservative, $\delta_iE=0$.
 The parameters $u,v$ are held fixed when differentiating the resulting field.
 
-We invoke the following proved fibrewise statements without reproducing their proofs. The closedness of the base is not among their hypotheses.
+We use the following fibrewise results. They do not require the base to be closed.
 \begin{proposition}[Curvature fields and isometry actions, \cite{LiClosed}]\label{prop:cited-curvature}
 For a regular Landsberg metric, nonlinear parallel translation is an isometry between complete indicatrix metrics. The fields $R(u,v)$ are positively one-homogeneous, tangent to energy levels and Killing for $g$. They satisfy
 \begin{equation}\label{eq:VBianchi}
@@ -212,7 +210,7 @@ Let a nonzero smooth symmetric quartic on a whole Minkowski indicatrix satisfy~\
  S_vu=-(\nabla^{\mathrm c}_uv)^P.
 \]
 Then $S_v$ belongs to the centroid of $B|_P$ and has no real eigenvalue. Here centroid means that moving $S_v$ from one slot to any other leaves the quartic unchanged.
-\item On a nonempty full-rank open set, the points where the self-adjoint common commutant of the contractions $B_{uv}$ is $\R\Id$ form an open dense subset relative to that set, where $h(B_{uv}w,z)=B(u,v,w,z)$.
+\item On a nonempty full-rank open set, the points where the self-adjoint common commutant of the contractions $B_{uv}$ is $\R\Id$ form a relatively open dense subset of that set, where $h(B_{uv}w,z)=B(u,v,w,z)$.
 \item At any such point, angular compatibility implies $[C_X,C_Y]=sR_0(X,Y)$ for some real number $s$.
 \end{enumerate}
 \end{proposition}
@@ -233,14 +231,14 @@ The coefficients $A$ are smooth in $x$, by evaluation of $\partial_yR$ on a smoo
 
 \section{Horizontal variation and the full-rank set}\label{sec:fullrank}
 
-The following argument uses actual parallel translation of a Landsberg metric. It is not an assertion about an arbitrary quartic on a fixed Riemannian manifold. Write $N_u=D_yG(u)$ for a constant vector $u$ in a coordinate trivialization and $H_u=\partial_{x,u}-N_u\cdot\partial_y$. The connection on the pullback tangent bundle in the direction $H_u$ has matrix $D_yN_u$. Its induced derivative on covariant tensors is denoted by $\nabla^H_u$.
+The following argument uses parallel translation of a Landsberg metric. It is not an assertion about an arbitrary quartic on a fixed Riemannian manifold. Write $N_u=D_yG(u)$ for a constant vector $u$ in a coordinate trivialization and $H_u=\partial_{x,u}-N_u\cdot\partial_y$. The connection on the pullback tangent bundle in the direction $H_u$ has matrix $D_yN_u$. Its induced derivative on covariant tensors is denoted by $\nabla^H_u$.
 
 \begin{lemma}\label{lem:variation}
 For a regular Landsberg metric,
 \begin{equation}\label{eq:variation}
  (\nabla^H_u C)(v,w,z)=B(u,v,w,z).
 \end{equation}
-This identity holds before any assumption on the nonlinear curvature.
+This identity holds without any assumption on the nonlinear curvature.
 \end{lemma}
 \begin{proof}
 Horizontal metricity gives
@@ -279,7 +277,7 @@ Suppose that the positive maximal angular rank on a fixed fibre is $r<m$. Choose
 \]
 Equation~\eqref{eq:variation} gives $C^t=tB_u+o(t)$ there. Dividing by $t^2$ yields $[B_{uv},B_{uw}]=0$.
 
-Set $\mathcal T(u,v,w,z)=[B_{uv},B_{wz}]$. Polarization in the repeated argument gives antisymmetry in the first and third slots; symmetry of the contractions gives symmetry in the first two slots. Successive uses of these identities yield
+Set $\mathcal T(u,v,w,z)=[B_{uv},B_{wz}]$. Polarization in the repeated argument gives antisymmetry in the first and third slots; symmetry of the contractions gives symmetry in the first two slots. Successive applications of these identities yield
 \begin{align*}
  \mathcal T(u,v,w,z)&=-\mathcal T(v,w,u,z)=\mathcal T(u,w,v,z)\\
  &=\mathcal T(w,u,v,z)=-\mathcal T(v,u,w,z)\\
@@ -297,7 +295,7 @@ Let $S_v$ be the splitting operator of a nonzero radical vector. The centroid id
  =B(S_ve_i,e_j,e_j,e_j)
  =B(e_i,S_ve_j,e_j,e_j)=0.
 \]
-Hence $S_v$ is a real diagonal operator on the nonzero real space $P$. It has a real eigenvalue, contrary to Proposition~\ref{prop:LLsmooth}. Thus $r=m$.
+Hence $S_v$ is a real diagonal operator on the nonzero real vector space $P$. It has a real eigenvalue, contrary to Proposition~\ref{prop:LLsmooth}. Thus $r=m$.
 
 Only the starting fibre has been assumed to have deficient maximal rank. No rank condition has been transported to neighbouring fibres.
 \end{proof}
@@ -323,13 +321,12 @@ Indeed their \(g_y\)-orthogonal complement is the insertion radical of the fully
 The projective normal map \(y\mapsto[p_y]\) is a local diffeomorphism on the indicatrix. Its derivative sends \(v\in T_y\Sigma_x\) to \(g_y(v,\cdot)\) modulo \(p_y\). If this class is zero, evaluating \(g_y(v,\cdot)=\lambda p_y\) at \(y\) gives \(\lambda=0\), since \(p_y(y)=1\); hence \(v=0\). The dimensions then give the assertion. Any nonempty full-rank open patch therefore contains two points with different tangent hyperplanes; their hyperplanes together span \(V\). If \(q(G)\) is quadratic, \(q\) annihilates all the displayed third derivatives on the patch, hence both hyperplanes and all of \(V\). Lemma~\ref{lem:fullinsertion} supplies such a patch whenever \(B_x\ne0\), so the given nonzero \(q\) implies \(B_x=0\).
 \end{proof}
 
-The scalar projection lemma will be applied only after the required fixed covector has been constructed by the comparison argument.
 
 \begin{lemma}\label{lem:directional-quadratic}
 Let $f$ be smooth and positively two-homogeneous on $V\setminus0$. If $D_uf$ is a linear function for one fixed nonzero vector $u$, then $f$ is a quadratic polynomial.
 \end{lemma}
 \begin{proof}
-Choose coordinates $(s,z)$ with $u=\partial_s$. Integrating the linear function $\partial_sf$ gives $f(s,z)=Q(s,z)+\phi(z)$, where $Q$ is quadratic and $\phi$ is two-homogeneous. Smoothness near a point $(s_0,0)$ with $s_0\ne0$ makes $\phi$ smooth at the quotient origin. Its second-order Taylor expansion and homogeneity give $\phi(z)=\tfrac12D^2\phi(0)(z,z)$. Thus $f$ is quadratic. The argument uses regularity on the whole slit, including directions parallel to $u$.
+Choose coordinates $(s,z)$ with $u=\partial_s$. Integrating the linear function $\partial_sf$ gives $f(s,z)=Q(s,z)+\phi(z)$, where $Q$ is quadratic and $\phi$ is two-homogeneous. Smoothness near a point $(s_0,0)$ with $s_0\ne0$ makes $\phi$ smooth at the origin in the quotient coordinates. Its second-order Taylor expansion and homogeneity give $\phi(z)=\tfrac12D^2\phi(0)(z,z)$. Thus $f$ is quadratic. The argument uses regularity on the whole slit, including directions parallel to $u$.
 \end{proof}
 
 
@@ -351,14 +348,14 @@ Consequently $P_\gamma K_{\gamma(0)}P_\gamma^{-1}=K_{\gamma(1)}$, and the angula
 The horizontal equation preserves $F$. In finitely many linear frames along the compact path, comparison with an auxiliary Euclidean norm places all its unit indicatrices in compact annuli, uniformly separated from zero. Thus the pullback unit shell over $[0,1]$ is compact. The smooth horizontal ODE extends every unit initial vector to the whole path, on each smooth piece; the reverse path gives its inverse. This argument also gives smooth dependence on the initial direction. Horizontal metricity of a Landsberg metric shows that its fibre differential preserves $g$, and hence $h$. Conjugation by this entire-indicatrix isometry identifies the full isometry groups and their identity components, preserving their orbits. Any two points in a connected smooth manifold can be joined by such a path.
 \end{proof}
 
-Chosen smooth paths from a base point therefore already give local isometric trivializations with one fixed angular metric. Such a trivialization need not be a canonical horizontal product: its pulled-back horizontal fields have the form $H_i=\partial_{x^i}+X_i$, where $X_i$ are angular Killing fields. Vanishing nonlinear curvature on the entire slit over a base neighborhood is the additional condition that permits a local trivialization by commuting canonical horizontal flows, with these connection terms zero. Intrinsic constancy of the angular metric alone does not make the parallel maps linear in the original fibre coordinates.
+Choosing smooth paths from a base point thus gives local isometric trivializations with one fixed angular metric. Such a trivialization need not be a canonical horizontal product: its pulled-back horizontal fields have the form $H_i=\partial_{x^i}+X_i$, where $X_i$ are angular Killing fields. The vanishing of the nonlinear curvature on the entire slit over a base neighbourhood is the additional condition that permits a local trivialization by commuting canonical horizontal flows, with these connection terms zero. Intrinsic constancy of the angular metric alone does not make the parallel maps linear in the original fibre coordinates.
 
 
 \begin{lemma}\label{lem:common-product}
-Suppose $R=0$ on the whole slit tangent bundle above an open coordinate neighbourhood. After shrinking around any one base point, actual canonical parallel translation identifies all the entire indicatrices with one compact Riemannian manifold $(\Sigma,h)$, and its angular metric is independent of the base variable.
+Suppose $R=0$ on the whole slit tangent bundle above an open coordinate neighbourhood. After shrinking around any one base point, canonical parallel translation identifies the indicatrices with a single compact Riemannian manifold $(\Sigma,h)$, and its angular metric is independent of the base variable.
 \end{lemma}
 \begin{proof}
-The constant-coordinate horizontal fields commute because their bracket is the nonlinear curvature. Choose a smaller closed base box. The normalized Euclidean sphere over that box is compact and has energy bounded above and below away from zero. Conservativity confines every unit-energy horizontal solution to a compact subset of the slit over the box. Smooth ODE existence and its inverse therefore hold on the whole initial indicatrix for uniform short times.
+The constant-coordinate horizontal fields commute because their bracket is the nonlinear curvature. Choose a smaller closed base box. The normalized Euclidean sphere over that box is compact and has energy bounded above and bounded below by positive constants. Conservativity confines every unit-energy horizontal solution to a compact subset of the slit over the box. The horizontal ODE has a flow and an inverse on the initial indicatrix for a common short time.
 
 Compose the finitely many coordinate flows. Their commutation produces a horizontal map $(x,z)\mapsto(x,Y_x(z))$. For each $x$, its restriction to the initial indicatrix is injective and has invertible differential, since the reversed flows give a local inverse. Its image in the target indicatrix is open; it is closed by compactness. The target is connected, so the image is the entire target. Horizontal metricity proves $Y_x^*h_x=h$. Positive radial extension identifies the entire slit fibres. No geodesic completeness or compactness of the base has been used.
 \end{proof}
@@ -366,10 +363,10 @@ Compose the finitely many coordinate flows. Their commutation produces a horizon
 In such a product $D\times\Sigma$, denote the total full-rank open set by $\mathcal F$. A \emph{full-rank component} means a connected component of this actual open subset, not a component in a proposed extension of the local equations.
 
 \begin{proposition}\label{prop:scalar-component}
-The angular metric has constant sectional curvature $\kappa$ on each full-rank component of $\mathcal F$, with one constant for that component.
+The angular metric has constant sectional curvature on each full-rank component of $\mathcal F$.
 \end{proposition}
 \begin{proof}
-On each fixed-base full-rank open set, Proposition~\ref{prop:LLsmooth} gives an open dense subset of points with scalar common commutant. Angular compatibility and the pointwise conclusion give $R^h=\kappa R_0$ there. Define $\kappa=\operatorname{Scal}_h/(m(m-1))$ on the entire indicatrix. Continuity gives this identity at every full-rank point. Around any such point choose a product $D'\times U'\subset\mathcal F$. Schur's lemma applies on the connected $U'$ because $m\ge3$, and makes $\kappa$ constant angularly. The common metric is independent of $x$, so $\kappa$ is locally constant on $\mathcal F$, hence constant on each connected component.
+On each fixed-base full-rank open set, Proposition~\ref{prop:LLsmooth} gives an open dense subset of points with scalar common commutant. Angular compatibility and the pointwise conclusion give $R^h=\kappa R_0$ there. Define $\kappa=\operatorname{Scal}_h/(m(m-1))$ on the entire indicatrix. Continuity gives this identity at every full-rank point. Around any such point choose a product $D'\times U'\subset\mathcal F$. Schur's lemma applies on the connected $U'$ because $m\ge3$, and shows that $\kappa$ is constant on $U'$. The common metric is independent of $x$, so $\kappa$ is locally constant on $\mathcal F$, hence constant on each connected component.
 
 This argument does not extend the curvature identity across a rank-loss set. Density has only been used relative to the full-rank open set.
 \end{proof}
@@ -390,7 +387,7 @@ Its value and first angular differential can be prescribed at one point. Where $
 \]
 \end{lemma}
 \begin{proof}
-The local space-form realization follows by integrating the Gauss and orthonormal-frame equations on a simply connected patch. Its ambient derivative satisfies
+The local space-form realisation follows by integrating the Gauss and orthonormal-frame equations on a simply connected patch. Its ambient derivative satisfies
 \[
  \mathbb D_X\psi_*Y=\psi_*(\nablah_XY)-\kappa h(X,Y)\psi.
 \]
@@ -398,7 +395,7 @@ Applying an ambient linear functional gives the Hessian equation. The radial vec
 \end{proof}
 
 
-We also record a shared construction for linear curvature fields. On any base open where $R_x(u,v)(y)=A_x(u,v)y$ on each whole slit fibre, the coefficient tensor $A_x$ is smooth. Corollary~\ref{prop:all-linearity} gives this form on $\mathcal O$ in either isometry case. For a Minkowski norm on $V$, write
+We also record a shared construction for linear curvature fields. On any open subset of the base where $R_x(u,v)(y)=A_x(u,v)y$ on each whole slit fibre, the coefficient tensor $A_x$ is smooth. Corollary~\ref{prop:all-linearity} gives this form on $\mathcal O$ in either isometry case. For a Minkowski norm on $V$, write
 \[
  \mathcal L(F)=\{T\in\operatorname{GL}(V):F(Ty)=F(y)\}.
 \]
@@ -467,17 +464,17 @@ Thus, with $\sigma_i=\arctan s_i(0)$,
  s_i(t)=\tan(t+\sigma_i),\qquad
  c_i(t)=\frac{c_i(0)\cos\sigma_i}{\cos(t+\sigma_i)}.
 \]
-Before the first positive pole all $c_i$ remain finite and nonzero. At any earlier finite endpoint, parallel transport of the axes and continuity give rank at least $r$; maximality gives exact rank $r$ and a maximal-rank neighborhood. The null velocity also persists, so the same geodesic continues there. Consequently the geodesic remains in this set until the first pole, where some $c_i$ becomes unbounded. This contradicts boundedness of the smooth cubic on the compact angular unit frame bundle. Hence $r=m$.
+Before the first positive pole, all $c_i$ remain finite and nonzero. At any earlier finite endpoint, parallel transport of the axes and continuity give rank at least $r$; maximality gives exact rank $r$ and a maximal-rank neighbourhood. The null velocity also persists, so the same geodesic continues there. Consequently the geodesic remains in this set until the first pole, where some $c_i$ becomes unbounded. This contradicts boundedness of the smooth cubic on the compact angular unit frame bundle. Hence $r=m$.
 
 On a full-rank chart the weighted one-forms $\omega_i=c_i\theta_i$ form a closed coframe. For example, Codazzi gives
 \[
  E_jc_i=c_i h(\nabla^h_{E_i}E_i,E_j)\quad (j\ne i),
 \]
-which is $d\omega_i(E_j,E_i)=0$. Interchanging the derivative slots in $(\nabla^h_{E_j}C)(E_k,E_i,E_i)$ proves the remaining pairs. A linear norm isometry preserves $C$ as well as $h$. Its connected local flow fixes each active cubic line, and preserves $\omega_i$; reversing an axis changes both $c_i$ and $\theta_i$ by a sign. If $X$ is any such infinitesimal symmetry, Cartan's formula gives
+which is $d\omega_i(E_j,E_i)=0$. Interchanging the derivative slots in $(\nabla^h_{E_j}C)(E_k,E_i,E_i)$ proves the remaining pairs. A linear norm isometry preserves $C$ as well as $h$. Its connected local flow fixes each active cubic line and preserves $\omega_i$; reversing an axis changes both $c_i$ and $\theta_i$ by a sign. If $X$ is any such infinitesimal symmetry, Cartan's formula gives
 \[
  d(\omega_i(X))=\mathcal L_X\omega_i=0.
 \]
-These symmetry fields are therefore constant in local primitives of the coframe and commute. In particular the linear fields $A(u,v)y$ commute on this chart, and their brackets vanish on all of $V$ because they are linear.
+These symmetry fields are therefore constant in the local coordinates defined by primitives of the coframe and commute. In particular the linear fields $A(u,v)y$ commute on this chart, and their brackets vanish on all of $V$ because they are linear.
 
 The commuting $b$-skew-adjoint operators $A(u,v)$ admit a simultaneous orthogonal decomposition into rotation planes and a fixed subspace. Pair interchange gives $A(u,v)=0$ when $u,v$ belong to distinct summands: every $A(w,z)$ preserves the summands, so $b(A(u,v)w,z)=b(A(w,z)u,v)=0$. Bianchi then shows that $A(u,v)$ with both labels in one rotation plane vanishes on its complement. Since $A\ne0$, some curvature operator is a nonzero rotation supported on a single plane. Rescaling it gives a norm symmetry $J$ satisfying $J^3=-J$. Its complementary fixed subspace is nonzero.
 
@@ -518,15 +515,15 @@ A regular smooth strongly convex Landsberg metric of dimension $n\ge4$ on a conn
 \begin{proof}
 Suppose $\mathcal O=\{x:B_x\not\equiv0\}$ is nonempty. At every $x\in\mathcal O$, Proposition~\ref{prop:cited-curvature} gives an entire unit-round indicatrix, and Corollary~\ref{prop:all-linearity} gives $R_x(u,v)(y)=A_x(u,v)y$. If $A_x\ne0$, the inner product~\eqref{cx:average-inner-product} and identities~\eqref{cx:algebraic-bianchi}--\eqref{cx:pair-interchange} meet the hypotheses of Proposition~\ref{new:round-linear-symmetry}. Thus $C_x=0$ on the whole fibre, and Lemma~\ref{lem:quadratic-endpoint} gives $B_x=0$, a contradiction. Hence $R=0$ on the entire slit over $\mathcal O$.
 
-Choose a small base box $D\subset\mathcal O$. Lemma~\ref{lem:common-product} supplies its canonical horizontal product with one whole indicatrix $(\Sigma,h)$, and $R^h=R_0$ there. Lemma~\ref{lem:fullinsertion} supplies a nonempty angular full-insertion locus. Every connected component has angular curvature one and is excluded by Theorem~\ref{rd:exclusion}. Therefore $\mathcal O$ is empty.
+Choose a small base box $D\subset\mathcal O$. Lemma~\ref{lem:common-product} supplies its canonical horizontal product with a single common indicatrix $(\Sigma,h)$, and $R^h=R_0$ there. Lemma~\ref{lem:fullinsertion} supplies a nonempty angular full-insertion locus. Every connected component has angular curvature one and is excluded by Theorem~\ref{rd:exclusion}. Therefore $\mathcal O$ is empty.
 \end{proof}
 
-The unit-curvature theorem used here is proved independently in Section~\ref{rd:section} for actual horizontal products and full-insertion components. It is also used in Case II when a nontransitive indicatrix contains a unit-curvature full-insertion component. Case I requires none of the nonunit-curvature arguments.
+Section~\ref{rd:section} proves the continuation theorem for a unit-curvature component of a canonical horizontal product. Case II uses the same theorem if such a component occurs.
 
 
 \section{A continuation theorem for unit angular curvature}\label{rd:section}
 
-Let $D$ be a sufficiently small coordinate ball in the base. We assume in this section that the canonical nonlinear curvature vanishes on the entire slit tangent bundle over $D$. The whole-fibre comparison of Lemma~\ref{lem:common-product} then identifies its unit indicatrices with one compact manifold $\Sigma$, with one angular metric $h$ independent of the base point. All horizontal derivatives below are taken in this canonical comparison. The results of this section are conditional on this flat horizontal product and are independent of the orbit type of $\Isom(\Sigma,h)^0$.
+Let $D$ be a sufficiently small coordinate ball in the base. We assume in this section that the canonical nonlinear curvature vanishes on the entire slit tangent bundle over $D$. The whole-fibre comparison of Lemma~\ref{lem:common-product} then identifies its unit indicatrices with a single compact Riemannian manifold $(\Sigma,h)$ independent of the base point. All horizontal derivatives below are taken in this canonical comparison. The results of this section are conditional on this flat horizontal product and are independent of the orbit type of $\Isom(\Sigma,h)^0$.
 
 Put $m=\dim\Sigma=n-1\ge3$, and retain the normalization $C=\tfrac12D_y g$. For angular vectors, let $h(C_XY,Z)=C(X,Y,Z)$ and put $T=\nablah C$. The quartics $T$ and $B$ are completely symmetric, and
 \begin{equation}\label{rd:variation}
@@ -548,14 +545,14 @@ The aim is to exclude such a component. No constant-curvature assertion is assum
 Relative generic irreducibility from Proposition~\ref{prop:LLsmooth}\textup{(ii)} is used on fixed-fibre full-insertion patches, first in the Cartan rank argument and again to obtain the complete edge graph in Lemma~\ref{rd:dense-configuration}. Proposition~\ref{prop:scalar-component} is available in the common conditional preliminaries, but its curvature-isotropy and scalar-constancy conclusions are not needed in this continuation proof. In each application, the required unit-curvature identity on the selected component will already have been established.
 
 \begin{definition}\label{rd:axes}
-On a set where $R^h=R_0$, the endomorphisms $C_X$ are commuting and self-adjoint. An orthonormal collection $e_1,\ldots,e_r$ is called a collection of pure axes if
+On a set where $R^h=R_0$, the endomorphisms $C_X$ are commuting and self-adjoint. Orthonormal vectors $e_1,\ldots,e_r$ are called pure axes if
 \[
  C=\sum_{i=1}^r c_i(e_i^\flat)^{\otimes3},\qquad c_i\ne0.
 \]
 The integer $r$ is the Cartan insertion rank. Put $P=\operatorname{span}(e_1,\ldots,e_r)$ and $N=P^\perp$. Thus $N=\operatorname{rad}C$. A change $e_i\mapsto-e_i$ changes $c_i$ to $-c_i$ and does not change its cubic summand.
 \end{definition}
 
-Such axes follow from simultaneous diagonalization and cubic symmetry. They may be selected smoothly near a point of constant rank: insertion by a suitably chosen fixed tangent vector has simple nonzero eigenvalues on the selected axes, and its spectral projections give the corresponding line bundles after shrinking. No ordering is asserted globally.
+Their existence follows from simultaneous diagonalization and cubic symmetry. They may be selected smoothly near a point of constant rank: insertion by a suitably chosen fixed tangent vector has simple nonzero eigenvalues on the selected axes, and its spectral projections give the corresponding line bundles after shrinking. No ordering is asserted globally.
 
 \begin{lemma}\label{rd:slot-table}
 Suppose that the Cartan rank is constant and equal to $r$ on an open subset of $\mathcal U$. Put $a_i=c_i^{-1}$ and define, for $w\in N$ and $i\ne j$,
@@ -578,7 +575,7 @@ For $X=\sum_i x_i e_i+w$, $w\in N$, one has
 \end{align}
 \end{lemma}
 \begin{proof}
-For either $\mathcal D=\nabla^H$ or $\mathcal D=\nablah$, the derivative $\mathcal D C$ is a symmetric quartic, respectively $B$ or $T$. Differentiate a zero cubic entry using smooth fields from $P$ and $N$. If the three undifferentiated entries include a null vector and two different pure axes, each connection correction is zero. The same reasoning, followed by symmetry of $\mathcal D C$, gives zero for any quartic entry with two null arguments or with three distinct axis labels.
+For $\mathcal D=\nabla^H$ or $\mathcal D=\nablah$, the symmetric quartic $\mathcal D C$ is $B$ or $T$, respectively. Differentiate a zero cubic entry using smooth fields from $P$ and $N$. If the three undifferentiated entries include a null vector and two different pure axes, each connection correction is zero. The same reasoning, followed by symmetry of $\mathcal D C$, gives zero for any quartic entry with two null arguments or with three distinct axis labels.
 
 Differentiating $C(e_i,e_i,e_j)=0$ gives
 \[
@@ -597,11 +594,11 @@ Expanding the first argument of $B$ now gives~\eqref{rd:normal-test} and~\eqref{
 If $\mathcal U$ is nonempty, it contains a point where the Cartan insertion rank is $m$.
 \end{proposition}
 \begin{proof}
-Let $r$ be the largest Cartan rank attained on $\mathcal U$. If $r=0$, then $C$ vanishes on the open set $\mathcal U$; its horizontal derivative $B$ vanishes there, contradicting $\mathcal U\subset\mathcal F$. Suppose that $0<r<m$. A nonzero maximal minor and the maximum $r$ give a constant-rank open neighborhood. Choose in it, on the same fixed fibre, a point where the family $B_{uv}$ is irreducible. This follows from Proposition~\ref{prop:LLsmooth}\textup{(ii)}.
+Let $r$ be the largest Cartan rank attained on $\mathcal U$. If $r=0$, then $C$ vanishes on the open set $\mathcal U$; its horizontal derivative $B$ vanishes there, contradicting $\mathcal U\subset\mathcal F$. Suppose that $0<r<m$. A nonzero maximal minor and the maximum $r$ give a constant-rank open neighbourhood. On the same fibre, choose a point in this neighbourhood where the family $B_{uv}$ is irreducible. This follows from Proposition~\ref{prop:LLsmooth}\textup{(ii)}.
 
-Consider the graph with vertices $1,\ldots,r$ and an edge $ij$ when $\alpha_{ij}\ne0$. Every connected component has an index $i$ for which $\zeta_i\ne0$. Otherwise the span of that component is a nonzero proper subspace invariant under every $B_{uv}$, by the full mixed-entry table. Its orthogonal complement contains $N$, so it is indeed proper. Also the covectors $\zeta_i$ span $N^*$: a vector of $N$ annihilated by all of them is a radical vector of $B$ by the same table.
+Consider the graph with vertices $1,\ldots,r$ and an edge $ij$ when $\alpha_{ij}\ne0$. Every connected component has an index $i$ for which $\zeta_i\ne0$. Otherwise the span of that component is a nonzero proper subspace invariant under every $B_{uv}$, by the full mixed-entry table. Its orthogonal complement contains $N$, so it is indeed proper. Also the covectors $\zeta_i$ span $N^*$: a vector in $N$ annihilated by all of them is a radical vector of $B$ by the same table.
 
-Choose $k=\dim N$ independent covectors among the $\zeta_i$ and a unit vector $n_0\in N$ annihilating $k-1$ of these but not the remaining one. From each index with $\zeta_i=0$, choose an edge path ending at an index with $\zeta_j\ne0$, and direct the path toward its first such index. Every edge before that endpoint has a source whose whole covector $\zeta_i$ is initially zero.
+Choose $k=\dim N$ linearly independent covectors among the $\zeta_i$ and a unit vector $n_0\in N$ annihilating $k-1$ of these but not the remaining one. From each index with $\zeta_i=0$, choose an edge path ending at an index with $\zeta_j\ne0$, and direct the path toward its first such index. Every edge before that endpoint has a source whose covector $\zeta_i$ vanishes initially.
 
 Let $\gamma$ be the unit-speed $h$-geodesic in this fixed fibre starting at the selected point with velocity $n_0$. Compactness of the whole indicatrix implies that this geodesic exists for every finite time. On an interval on which the constant-rank conditions hold, $N$ is totally geodesic. To see this, differentiate $C(w,n,Y)=0$ for smooth null fields, use symmetry of $T$, and then differentiate $C(w,X,Y)=0$. The result is $C(\nablah_n w,X,Y)=0$, so $\nablah_n w\in N$.
 
@@ -616,7 +613,7 @@ Consequently $D_ne_i=0$, $D_ng=0$, and
 \end{equation}
 The pure axes are fixed vectors in the original tangent space. If $w=b n_0+w_\perp\in N$ initially, its parallel continuation is $b n(t)+w_\perp$. Thus all vectors used below have prescribed finite limits at a prospective endpoint.
 
-Put $F_i=\nabla^H_{e_i}e_i$ and $P_i=\nablah_{e_i}e_i$. Mixed curvature of the common angular connection is zero. The commutator of the null angular derivative with the horizontal derivative has angular part whose active projection is $\zeta_i(n)e_i$. Hence
+Put $F_i=\nabla^H_{e_i}e_i$ and $P_i=\nablah_{e_i}e_i$. Mixed curvature of the common angular connection is zero. The commutator of the null angular derivative with the horizontal derivative has an angular part whose active projection is $\zeta_i(n)e_i$. Hence
 \[
  \nablah_n F_i=\zeta_i(n)P_i.
 \]
@@ -642,9 +639,9 @@ Such a zero exists before or at time $\pi$.
 
 For $t<t_*$, $(a_i\zeta_i(n))'=0$. If $\zeta_i(n)$ initially vanishes, the full covector $\zeta_i$ is constant in the parallel null frame. Otherwise its $n$-component remains nonzero. The chosen $k$ covectors continue to separate $N$: the $k-1$ initially annihilating $n_0$ are unchanged, while the last retains its nonzero $n$-component. Every initially nonzero $\zeta_i$ remains nonzero. On each directed edge whose source covector was zero, that covector stays zero and~\eqref{rd:null-edge} gives $(a_j\alpha_{ij})'=0$. These selected edge coefficients remain nonzero.
 
-Suppose there is a first endpoint $b<t_*$ of this interval. Smoothness of the whole fibre,~\eqref{rd:null-geodesic}, and $a_i(b)\ne0$ give limiting orthonormal axes and null vectors. All mixed-entry identities persist by continuity. Test a putative radical vector $X=\sum_i x_ie_i+w$ of the endpoint $B$. Equation~\eqref{rd:normal-test} first gives $x_i=0$ at every index whose $\zeta_i$ is nonzero. Equation~\eqref{rd:edge-test} propagates this zero backward along each selected path. Once every $x_i=0$, the pure tests $B(w,e_i,e_i,e_i)=c_i\zeta_i(w)$ give $w=0$. Thus endpoint full insertion has been proved, rather than assumed.
+Suppose there is a first endpoint $b<t_*$ of this interval. Smoothness of the whole fibre,~\eqref{rd:null-geodesic}, and $a_i(b)\ne0$ give limiting orthonormal axes and null vectors. All mixed-entry identities persist by continuity. Suppose that $X=\sum_i x_ie_i+w$ lies in the radical of $B$ at the endpoint. Equation~\eqref{rd:normal-test} first gives $x_i=0$ at every index whose $\zeta_i$ is nonzero. Equation~\eqref{rd:edge-test} propagates this zero backward along each selected path. Once every $x_i=0$, the pure tests $B(w,e_i,e_i,e_i)=c_i\zeta_i(w)$ give $w=0$. Thus the insertion rank is full at the endpoint.
 
-The incoming path and its endpoint form a connected subset of $\mathcal F$ meeting $\mathcal U$. Hence the endpoint belongs to the same component $\mathcal U$ of $\mathcal F$, and the curvature identity holds on its actual open neighborhood. The maximum $r$ on that component bounds its Cartan rank from above; the retained nonzero $c_i$ bound it from below. The rank is exactly $r$ and remains so nearby. The null geodesic can be continued in the same constant-rank conditions, contradicting the first endpoint. Hence the interval reaches $t_*$ from below. But some $c_i=1/a_i$ then diverges, contrary to boundedness of the smooth Cartan tensor on the compact whole indicatrix. This excludes $r<m$.
+The incoming path and its endpoint form a connected subset of $\mathcal F$ meeting $\mathcal U$. Hence the endpoint belongs to the same component $\mathcal U$ of $\mathcal F$, and the curvature identity holds on its actual open neighbourhood. The maximum $r$ on that component bounds its Cartan rank from above; the retained nonzero $c_i$ bound it from below. The rank is exactly $r$ and remains so nearby. The null geodesic can be continued under the same constant-rank conditions, contradicting the first endpoint. Hence the interval reaches $t_*$ from below. But some $c_i=1/a_i$ then diverges, contrary to boundedness of the smooth Cartan tensor on the compact whole indicatrix. This excludes $r<m$.
 \end{proof}
 
 We now work near a full-Cartan-rank point of $\mathcal U$. Choose smooth pure axes $e_1,\ldots,e_m$ and set
@@ -702,7 +699,7 @@ Commuting its horizontal derivative with the angular derivative of $u$, using~\e
 The radial equations are $H_0\rho_i=H_0\alpha_{ij}=0$ and $H_0\theta_i=-\rho_i$. Formula~\eqref{rd:fixed-label} is responsible for the additional term in~\eqref{rd:mixed-2}; treating $a^\top$ as a fixed angular field would lose it.
 
 \begin{lemma}\label{rd:dense-configuration}
-There is a dense open subset of the full-Cartan-rank part of $\mathcal U$ on which the numbers $\rho_i$ are pairwise distinct, every $\alpha_{ij}$ is nonzero, and the points $(\rho_i,\theta_i)\in\R^2$ are not all on one affine line.
+There is a dense open subset of the subset of Cartan rank $m$ in $\mathcal U$ on which the numbers $\rho_i$ are pairwise distinct, every $\alpha_{ij}$ is nonzero, and the points $(\rho_i,\theta_i)\in\R^2$ are not all on one affine line.
 \end{lemma}
 \begin{proof}
 It suffices to find the required configuration in each nonempty starting open set. On a fixed fibre meeting this set, Proposition~\ref{prop:LLsmooth}\textup{(ii)} provides a point where the contractions $B_{uv}$ form an irreducible family. This condition is open in the total space: a sequence of reducible families approaching the given family would, by compactness of the Grassmannian in a fixed dimension, give a proper common invariant subspace at the limit. Shrink inside this irreducible open set. By finite refinement each edge coefficient $\alpha_{ij}$ is either identically zero or nowhere zero.
@@ -711,7 +708,7 @@ The graph with edges $\alpha_{ij}\ne0$ is connected. Otherwise the slot identiti
 \[
  0=-a_k\alpha_{ik}\alpha_{jk}
 \]
-for every $k$ distinct from $i,j$. Thus the ends of a missing edge have no common neighbor. A shortest path between two nonadjacent vertices would violate this condition at its first three vertices. The graph is therefore complete.
+for every $k$ distinct from $i,j$. Thus the ends of a missing edge have no common neighbour. A shortest path between two nonadjacent vertices would violate this condition at its first three vertices. The graph is therefore complete.
 
 If $\rho_i=\rho_j$ on an open set, then \eqref{rd:mixed-2} gives $\theta_i=\theta_j$. The mixed equations imply $c_i\rho_i=0$. Since $\rho_i$ vanishes identically there, \eqref{rd:rho-derivative} gives $0=-\alpha_{ik}a_k\rho_k$ for every $k\ne i$. All $\rho_k$ thus vanish. Equation~\eqref{rd:u-derivatives} then makes $u$ horizontally parallel, and differentiating $C(u,\cdot,\cdot)=h$ gives $B(\cdot,u,\cdot,\cdot)=0$, contrary to full insertion rank. The coincidence sets can therefore be removed by finite refinement.
 
@@ -766,7 +763,7 @@ It follows by evaluating the $(j,i)$ entry of
 $\dd\omega+\omega\wedge\omega=0$ on $(H_i,V_i)$.
 The derivative part is $a_j(H_i\beta_{ij}-V_i\alpha_{ij})$:
 the two derivatives of $a_j$ cancel.  In the bracket term,
-the $H_0$ readout is zero and the $k=j$ summands in
+the $H_0$-component is zero and the $k=j$ summands in
 \eqref{rd:own-bracket} cancel each other.  The remaining term is
 $c_i a_j\alpha_{ij}$.  The wedge terms vanish since an incident
 rotation has no complementary nonzero entry.  Division by $a_j\ne0$
@@ -810,7 +807,7 @@ bracket applied to $\tau_i-\tau_k$ gives
           -p_{ij}a_iE_i(\tau_i-\tau_k)\},
 \]
 where $p=\alpha$ or $\beta$ according to $D=H$ or $V$, and likewise
-for $q,E$.  Its four choices, together with
+for $q,E$.  The four choices of $(D,E)$, together with
 \eqref{rd:integral-affine-row}, give
 \[
  H_jb=0,\quad V_jb=-a_j\rho_j=z_j,\quad
@@ -830,7 +827,7 @@ corresponding rotation term in $\nablah_{e_j}z$.
 Write its diagonal entries as $\chi_i$.  This Hessian is horizontally
 constant.  Differentiating its diagonal presentation horizontally gives
 $(\chi_i-\chi_j)\omega_{ji}(H_i)=0$.  Complete $\alpha$ support
-therefore makes every $\chi_i$ equal to one function $\chi$.
+therefore shows that all $\chi_i$ equal a single function $\chi$.
 Commuting $\nablah z=\chi\Id$ in curvature one shows
 $\dd_\Sigma(\chi+b)=0$; the same function is horizontally constant.
 
@@ -892,10 +889,10 @@ The cone connection satisfies $\mathcal D^{\mathrm{cone}}_Xy=X$ and
 \[
  \mathcal D^{\mathrm{cone}}_XW=\mathcal D^h_XW-h(X,W)y
 \]
-for angular $W$. Differentiate~\eqref{rd:M-star}. Its purely angular terms cancel by~\eqref{rd:concircular}; its one-radial terms cancel by the displayed equation for $\mathcal D^h w'$; its two-radial terms cancel by the equation for $d$. This proves parallelness. Finally $\nabla^g$ and $C^\sharp$ are smooth on the full slit, so the connection is defined smoothly beyond the open set where the identity was proved.
+for angular $W$. Differentiate~\eqref{rd:M-star}. Its purely angular terms cancel by~\eqref{rd:concircular}; its one-radial terms cancel by the displayed equation for $\mathcal D^h w'$; its two-radial terms cancel by the equation for $d$. Thus $M^*$ is parallel with respect to $\mathcal D^{\mathrm{cone}}$. Finally $\nabla^g$ and $C^\sharp$ are smooth on the full slit, so the connection is defined smoothly beyond the open set where the identity was proved.
 \end{proof}
 
-The quantities $u,z,b,\ell_i$ and $M^*$ have invariant descriptions on the open set where the $\alpha$ graph is connected. To continue them there, choose a spanning tree with nonzero edges and integrate the tree quotients $(\rho_i-\rho_j)/\alpha_{ij}$ to obtain the normalized $\tau_i$. On the dense set of Lemma~\ref{rd:dense-configuration} this agrees with~\eqref{rd:tau}; therefore any two tree choices agree on their overlaps by continuity. Recover $b,\ell_i$ by the actual derivatives above, and $d$ by a trace in the proof of Lemma~\ref{rd:parallel-tensor}. All identities persist on this larger open set by density. Changes of signs or permutations of pure axes leave the tensors unchanged.
+The quantities $u,z,b,\ell_i$ and $M^*$ have invariant descriptions on the open set where the $\alpha$ graph is connected. To continue them there, choose a spanning tree with nonzero edges and integrate the tree quotients $(\rho_i-\rho_j)/\alpha_{ij}$ to obtain the normalized $\tau_i$. On the dense set of Lemma~\ref{rd:dense-configuration} this agrees with~\eqref{rd:tau}; therefore any two tree choices agree on their overlaps by continuity. Recover $b,\ell_i$ by the actual derivatives above, and $d$ by a trace in the proof of Lemma~\ref{rd:parallel-tensor}. All identities persist on this larger open set by density. Sign changes or permutations of pure axes leave the tensors unchanged.
 
 \begin{proposition}\label{rd:whole-fibre}
 The existence of $\mathcal U$ implies that, at some base point $x_0$, the whole indicatrix has curvature one and the Cartan cubic has insertion rank $m$ everywhere on that indicatrix.
@@ -915,45 +912,45 @@ In particular
 
 Consider a prospective first endpoint at a finite length. Parallel transport of $M^*$ for the globally smooth connection $\mathcal D^{\mathrm{cone}}$ gives a uniform bound for $M^*$, depending only on the chosen compact base closure, a fixed upper length, and the initial tensor. The angular projection of $M^*$ is $K^*$, whose off-diagonal entries are $a_i a_j$. Since the actual Cartan tensor is bounded on that compact base closure times the full indicatrix, there is a positive uniform lower bound for $|a_j|=|c_j|^{-1}$. Choosing $j\ne i$ bounds $|a_i|$ from above. Thus every $|c_i|$ has a positive lower bound.
 
-Take a limiting orthonormal frame along a sequence approaching the endpoint. The nonzero limits of the $c_i$ prove full Cartan insertion there. A simple insertion operator then recovers smooth axes in an actual neighborhood of the endpoint. The diagonal entries of $K^*$ also bound the $\ell_i$, and their edge identity in~\eqref{rd:ell} passes to the limit.
+Take a limiting orthonormal frame along a sequence approaching the endpoint. The nonzero limits of the $c_i$ prove that the Cartan insertion rank is full there. A simple insertion operator then recovers smooth axes in an actual neighbourhood of the endpoint. The diagonal entries of $K^*$ also bound the $\ell_i$, and their edge identity in~\eqref{rd:ell} passes to the limit.
 
-We must next prove endpoint full insertion for $B$. Let $X=\sum_i x_i e_i$ be a putative radical. Equation~\eqref{rd:edge-test} gives $c_i x_i=t_G$ on each connected component $G$ of the limiting $\alpha$ graph. Substituting this into the pure contraction, using~\eqref{rd:coefficients}, gives
+We must next show that $B$ has full insertion rank at the endpoint. Let $X=\sum_i x_i e_i$ be a putative radical. Equation~\eqref{rd:edge-test} gives $c_i x_i=t_G$ on each connected component $G$ of the limiting $\alpha$ graph. Substituting this into the pure contraction, using~\eqref{rd:coefficients}, gives
 \[
  B(X,e_i,e_i,e_i)=t_G c_i\rho_i,\qquad i\in G.
 \]
 If $X\ne0$, one component has $t_G\ne0$ and hence $\rho_i=0$ on that component. If the graph is connected, all $\rho_i$ vanish. If it is disconnected, the limiting identity $\alpha_{ij}(\ell_i-\ell_j)=\rho_i-\rho_j$ makes the $\rho$ values equal across components; comparing any two vertices to a third component makes all values equal. They are again all zero. Either conclusion contradicts~\eqref{rd:z-margin}. Thus endpoint $B$ has full insertion rank.
 
-The endpoint belongs to $\mathcal F$, by the preceding insertion test. The incoming path together with its endpoint is a connected subset of $\mathcal F$ meeting $\mathcal U$. Since $\mathcal U$ is a connected component of $\mathcal F$, the endpoint lies in $\mathcal U$. Components of the open set $\mathcal F$ are open, so the endpoint has an actual total neighborhood on which the curvature is one. This neighborhood is obtained only after full insertion has been restored. If its $\alpha$ graph is connected, the spanning-tree construction continues all the required tensors, so this is not an endpoint.
+The endpoint belongs to $\mathcal F$, by the preceding insertion test. The incoming path together with its endpoint is a connected subset of $\mathcal F$ meeting $\mathcal U$. Since $\mathcal U$ is a connected component of $\mathcal F$, the endpoint lies in $\mathcal U$. Components of the open set $\mathcal F$ are open, so the endpoint has a neighbourhood in the total space on which the curvature is one. This neighbourhood is obtained only after full insertion has been restored. If its $\alpha$ graph is connected, the spanning-tree construction continues all the required tensors, so this is not an endpoint.
 
 Suppose the endpoint graph is disconnected. The edge identity makes all $\rho_i$ equal to one number $\rho$, which is nonzero by~\eqref{rd:z-margin}. Since $z$ is horizontally constant and $\nabla^H_{e_i}u=-\rho_i e_i$, equations~\eqref{rd:rho-derivative} give at that single point
 \begin{equation}\label{rd:base-rank}
  H_i\rho_j=0\quad(i\ne j),\qquad
  a_i H_i\rho_i=\rho^2.
 \end{equation}
-These are derivatives of the actual functions at the point; the equality of all $\rho_i$ has not been differentiated as an identity on a neighborhood. The base differential of $(\rho_2-\rho_1,\ldots,\rho_m-\rho_1)$ has rank $m-1$.
+These derivatives are evaluated at the point. The equality of the $\rho_i$ there is not differentiated as a neighbourhood identity. The base differential of $(\rho_2-\rho_1,\ldots,\rho_m-\rho_1)$ has rank $m-1$.
 
 Fix the initial unit direction $v\not\parallel z_0$ and a length bound $L<\infty$, and restrict to $\gamma(s)=\gamma_v(s)$ for $0\le s\le L$. Only disconnected-graph points that could be first failures of this continuation are exceptional. Near each such point, the equal-$\rho$ set in the parameter space $(x,s)$ is a smooth submanifold of codimension $m-1$, by~\eqref{rd:base-rank}. Its dimension is
 \[
  n+1-(m-1)=3<n.
 \]
-A countable coordinate covering and Sard's theorem show that its projection into the $n$-dimensional base ball has measure zero. Only this regular set is used. Choose a base point outside the exceptional projection. For this fixed base every possible first endpoint on $[0,L]$ has been excluded: Cartan rank is retained by $M^*$, Berwald insertion rank is proved by the contraction test, a connected graph is covered by the tree construction, and a disconnected graph is avoided by the choice of base. The geodesic therefore remains under the required identities for the whole interval.
+A countable coordinate covering and Sard's theorem show that its projection into the $n$-dimensional base ball has measure zero. Only this regular set is used. Choose a base point outside the exceptional projection. For this fixed base every possible first endpoint on $[0,L]$ has been excluded: Cartan rank is retained by $M^*$, Berwald insertion rank is proved by the contraction test, a connected graph is covered by the tree construction, and a disconnected graph is avoided by the choice of base. The required identities therefore remain valid along the geodesic for the whole interval.
 
-For this fixed pair $(v,L)$, choose a sequence of permitted base points tending to $x_0$. Passing to the limit gives curvature one and full Cartan insertion at $x_0$ along $\gamma([0,L])$. The lower bound for the $|c_i|$ comes from the parallel tensor $M^*$: it depends only on the initial norm bound, the connection bound on the compact base neighborhood times the indicatrix, and $L$. It is uniform in the permitted base points and initial unit directions. In particular the limit in the base is taken before the approximation of a direction parallel to $z_0$.
+For this fixed pair $(v,L)$, choose a sequence of permitted base points tending to $x_0$. Passing to the limit gives curvature one and full Cartan insertion at $x_0$ along $\gamma([0,L])$. The lower bound for the $|c_i|$ comes from the parallel tensor $M^*$: it depends only on the initial norm bound, the connection bound on the compact base neighbourhood times the indicatrix, and $L$. It is uniform in the permitted base points and initial unit directions. In particular the limit in the base is taken before the approximation of a direction parallel to $z_0$.
 
-Take $L$ larger than the diameter of the actual compact metric space $(\Sigma,h)$. Every point is the endpoint of a minimizing geodesic from $p_0$ of length less than $L$. If its initial direction is parallel to $z_0$, approximate it by directions not parallel to $z_0$ and keep the same length. Smooth dependence of geodesics and the uniform Cartan lower bound pass the conclusions to the target point. Thus $R^h=R_0$ and the Cartan insertion rank is $m$ on the entire indicatrix over $x_0$.
+Take $L$ larger than the diameter of the compact metric space $(\Sigma,h)$. Every point is the endpoint of a minimising geodesic from $p_0$ of length less than $L$. If its initial direction is parallel to $z_0$, approximate it by directions not parallel to $z_0$ and keep the same length. Smooth dependence of geodesics and the uniform Cartan lower bound pass the conclusions to the target point. Thus $R^h=R_0$ and the Cartan insertion rank is $m$ on the entire indicatrix over $x_0$.
 \end{proof}
 
 \begin{theorem}\label{rd:exclusion}
 In the common horizontal product, the set $\mathcal U$ is empty.
 \end{theorem}
 \begin{proof}
-Proposition~\ref{rd:whole-fibre} makes one whole indicatrix have sectional curvature one.
+Proposition~\ref{rd:whole-fibre} shows that an entire indicatrix has sectional curvature one.
 
 Choose fixed affine coordinates in the tangent space over $x_0$ and put $\varphi=\tfrac12\log\det(g_{ij})|_\Sigma$. The determinant derivative formula and radial nullity give
 \[
  \dd\varphi=\operatorname{tr}_h C.
 \]
-Compactness gives a maximum of $\varphi$. At that point the trace is zero. Because curvature is one, the commuting Cartan cubic has a pure decomposition $C=\sum_i c_i(e_i^\flat)^{\otimes3}$, and its trace is $\sum_i c_i e_i^\flat$. Thus every $c_i$ is zero at that point, contrary to the everywhere full insertion rank obtained in Proposition~\ref{rd:whole-fibre}. This argument proves the required contradiction without invoking flat Hessian rigidity.
+Compactness gives a maximum of $\varphi$. At that point the trace is zero. Because curvature is one, the commuting Cartan cubic has a pure decomposition $C=\sum_i c_i(e_i^\flat)^{\otimes3}$, and its trace is $\sum_i c_i e_i^\flat$. Thus every $c_i$ is zero at that point, contrary to the everywhere full insertion rank obtained in Proposition~\ref{rd:whole-fibre}. This is the required contradiction.
 
 \end{proof}
 
@@ -970,7 +967,7 @@ $U\subset M$ on which
 \[
  K_x=\Isom(\Sigma_x,h_x)^0
 \]
-is nontransitive for every $x\in U$. Lemma~\ref{v2:isometry-type} makes this the isometry type of the connected base component and permits all subsequent restrictions to smaller coordinate neighborhoods.
+is nontransitive for every $x\in U$. Lemma~\ref{v2:isometry-type} makes this the isometry type of the connected base component and permits all subsequent restrictions to smaller coordinate neighbourhoods.
 
 Let
 \[
@@ -979,8 +976,7 @@ Let
 \]
 Nonvanishing on a fibre means nonvanishing at some nonzero reference
 vector. Both sets are open. The nontransitive fibrewise curvature
-theorem of~\cite[Theorem~5.1]{LiClosed}, invoked without repeating its
-proof, gives
+theorem of~\cite[Theorem~5.1]{LiClosed}, gives
 \begin{equation}\label{cx:linear-curvature}
  R_x(u,v)(y)=A_x(u,v)y
  \qquad(x\in U,\ y\in T_xM\setminus0).
@@ -992,7 +988,7 @@ the whole slit fibre, rather than only on a principal orbit or an
 angular coordinate patch.
 
 We use the full-insertion lemma and the scalar projection lemma
-already established above. In particular,
+established above. In particular,
 Lemma~\ref{lem:scalar-projection} says that a fixed nonzero covector
 $\ell$ for which $\ell(G)$ is quadratic on an entire slit fibre
 forces $B=0$ on that fibre. The remaining purpose of the curvature
@@ -1054,7 +1050,7 @@ By Lemma~\ref{cx:factor-splitting}, $\mathfrak h$ is the direct sum of the algeb
 
 The compact Lie algebra $\mathfrak h_i$ decomposes into its semisimple ideal and its center. The analytic subgroup of the semisimple ideal is compact, being the image of the simply connected compact semisimple group integrating that ideal. If the center contains a nonzero $J$, its square is self-adjoint and commutes with $\mathfrak h_i$; irreducibility implies $J^2=-c^2\Id$ with $c>0$. For any other central $J'$, the product $JJ'$ is also self-adjoint and scalar. Thus the center is at most one-dimensional, and when nonzero its exponential is a periodic circle. The analytic subgroup on $V_i$ is therefore a product of compact subgroups, hence closed. The product over all $i$ is compact as well.
 
-The subgroup generated by the original one-parameter groups is the connected analytic subgroup with Lie algebra $\mathfrak h$. Indeed, inside that analytic subgroup, the linear span of the adjoint translates of the generators by elements of the generated subgroup is invariant under brackets with the original generators and is all of $\mathfrak h$. Products of the corresponding one-parameter groups give an identity neighborhood by the inverse function theorem. The generated subgroup is therefore the entire connected analytic subgroup. Taking the closure adds nothing, as asserted.
+The subgroup generated by the original one-parameter groups is the connected analytic subgroup with Lie algebra $\mathfrak h$. Indeed, inside that analytic subgroup, the linear span of the adjoint translates of the generators by elements of the generated subgroup is invariant under brackets with the original generators and is all of $\mathfrak h$. Products of the corresponding one-parameter groups give an identity neighbourhood by the inverse function theorem. The generated subgroup is therefore the entire connected analytic subgroup. Taking the closure adds nothing, as asserted.
 \end{proof}
 
 An irreducible factor is called sphere-transitive if its linear group is
@@ -1070,14 +1066,14 @@ linear section meeting its orbits orthogonally. It is at least two.
 
 \begin{lemma}[Smooth alignment of the curvature factors]
 \label{new:stable-alignment}
-After restriction to a dense open local refinement, the orthogonal curvature factors vary smoothly. On every nontransitive irreducible factor, smooth orthogonal frames identify its curvature groups with one fixed compact symmetric isotropy group.
+After passing to a dense open subset and working locally there, the orthogonal curvature factors vary smoothly. On every nontransitive irreducible factor, smooth orthogonal frames identify its curvature groups with one fixed compact symmetric isotropy group.
 \end{lemma}
 \begin{proof}
-By Lemma~\ref{cx:generated-closed}, the Lie algebra computed by the curvature generators is exactly $\operatorname{Lie}\mathcal K$. Stabilize its rank and the ranks of its fixed kernel and its symmetric commutant. These are ranks of finite smooth matrix families: iterated brackets require at most $\dim\so(V,b)$ strict increases of span. The union of the locally constant rank sets is dense, since every open set contains a set on which a maximal nonzero minor persists. The symmetric commutant is consequently a smooth kernel bundle. Extend an element having distinct eigenvalues on the selected irreducible factors and the fixed space. Its separated spectral projections give smooth orthogonal factors. The symmetric commutant on each active factor remains one-dimensional, which is equivalent to irreducibility of its orthogonal representation. Stabilize also sphere transitivity and principal orbit dimension; both have finite determinant tests.
+By Lemma~\ref{cx:generated-closed}, the Lie algebra computed by the curvature generators is exactly $\operatorname{Lie}\mathcal K$. Stabilize its rank and the ranks of its fixed kernel and its symmetric commutant. These are ranks of finite smooth matrix families: iterated brackets require at most $\dim\so(V,b)$ strict increases in the dimension of the span. The union of the locally constant rank sets is dense, since every open set contains a set on which a maximal nonzero minor persists. The symmetric commutant is consequently a smooth kernel bundle. Extend an element having distinct eigenvalues on the selected irreducible factors and the fixed space. Its separated spectral projections give smooth orthogonal factors. The symmetric commutant on each active factor remains one-dimensional, which is equivalent to irreducibility of its orthogonal representation. Stabilize also sphere transitivity and principal orbit dimension; both conditions can be tested by finitely many determinants.
 
 On a nontransitive factor, Simons's theorem supplies a symmetric isotropy representation with this same curvature group. Its compact action algebra is reductive and its center has dimension at most one: the square of a central skew map is scalar by irreducibility, and the product of two such commuting maps is symmetric scalar. Stabilize the center dimension. For a compact reductive algebra $\mathfrak s\oplus\mathfrak z$ with $\dim\mathfrak z\le1$, the adjoint second cohomology vanishes by the Whitehead lemmas and $\Lambda^2\mathfrak z^*=0$. The coboundary map has constant rank, since the derivation algebra has dimension $\dim\mathfrak s+(\dim\mathfrak z)^2$.
 
-Along radial paths in a smaller base ball, differentiating Jacobi makes the derivative bracket a cocycle. A smooth right inverse of the coboundary map expresses it as a coboundary. The corresponding linear change-of-frame ODE identifies the brackets; this is the finite-dimensional deformation calculation of~\cite{NijenhuisRichardson}. Normalize a central generator, if present, to have square $-\Id$. The resulting representations integrate from one fixed compact simply connected semisimple group times a possible circle. If $\rho_x$ denotes these representations, the Haar intertwiner
+Along radial paths in a smaller base ball, differentiating the Jacobi identity shows that the derivative of the bracket is a cocycle. A smooth right inverse of the coboundary map expresses it as a coboundary. The corresponding linear change-of-frame ODE identifies the brackets; this is the finite-dimensional deformation calculation of~\cite{NijenhuisRichardson}. Normalize a central generator, if present, to have square $-\Id$. The resulting representations integrate from one fixed compact simply connected semisimple group times a possible circle. If $\rho_x$ denotes these representations, the Haar intertwiner
 \[
  T_x=\int\rho_x(k)\rho_{x_0}(k)^{-1}\,dk
 \]
@@ -1088,7 +1084,7 @@ is smooth and invertible near $x_0$. Its orthogonal polar factor is a smooth int
 \section{Averaged comparisons and irreducible factors}
 \label{cx:proper-section}
 
-Work in a neighborhood supplied by Lemma~\ref{new:stable-alignment}. For a short base
+Work in a neighbourhood supplied by Lemma~\ref{new:stable-alignment}. For a short base
 curve $x(t)$, let $E_t,g_t$ be the energies and Hessians in the chosen
 linear frames. The velocity $W_t$ of its canonical parallel translation is
 positively homogeneous of degree one and satisfies
@@ -1106,8 +1102,7 @@ small $t$. Its normalized Haar average
 \[
  \overline W_t(y)=\int_{\mathcal K_1} kW_t(k^{-1}y)\,\dd k
 \]
-satisfies \eqref{cx:evolution}, is $\mathcal K_1$-equivariant, and integrates for a
-common short interval on the whole indicatrix. Its flow is an
+satisfies \eqref{cx:evolution} and is $\mathcal K_1$-equivariant. Its flow exists on the whole indicatrix for a common short time interval and is an
 energy-preserving Hessian isometry from $(E_0,g_0)$ to $(E_t,g_t)$.
 \end{lemma}
 \begin{proof}
@@ -1133,25 +1128,24 @@ $v\in Z$, write $W_v$ for the corresponding comparison velocity.
 The horizontal Jacobi identity and the independent support of the
 curvature factors give
 \begin{equation}\label{cx:mixed-jacobi}
- [A(u,w)y,W_v]\quad\hbox{linear in }y\qquad(u,w\in U).
+ [A(u,w)y,W_v]\quad\text{is linear in }y\qquad(u,w\in U).
 \end{equation}
 Indeed the two curvature terms with mixed $U,Z$ arguments vanish on
-the entire aligned neighborhood. Their derivatives, and the derivatives
+the entire aligned neighbourhood. Their derivatives, and the derivatives
 of the moving linear frames, contribute only linear vector fields;
 the remaining derivative of $A(u,w)y$ is also linear. This is an
 identity for the canonical connection velocities before averaging.
 Integrating \eqref{cx:mixed-jacobi} along the linear flows generated by
 $A(U,U)$ gives $k_*W_v-W_v$ linear for every such product of flows.
 It remains linear on taking the compact closure, since linear maps are
-closed under smooth convergence on the slit, or just evaluation on a
-basis. Hence
+closed under smooth convergence on the slit, or simply by evaluation on a basis. Hence
 \begin{equation}\label{cx:average-difference}
  W_v-\overline W_v\quad\hbox{is linear on the whole slit fibre}.
 \end{equation}
 
 \begin{lemma}[Signed rays and the active moment]
 \label{new:proper-factor-recovery}
-Let $V=U\oplus Z$ be a proper active factor, with $Z\ne0$, in the aligned frames. Along a short base curve whose initial tangent lies in $Z$, averaging the comparison velocity over the fixed active group produces homogeneous energy- and Hessian-isometries. Up to one orthogonal linear norm symmetry, these maps preserve every signed active ray times $Z$ and the moment $p_U(y_U)$.
+Let $V=U\oplus Z$ be a proper active factor, with $Z\ne0$, in the aligned frames. Along a short base curve whose initial tangent lies in $Z$, averaging the comparison velocity over the fixed active group produces homogeneous diffeomorphisms preserving both energy and Hessian. Up to one orthogonal linear norm symmetry, these maps preserve every signed active ray times $Z$ and the moment $p_U(y_U)$.
 \end{lemma}
 \begin{proof}
 For the initial tangent $v\in Z$, the horizontal Jacobi identity and the supported curvature decomposition show that $[A(u,w)y,W_v]$ is linear for $u,w\in U$. All other curvature values in this identity vanish at the point; their base derivatives are linear because the family $A_x$ is smooth. Integrating over generator flows, products and the compact closure shows that $W_v$ differs from its Haar average by a linear field. Along the whole short curve, each element of the aligned group preserves the evolving energies and Hessians. The two preservation equations are affine linear in the velocity, so the averaged velocity satisfies them and its flow has the stated properties. Compactness of the unit shells gives a common short interval for the whole slit.
@@ -1160,9 +1154,9 @@ If the active group is sphere-transitive, its orbit-normal distribution is $\R y
 \[
  g_{re+z}(rw,rw)=rE_r(re+z),\qquad w\perp e,\quad |w|_b=1.
 \]
-Hessian preservation therefore preserves $rE_r=p_U(y_U)$. Removing $Q_t$ gives the assertion.
+Preservation of the Hessian therefore preserves the quantity $rE_r=p_U(y_U)$. Composing with $Q_t^{-1}$ gives the assertion.
 
-For a nontransitive factor choose a section $S$. Its normal distribution is $S\oplus Z$: differentiating $p_y(\xi y)=0$ in a section direction gives $g_y(S,\xi y)=0$. Equivariance carries each regular chamber times $Z$ to one section times $Z$. At a nonzero generic wall, the common limiting differential on $S\oplus Z$ is injective; the adjacent target sections must therefore agree. Adjacency of chambers gives a single target section. Choose a smooth group element $k_t$, with $k_0=\Id$, carrying $S$ to it, and compensate by $k_t^{-1}$.
+For a nontransitive factor choose a section $S$. Its normal distribution is $S\oplus Z$: differentiating $p_y(\xi y)=0$ in a section direction gives $g_y(S,\xi y)=0$. Equivariance carries each regular chamber times $Z$ to one section times $Z$. At a nonzero point on a generic wall, the common limiting differential on $S\oplus Z$ is injective; the adjacent target sections must therefore agree. Adjacency of chambers gives a single target section. Choose a smooth group element $k_t$, with $k_0=\Id$, carrying $S$ to it, and compensate by $k_t^{-1}$.
 
 Equivariance preserves the stabilizer at every point. At one principal point and one generic point on each wall, this shows that $\operatorname{Ad}(k_t)$ preserves the principal stabilizer and every wall stabilizer. It therefore preserves each parallel-root slot in their orthogonal quotients. The orbit Hessian on a slot is
 \[
@@ -1175,7 +1169,7 @@ with a fixed positive form $B_\alpha$. Taking traces on the preserved slots give
 \]
 Factorization of the associated quadratic forms, with continuity from the identity, gives $s'=\lambda s$ and $p'_U=p_U/\lambda$, $\lambda>0$. In particular the active moment is preserved. For completeness, the root-square spanning assertion follows inductively along shortest paths in the connected Dynkin diagram: reflecting a root supported on a shorter path through its last neighboring simple root supplies the missing mixed term in the difference of their squares.
 
-At $(0,z_*)$ the quotient derivative is again a positive scalar times an orthogonal intertwiner $Q_t$. The map $k_t^{-1}T_t$ fixes every regular section ray projectively, hence is scalar on $S$. Thus $Q_t|_S=k_t|_S$. Equivariance then shows that $Q_t$ takes each active orbit to itself; it is a linear symmetry of every invariant target energy. Removing $Q_t$ preserves every signed ray and the moment. The scalar moment calculation below now applies without any product assumption on the energy.
+At $(0,z_*)$ the quotient derivative is again a positive scalar times an orthogonal intertwiner $Q_t$. The map $k_t^{-1}T_t$ fixes every regular section ray projectively, hence is scalar on $S$. Thus $Q_t|_S=k_t|_S$. Equivariance then shows that $Q_t$ takes each active orbit to itself; it is a linear symmetry of every invariant target energy. Composing with $Q_t^{-1}$ preserves every signed ray and the moment. The scalar moment calculation below now applies without any product assumption on the energy.
 \end{proof}
 
 
@@ -1185,7 +1179,7 @@ of the averaged comparison is linear.
 \end{lemma}
 \begin{proof}
 Fix a unit vector $e\in U$ and write $y=re+z$, $z\in Z$.
-The signed coordinate $r$ runs through both signs. Invariance and the
+The signed coordinate $r$ takes both positive and negative values. Invariance and the
 absence of fixed vectors in $U$ give $E_r(0,z)=0$. Strict convexity gives
 \[
  \frac{E_r(r,z)}r
@@ -1225,7 +1219,7 @@ identity yields
 \]
 Also $\dd U_t=0$ wherever $\dd L_t=0$: the fixed gradient norm is then
 zero at that point for every $t$, so $\dd L_s=0$ there for every $s$.
-If $U_t$ were nonconstant, take a nonempty compact regular level of
+If $U_t$ were nonconstant, take a nonempty compact regular level set of
 $U_t$. The vector $\nabla L_t$ is tangent to this level. At an extremum
 of $L_t$ on it, tangential criticality therefore gives
 $\nabla L_t=0$, hence $\dd U_t=0$, contrary to regularity.
@@ -1240,7 +1234,7 @@ shows that $R/r$ is a positive constant, independent of the point on
 the section. These constants agree for the different active rays:
 evaluate the Hessian at one fixed nonzero $z\in Z$, where its
 $U$-restriction is a scalar multiple of the invariant inner product
-by irreducibility. Restoring the single linear angular map in the normalization proves linearity of the entire $U$-projection.
+by irreducibility. Undoing the linear angular change used in the normalisation proves linearity of the entire $U$-projection.
 \end{proof}
 
 Choose $0\ne v\in Z$. By
@@ -1278,7 +1272,7 @@ On the indicatrix a regular $\mathcal K$-orbit has codimension one. It is
 contained in the corresponding $K$-orbit. Since $K$ is nontransitive,
 the latter has no larger dimension. The compact connected $\mathcal K$-orbit
 is consequently both open and closed in the connected $K$-orbit,
-and the two coincide. For a singular point $y$, approximate by regular
+and the two coincide. Approximate a singular point $y$ by regular points
 $y_j$. For any fixed $h\in K$, write $hy_j=k_jy_j$, $k_j\in \mathcal K$.
 Compactness gives a subsequence with $k_j\to k$, and $hy=ky$.
 Thus equality holds at singular points as well. An intrinsic
@@ -1288,10 +1282,10 @@ preserves the common orbit partition.
 
 \begin{lemma}[Recovery of a rank-two comparison]
 \label{new:rank-two-recovery}
-Suppose the full curvature group is irreducible, nontransitive and of rank two, in smooth aligned frames. If the intrinsic angular group is nontransitive throughout the base neighborhood, every short canonical comparison in that neighborhood is linear.
+Suppose the full curvature group is irreducible, nontransitive and of rank two, in smooth aligned frames. If the intrinsic angular group is nontransitive throughout the base neighbourhood, every short canonical comparison in that neighbourhood is linear.
 \end{lemma}
 \begin{proof}
-At each base point Lemma~\ref{cx:rank-two-orbits} gives equality of the tangent spaces of the two group orbits on the regular region. All intrinsic angular Killing fields are thus tangent to the regular $\mathcal K$-orbits. Lemma~\ref{new:orbit-linearity}, whose root-line argument applies in rank two, makes these fields linear. In the aligned frames Proposition~\ref{new:haar-elimination} now gives $B=0$ at each point of the neighborhood. The coefficients of canonical parallel transport are consequently linear in the fibre variable, so its equation along any short base path is a linear ordinary differential equation.
+At each base point Lemma~\ref{cx:rank-two-orbits} gives equality of the tangent spaces of the two group orbits on the regular region. All intrinsic angular Killing fields are thus tangent to the regular $\mathcal K$-orbits. Lemma~\ref{new:orbit-linearity}, whose root-line argument applies in rank two, makes these fields linear. In the aligned frames Proposition~\ref{new:haar-elimination} now gives $B=0$ at each point of the neighbourhood. The coefficients of canonical parallel transport are consequently linear in the fibre variable, so its equation along any short base path is a linear ordinary differential equation.
 \end{proof}
 
 
@@ -1308,7 +1302,7 @@ the normal space of a regular orbit at $s\in S$ is $S$. The section
 dimension is the rank of the representation. The restricted-root and
 chamber properties used below are those of \cite[Chapters VII and X]{Helgason}.
 
-The smooth frames of Lemma~\ref{new:stable-alignment} identify these groups with one fixed embedded group on a smaller base open. The curvature tensor itself is invariant under that group by Simons's theorem. We use only this group alignment in the final Haar argument.
+The smooth frames of Lemma~\ref{new:stable-alignment} identify these groups with one fixed embedded group on a smaller open subset of the base. The curvature tensor itself is invariant under that group by Simons's theorem. We use only this group alignment in the final Haar argument.
 
 For the rest of this section fix one such representation, an invariant
 positive form $b$, and a $\mathcal K$-invariant energy $E$. Write $P$ for
@@ -1356,11 +1350,11 @@ Killing field, that metric has constant sectional curvature one and
 $E|_S$ is a positive scalar multiple of $b|_S/2$.
 \end{lemma}
 \begin{proof}
-The chamber wall unit normals $a_1,\ldots,a_d$ form a basis, have
-nonpositive mutual products, and every nonzero product is at most
+The unit normals to the chamber walls $a_1,\ldots,a_d$ form a basis, have
+pairwise nonpositive inner products, and every nonzero product is at most
 $-1/2$. Their connected graph has no cycle: summing the normals on a
 cycle would have nonpositive squared norm. Choose a leaf $i$ and its
-neighbor $j$. Let $q_i$ be the radial normalization of the basis vector
+neighbour $j$. Let $q_i$ be the radial normalization of the basis vector
 dual to $a_i$. The other wall reflections fix $q_i$ and act irreducibly
 on its angular tangent space: their normals span that space and their
 graph is connected. Irreducibility here is independent of the positive
@@ -1370,11 +1364,7 @@ Let $H$ be the connected intrinsic angular isometry group of the section, a comp
 In the zero case the nonzero isotropy algebra injects into
 $\so(T_{q_i}\Sigma_S)$ and is normalized by the wall reflections.
 Lemma~\ref{new:reflection} makes it the full rotation algebra. A
-compact Riemannian manifold with this isotropy has at most one further
-common fixed point: the group is transitive on each distance sphere,
-and a singleton distance sphere before a farther point contradicts
-smoothness and uniqueness of minimizing geodesics after rotating their
-initial segments. However, the Weyl orbit of $q_i$ consists of common
+compact Riemannian manifold with this isotropy has at most one common fixed point besides $q_i$. The isotropy acts transitively on the distance spheres about $q_i$, so a sphere containing another common fixed point consists of that point alone. If there were a farther fixed point, rotate the initial segment of a minimising geodesic to it. The rotated segment still reaches the nearer fixed point; it cannot be joined smoothly to the original remaining segment unless the two initial segments agree, by uniqueness of geodesics. However, the Weyl orbit of $q_i$ consists of common
 fixed points of $H$ and has at least three elements, since it spans
 the $d$-dimensional irreducible section. This is impossible.
 
@@ -1388,13 +1378,13 @@ connected sphere of dimension at least two. Lemma~\ref{new:reflection}
 now gives full rotational isotropy, so sectional curvature is constant.
 
 At the other vertex $q_j$, the leaf reflection $r_i$ flips $a_i$ and
-fixes every other tangent normal. It kills all cubic components with
+fixes every other tangent normal. It forces all these cubic components to vanish with
 one or three copies of $a_i$. For $k\ne i,j$, the reflection $r_k$
 fixes $a_i$ and flips $a_k$, killing $C(a_i,a_i,a_k)$.
 Thus $C_{a_i}=0$. The Hessian Gauss equation gives sectional curvature
 one on planes containing $a_i$, determining the constant.
 
-It remains to recover quadraticity in the section's linear structure.
+It remains to show that $E|_S$ is quadratic in the linear coordinates of the section.
 Let $L=\{E|_S\le1/2\}$ and $\omega_d=\vol(B^d)$. Its centroid is zero,
 because it is fixed by every wall reflection. The complete unit-round
 indicatrix develops its Hessian cone to Euclidean space, so
@@ -1420,13 +1410,12 @@ group.
 \end{proof}
 
 \begin{corollary}\label{new:angular-dichotomy}
-In rank at least three, either $E$ is a positive scalar multiple of
+When the rank is at least three, either $E$ is a positive scalar multiple of
 $b(y,y)/2$, or every intrinsic angular Killing field is tangent to
 the regular $\mathcal K$-orbits.
 \end{corollary}
 \begin{proof}
-A nonzero projected field in Lemma~\ref{new:projection} makes the
-section energy scalar quadratic by Lemma~\ref{new:section-dichotomy}.
+If the projection in Lemma~\ref{new:projection} is nonzero, Lemma~\ref{new:section-dichotomy} shows that $E|_S$ is a scalar multiple of $b|_S$.
 Orbit saturation gives the same formula on $V$. If every projection
 vanishes, conjugating fields by $\mathcal K$ transfers orbit tangency
 from the section to every regular point.
@@ -1439,7 +1428,7 @@ $\mathcal K$-orbits is linear in the original fibre coordinates.
 \end{lemma}
 \begin{proof}
 Near a regular $q\in S$ use orbit--section coordinates
-$\Phi(t,s)=k(t)s$. Group proportional restricted roots and normalize
+$\Phi(t,s)=k(t)s$. Group proportional restricted roots together and normalize
 their representatives by $\alpha(q)=1$. In effective orbit parameters
 the differential of $k$ gives an invertible solder $J(t)$, independent
 of $s$. The Hessian orbit metric is
@@ -1448,7 +1437,7 @@ of $s$. The Hessian orbit metric is
  \qquad f_\alpha(s)=\alpha(s)\alpha(p_s),\qquad
  p_s=b^{-1}dE_s\in S,
 \]
-where $b_\alpha$ are fixed positive forms. For a nonreduced root system
+where the $b_\alpha$ are fixed positive forms. For a nonreduced root system
 the proportional roots are combined with their fixed relative
 factors. The Euclidean orbit metric has the same forms with
 coefficients $\alpha(s)^2$. Orbit and section directions are
@@ -1469,7 +1458,7 @@ project onto their plane. For unit normals $\hat a,\hat b'$,
 \]
 The reflected points have the same energy as $q$ and at least one
 differs from $q$. Strict convexity therefore gives $dE_q(P_0q)>0$.
-If $cf_\alpha=df_\beta$ locally, with $c,d>0$, set
+If $cf_\alpha=df_\beta$ holds locally, with $c,d>0$, set
 $D=c\,a\otimes\alpha-d\,b'\otimes\beta$. Then $dE_s(Ds)=0$ and the
 determinant $\Delta$ of $D$ on this plane is negative.
 Cayley--Hamilton and differentiation in $Dq$ give
@@ -1503,7 +1492,7 @@ linear, then $B_{x_0}=0$.
 For a fixed base label $u$, the infinitesimal canonical transport in
 these frames is
 $X_u(y)=-N(x_0,y)u-(dQ_{x_0}[u])y$. Its energy and Hessian evolution
-equations have $\mathcal K$-invariant right sides. Its normalized Haar
+equations have $\mathcal K$-invariant right-hand sides. Its normalized Haar
 average $W_u$ therefore satisfies the same equations and is
 $\mathcal K$-equivariant with the label $u$ held fixed. Their difference
 is an energy-tangent Hessian Killing field, hence linear.
@@ -1524,7 +1513,7 @@ Lemma~\ref{new:stable-alignment} supplies the frames. A quadratic fibre has $B=0
 Corollary~\ref{new:angular-dichotomy} and
 Lemma~\ref{new:orbit-linearity} make every angular Killing field linear.
 Proposition~\ref{new:haar-elimination} again gives $B=0$. This excludes
-the last nonzero-curvature configuration on the same stable base open.
+the last nonzero-curvature configuration on the same stable open subset of the base.
 
 
 \begin{proposition}[Flatness on the non-Berwald region in Case II]
@@ -1541,11 +1530,11 @@ its curvature fields have the whole-fibre linear form
 \end{proposition}
 \begin{proof}
 Suppose $\mathcal V=\{x\in\mathcal O:R_x\not\equiv0\}$ is nonempty.
-Restrict to a smaller nonempty base open on which
+Restrict to a smaller nonempty open subset of the base on which
 Lemma~\ref{new:stable-alignment} supplies the supported curvature
 decomposition and smooth aligned group frames. Intrinsic
 nontransitivity holds throughout this open by the Case II
-assumption; no round-cone symmetry criterion is needed here.
+assumption..
 
 If a proper active factor occurs,
 Lemmas~\ref{new:proper-factor-recovery} and~\ref{cx:moment-rigidity},
@@ -1569,10 +1558,9 @@ frames, contradicting $\mathcal O$. These cases exhaust the supported
 curvature decompositions. Hence $\mathcal V$ is empty.
 \end{proof}
 
-Every restriction above is to a smaller nonempty base open inside a
+Every restriction above is to a smaller nonempty open subset of the base inside a
 proposed counterexample region. No angular boundary conclusion is
-inferred from a generic decomposition. The resulting vanishing of
-$R$ holds on each entire slit fibre over $\mathcal O$. Canonical
+inferred from a generic decomposition. Thus $R$ vanishes on each entire slit fibre over $\mathcal O$. Canonical
 horizontal transport therefore supplies the common angular metric
 of Lemma~\ref{lem:common-product}; insertion-rank and angular-curvature
 arguments are applied only after this whole-fibre comparison has
@@ -1581,9 +1569,9 @@ been established.
 
 \section{Case II: canonical comparison and angular curvature}\label{v2:nontrans-angular}
 
-Continue under the nontransitivity assumption of Case II. Suppose that $\mathcal O$ is nonempty and choose a small base ball $D\subset\mathcal O$. Proposition~\ref{cx:exclusion} gives vanishing canonical nonlinear curvature on the entire slit over $D$. Lemma~\ref{lem:common-product} therefore gives a canonical horizontal product $D\times\Sigma$, with common angular metric $h$. Its connected intrinsic isometry group remains nontransitive by Lemma~\ref{v2:isometry-type}.
+Continue under the nontransitivity assumption of Case II. Suppose that $\mathcal O$ is nonempty and choose a small base ball $D\subset\mathcal O$. Proposition~\ref{cx:exclusion} shows that the canonical nonlinear curvature vanishes on the entire slit over $D$. Lemma~\ref{lem:common-product} therefore gives a canonical horizontal product $D\times\Sigma$, with common angular metric $h$. Its connected intrinsic isometry group remains nontransitive by Lemma~\ref{v2:isometry-type}.
 
-Lemma~\ref{lem:fullinsertion} supplies a nonempty total full-insertion open set $\mathcal F$. For each of its connected components $\Omega$, Proposition~\ref{prop:scalar-component} gives one constant $\kappa$ with $R^h=\kappa R_0$ on $\Omega$. This conclusion concerns the actual component, rather than the whole indicatrix. In particular, nontransitivity alone does not rule out a local unit-curvature patch. The next corollary uses the continuation theorem to exclude the unit value.
+Lemma~\ref{lem:fullinsertion} supplies a nonempty total full-insertion open set $\mathcal F$. For each of its connected components $\Omega$, Proposition~\ref{prop:scalar-component} gives a single constant $\kappa$ with $R^h=\kappa R_0$ on $\Omega$. This conclusion concerns the actual component, rather than the whole indicatrix. In particular, nontransitivity alone does not rule out a local unit-curvature patch. The next corollary uses the continuation theorem to exclude the unit value.
 
 
 \begin{corollary}[The unit value in the nontransitive case]\label{v2:nontrans-unit}
@@ -1597,24 +1585,19 @@ is nontransitive. If $\Omega$ is a nonempty connected component of the full-inse
 If $\kappa=1$, the component $\mathcal U=\Omega$ has exactly the properties of the unit-curvature component specified after Definition~\ref{rd:ranks}. Theorem~\ref{rd:exclusion} excludes such a component.
 \end{proof}
 
-Thus the nontransitive case leaves only the values $\kappa\ne1$ on a full-insertion component. Their exclusion is the nonunit angular-curvature argument below.
+Thus the nontransitive case leaves only the values $\kappa\ne1$ on a full-insertion component. The next section rules out the remaining values.
 
 
 \section{Nonunit angular curvature in Case II}\label{nu:section}\label{nu:algebra-section}
 
 We continue Case II on a full-insertion component supplied by Section~\ref{v2:nontrans-angular}. Corollary~\ref{v2:nontrans-unit} has excluded the unit value; we now treat the remaining values of the angular curvature.  The
 distinction between positive and Lorentzian augmented metrics is made only
-where it is needed.  In particular, the local calculation below excludes every
-nonnegative value of the angular curvature other than one; a separate positive
-curvature continuation argument is unnecessary.
+where it is needed.  The local calculation below excludes every nonnegative value other than one.
 
 Let the dimension of the Finsler manifold be $n\geq4$, and put $m=n-1$.
 We work over a sufficiently small base neighbourhood $D$ on which the
 canonical nonlinear curvature vanishes on every punctured tangent fibre.
-The energy $E=F^2/2$ is smooth and strongly convex on every entire punctured
-fibre.  The canonical horizontal flows identify its entire unit indicatrices
-with one compact manifold $\Sigma$.  In this identification their positive
-angular Hessian metric is one metric $h$ on $\Sigma$, independent of $x\in D$.
+The energy $E=F^2/2$ is smooth and strongly convex on each punctured tangent fibre.  The canonical horizontal flows identify the unit indicatrices with a single compact manifold $\Sigma$. The induced angular Hessian metric $h$ on $\Sigma$ is independent of $x\in D$.
 The existence of this comparison uses short flows and compactness of a single
 unit indicatrix, rather than completeness or compactness of the base.
 The pulled-back Cartan cubic is denoted by $C=C(x,q)$.
@@ -1642,17 +1625,16 @@ The angular insertion map of $B$ at $(x,q)$ is
        \operatorname{Sym}^3T_q^*\Sigma,
  \qquad X\longmapsto B(X,\cdot,\cdot,\cdot).
 \]
-We say that $B$ has full angular insertion if $\ker\mathcal I_B=0$.
+The angular insertion rank of $B$ is full if $\ker\mathcal I_B=0$.
 Let $\Omega$ be a nonempty connected component of this open locus.
 Throughout this section the angular scalar-rigidity result established earlier
 is supplied by Proposition~\ref{prop:scalar-component} on $\Omega$: $h$ has constant sectional curvature $\kappa$ there,
-and $\kappa$ is constant on the connected total component $\Omega$.
+with the same value of $\kappa$ throughout $\Omega$.
 We assume $\kappa\ne1$.
 \end{definition}
 
 The assertion about $\kappa$ is local to $\Omega$.  In particular, it does
-not assert constant curvature on the entire compact indicatrix.  No analytic
-continuation will be used to strengthen this assertion.
+not assert constant curvature on the entire compact indicatrix.
 
 
 At a point of $\Omega$, write $W=T_q\Sigma$ and set
@@ -1668,7 +1650,7 @@ Define a commutative multiplication by
  e*U=U,\qquad
  X*Y=C_XY+L^{-1}h(X,Y)e\quad (X,Y\in W).
 \end{equation}
-The sign of the augmented metric is positive definite if $\kappa>1$,
+The augmented metric is positive definite if $\kappa>1$,
 and is Lorentzian, of index one, if $\kappa<1$.
 
 \begin{lemma}\label{nu:associative}
@@ -1718,13 +1700,13 @@ For clarity, a finite-dimensional commutative real algebra is called
 In the Lorentzian case a semisimple algebra with invariant nondegenerate
 pairing has either $n$ real one-dimensional ideals, exactly one negative,
 or one complex two-dimensional real ideal of index one and $n-2$
-positive real ideals.  Indeed distinct factor ideals are orthogonal;
+positive real ideals.  Indeed, distinct factor ideals are orthogonal;
 a complex field with invariant pairing has equal positive and negative
 indices, and each negative real factor contributes one negative index.
 
 On a semisimple open subset choose smooth primitive lines after complexifying
 if necessary.  A separating multiplication operator produces their smooth
-projectors.  Choose bilinearly orthonormal vectors $f_i$ and nonzero functions
+projectors.  Choose vectors orthonormal with respect to the bilinear form $f_i$ and nonzero functions
 $a_i$ so that
 \begin{equation}\label{nu:frame}
  \ip{f_i}{f_j}=\delta_{ij},\quad
@@ -1753,10 +1735,9 @@ angular coordinates.
 \section{The exact frame equations}\label{nu:rows-section}
 
 Write $H_X$ for the horizontal derivative in the base direction given
-by the actual fibre representative of $X$, and $V_X$ for angular
-differentiation in $X$ at fixed base.  These are different operations
-even when their labels agree.  The actual parametrization of the
-indicatrix is $y=y(x,q)$, with solder $\iota X=d_qy(X)$.
+by the fibre representative of $X$, and $V_X$ for angular
+differentiation in $X$ with the base point fixed.  These are different operations
+even when their labels agree.  The parametrisation of the indicatrix is $y=y(x,q)$, with solder $\iota X=d_qy(X)$.
 Its affine differentiation formula is
 \begin{equation}\label{nu:solder}
  D_Y(\iota X)=\iota(\nabla^h_YX-C_YX)-h(X,Y)y.
@@ -1897,7 +1878,7 @@ $A_i^D,B_i^D,G_D,K_D$ satisfying
 The graph of nonzero $\alpha$ edges is connected: otherwise a
 nontrivial linear combination of its component units, perpendicular
 to $e$, annihilates every edge difference and is a $B$-insertion
-radical.  On any proposed nonempty bad open set, a finite refinement
+radical.  On any nonempty open subset where the desired density fails, a finite refinement
 makes every edge either identically zero or nowhere zero.  The first
 equation of \eqref{nu:four-rows} on an absent edge gives
 $\alpha_{ik}\alpha_{jk}=0$.  Hence there is no induced path of length
@@ -1913,7 +1894,7 @@ Nor can all $P_{ij}$ lie on a line on a nonempty open subset.
 The vertical-line possibility, with all $\alpha$ equal to $p$, gives
 $H_kp=a_kp^2$ and contradicts $\sum a_kH_k=0$ and $L\ne0$.
 For the other possibility write $\beta=\lambda\alpha+\nu$.
-The shifted rows reduce to
+After substituting $\beta=\lambda\alpha+\nu$, the equations reduce to
 \begin{align*}
  H_k\nu+\alpha_{ij}H_k\lambda
      &=a_k(\nu-L^{-1})\alpha_{ij},\\
@@ -1928,7 +1909,7 @@ For each fixed $k$ the complementary labels contain at least three vertices. Sin
 \]
 Apply $\sum a_kH_k=0$ to $\lambda$ and use $\sum a_k^2=L\ne0$ to obtain $\nu=L^{-1}$. The equation for $V_k\nu$ then implies $\kappa=L^{-1}$, contrary to $L^{-1}=\kappa-1$.
 
-Symmetry in $i,j$ of the shifted mixed row implies collinearity of the
+Symmetry in $i,j$ of the shifted mixed equation implies collinearity of the
 three edge points of each triangle.  Choose a reference label $p$.
 A noncollinear triple of the star points $P_{pi}$ exists, since an
 entire collinear star would put all edges on the same line.
@@ -1996,7 +1977,7 @@ brackets to their off-axis affine derivatives gives
  \qquad H_\circ G_H=H_\circ K_H=0.
 \]
 Since angular vertical derivatives of $G_V$ vanish, write
-$G_V=\gamma(x)$.  In the actual comparison $H_\circ$ differentiates
+$G_V=\gamma(x)$.  In the comparison $H_\circ$ differentiates
 in the base direction $y$, so $G_H=-d_x\gamma(y)$.
 Angular horizontal derivatives and the radial horizontal derivative
 of $G_H$ vanish.  Hence every constant base vector $v$ gives
@@ -2019,7 +2000,7 @@ proportional to $d_x\gamma$.  Evaluation on $y$ forces the
 proportionality coefficient to be zero, contradicting strong
 convexity.  Equivalently the Legendre map has invertible derivative
 $g_y$ and cannot send an open cone into a fixed line.
-All projective data are smooth. Equivalently, the smoothness of the base function $\gamma$ follows by sampling its linear differential identity on a smoothly varying basis. If a temporary affine normalization is complex, the same fixed-covector argument applies to its real and imaginary parts. Consequently $d_x\gamma=0$ and $G_H=0$.
+The projective data are smooth. In particular, the smoothness of the base function $\gamma$ follows by sampling its linear differential identity on a smoothly varying basis. If a temporary affine normalization is complex, the same fixed-covector argument applies to its real and imaginary parts. Consequently $d_x\gamma=0$ and $G_H=0$.
 
 \end{proof}
 
@@ -2053,8 +2034,7 @@ If every $B$ is zero, all members have image in the first two
 coordinates.  Otherwise write $B=\ell r^t$ for the common isotropic
 vector $\ell$.  On the nonempty open set where $B\ne0$, the next
 Schur coefficient implies
-$(J^{-1}\ell)^tA(J^{-1}\ell)=0$.  This is linear in $T$, so holds
-for every member.  Put $q=J^{-1}\ell$.  Since $q^t\ell=0$,
+$(J^{-1}\ell)^tA(J^{-1}\ell)=0$.  This is linear in $T$, so it holds for every member.  Put $q=J^{-1}\ell$.  Since $q^t\ell=0$,
 the symmetric $2\times2$ matrices with $q^tAq=0$ are exactly
 $\ell\odot v$ with $v$ in the first two coordinates.  Together
 with $B=\ell r^t$ and $C=0$, this gives the claimed common factor
@@ -2080,7 +2060,7 @@ $z\ne0$ on the complete nonzero edge subset.
 Commuting the vertical equation yields
 $\nabla^h_Xz'=dX-\kappa\mathcal S X$ and $X(d)=-2\kappa h(z',X)$.
 
-Here is a local ambient realization, valid also for $\kappa=0$.
+We use the following local ambient realisation, valid also for $\kappa=0$.
 On $T\Sigma\oplus\R$ the connection
 \[
  \mathcal D_X(Z,s)=(\nabla^h_XZ+sX,\ X(s)-\kappa h(X,Z))
@@ -2092,8 +2072,7 @@ $w$ such that
 \[
  d^2w(X,Y)=dw(\nabla^h_XY)-\kappa h(X,Y)w.
 \]
-The map $(r,q)\mapsto rw(q)$ is a local open real cone
-parametrization, including the flat case.  The preceding equations
+The map $(r,q)\mapsto rw(q)$ is a local parametrisation by an open real cone, including the flat case.  The preceding equations
 then give $\mathcal S=P_w\mathcal M(x)P_w^*$ for an ambient symmetric tensor
 $\mathcal M$ independent of $q$.
 
@@ -2130,7 +2109,7 @@ $QA=\rho I+w\otimes d\rho$ and $d\rho(w)=0$.
 
 The angular projection of $A^{-1}d^2\Phi_x(X,Z)$ is now
 $(d\log\rho)(X)Z+(d\log\rho)(Z)X$.
-By the actual affine Hessian Gauss formula this is $-C_XZ$.
+By the affine Hessian Gauss formula this is $-C_XZ$.
 Lowered symmetry, evaluated at two orthogonal unit vectors, forces
 $d\rho=0$.  Therefore $C=0$ and the Hessian Gauss equation gives
 $\kappa=1$, a contradiction.  This proves the constant-time
@@ -2149,8 +2128,8 @@ well.  This is the constant-time case just excluded.
 \section{The normalized mixed equations}\label{nu:normalized-section}
 
 We now restrict to an open subset where $k=K_H\ne0$.
-Center the times by $\sum_i t_i=0$.
-In a conjugation-compatible affine gauge, the centered square
+Centre the times by $\sum_i t_i=0$.
+In a conjugation-compatible affine gauge, the centred square
 $J=\sum_i t_i^2$ is real but need not be positive.  Nevertheless
 $J\ne0$ on a dense open subset.  At $J=0$, the horizontal derivative
 of \eqref{nu:own-axis} is
@@ -2178,23 +2157,19 @@ Write
 where $r_i$ now denotes the first ordinate in \eqref{nu:divided}.
 Set $h_i=\gamma t_i+l$; this scalar notation does not denote the
 angular metric.  Differentiating the two conditions
-\eqref{nu:normalized-times} in \eqref{nu:own-axis} yields, on every
-label including its own label,
+\eqref{nu:normalized-times} in \eqref{nu:own-axis} gives, for every pair $i,j$ including $i=j$,
 \begin{equation}\label{nu:all-times}
  H_it_j=\frac{k}{a_i}(t_it_j+n^{-1}-\delta_{ij}),\qquad
  V_it_j=\frac{h_i}{a_i}(t_it_j+n^{-1}-\delta_{ij}).
 \end{equation}
-In particular the own-label terms have not been discarded.  The
-same-type equations imply
+The same-type equations imply
 \begin{equation}\label{nu:scale-derivatives}
  H_ik=k^2t_i/a_i,\qquad
  V_il=h_i(lt_i-\gamma/n)/a_i.
 \end{equation}
 
 \begin{lemma}\label{nu:mixed-calculation}
-On the normalized open subset, $\gamma=-1$.  There are real,
-affine-gauge invariant fields $\zeta\in T\Sigma$ and
-$M\in\operatorname{End}(\mathcal A)$ such that
+On the normalized open subset, $\gamma=-1$.  There are real fields $\zeta\in T\Sigma$ and $M\in\operatorname{End}(\mathcal A)$, invariant under affine gauge transformations, such that
 \begin{align}
  &\nabla^H\zeta=0,\qquad
    \nabla^h_X\zeta=h(\zeta,X)\zeta+\kappa X,\label{nu:height}\\
@@ -2239,7 +2214,7 @@ After moving the bracket to the derivative side, coefficient comparison
 is $D(sz+n^{-1})-A(tz+n^{-1})=0$.  The two complementary values
 of $z$ give $A=D=0$ since $s\ne t$, which is
 \eqref{nu:switch}.  There are two distinct complementary times
-because $n\ge4$.  The radial term kills the pinned times but
+because $n\ge4$.  The radial term annihilates the pinned times but
 contributes to the correct scalar bracket used here.
 
 The first line shows that
@@ -2257,7 +2232,7 @@ Lemma~\ref{nu:projective}.  Division by $\gamma$ is therefore
 legitimate.
 
 For the following calculation $W_i=V_i-\nu H_i$ is only a
-derivative abbreviation, not a new comparison connection.
+shorthand for a differential operator, not a new comparison connection.
 Quotient differentiation of \eqref{nu:switch} and
 \eqref{nu:scale-derivatives} gives
 \begin{align*}
@@ -2267,7 +2242,7 @@ Quotient differentiation of \eqref{nu:switch} and
  W_kw_i&=\gamma a_k(R_k+L^{-1})w_i
           +\gamma w_k(n^{-1}-\delta_{ki})/a_k.
 \end{align*}
-Insert \eqref{nu:gamma-incidence} into the four edge rows.  For
+Insert \eqref{nu:gamma-incidence} into the four edge equations.  For
 $j\ne k$ all nonconstant terms cancel to give
 \begin{align}
  H_kR_j&=a_k\alpha_{jk}(R_j-R_k),\notag\\
@@ -2290,9 +2265,7 @@ and adding the rotation of $f_j$ cancels the first line of
 remaining component.  Thus $\nabla^H_{E_k}\zeta=0$.
 The radial equations give $H_\circ r_i=H_\circ k=0$ after weighted
 centering, and $\omega(H_\circ)=0$, so also
-$\nabla^H_\circ\zeta=0$.  All actual base directions are spanned
-by these angular directions and the radial one.  Hence $\zeta$ is
-fully horizontally independent in the actual comparison.
+$\nabla^H_\circ\zeta=0$.  The angular directions and the radial direction span the base tangent space. Hence $\zeta$ is horizontally constant in the canonical comparison.
 
 The second line of \eqref{nu:R-derivatives}, with the vertical
 rotations included, similarly gives the vector identity
@@ -2305,7 +2278,7 @@ Its left side and all terms other than $C$ are horizontally
 independent; $\gamma,L,\kappa$ are constant.  Differentiating in
 any constant real base direction $v$ yields
 $(1+\gamma)B(v,\zeta,\cdot,\cdot)=0$.
-If $\zeta=0$, all centered $R_i$ vanish and the complete nonzero
+If $\zeta=0$, all centred $R_i$ vanish and the complete nonzero
 edge graph contradicts
 $\alpha_{ij}=(R_i-R_j)/(w_i-w_j)$.
 Full angular insertion therefore forces $\gamma=-1$.
@@ -2323,7 +2296,7 @@ corresponding $\beta$ expression vertically.  Inserting
 of \eqref{nu:matrix-equations}; the displayed diagonal derivatives
 give its remaining entries.  The radial shear gives $H_\circ M=\Id$.
 
-Finally consider an affine regauge $t_i'=ct_i+s$.
+Finally consider an affine gauge transformation $t_i'=ct_i+s$.
 Its own-label correction gives $G_D'=G_D$,
 $K_D'=cK_D-sG_D$.  The weighted first ordinate scales by $c$.
 Consequently $\zeta$ is unchanged and
@@ -2331,7 +2304,7 @@ $m_i'=m_i+(1+\gamma)s/(ck)$.
 At $\gamma=-1$ both $M$ and $\zeta$ are unchanged.
 Conjugation-compatible affine pinning therefore proves that they are
 real, even if the intermediate square-normalizing factor is
-imaginary.  
+imaginary.
 \end{proof}
 
 \section{The local negative-curvature identity}\label{nu:negative-section}
@@ -2347,18 +2320,17 @@ is impossible for $0\le\kappa<1$.
 \end{proposition}
 
 \begin{proof}
-Only the original local equations already proved are used.  Put
+  Put
 \[
  \chi=\ip{Me}{e}/L,\qquad u=PMe,
 \]
-where $P$ is angular projection.  From \eqref{nu:Gamma},
+where $P$ is the angular projection.  From \eqref{nu:Gamma},
 \[
  \Gamma_Xe=LC_\zeta X+\tfrac12X
                   +\tfrac32h(\zeta,X)e,\qquad
  \Gamma_X^*e=\tfrac12X+\tfrac32h(\zeta,X)e.
 \]
-For a constant actual base vector $v=v_\circ y+A$, its energy
-decomposition at the point, the matrix equations give
+Write a constant base vector $v$ at the point as $v=v_\circ y+A$, with $A$ in the angular space. The matrix equations give
 \begin{equation}\label{nu:chi-identities}
  H_v\chi=v_\circ-3h(\zeta,A),\qquad
  \nabla^H_vu=-(\Id+LC_\zeta)A,
@@ -2366,7 +2338,7 @@ decomposition at the point, the matrix equations give
 \[
  V_X\chi=2C(\zeta,u,X)+h(u,X)/L+3\chi h(\zeta,X).
 \]
-Take $X$ independent of $x$ in the actual common product.
+Take $X$ independent of $x$ in the common product.
 Then $[H_v,V_X]\chi=0$.  Differentiation of the radial projection
 and \eqref{nu:solder} give
 \[
@@ -2413,7 +2385,7 @@ divide by three.  Invariance and associativity give
  \ip{\zeta}{\zeta*A*A}=\ip{\zeta*A}{\zeta*A},\qquad
  \zeta*A=C_\zeta A+L^{-1}h(\zeta,A)e.
 \]
-The differentiated second term contributes
+Differentiating the second term contributes
 $\norm{\zeta}_h^2\norm{A}_h^2+2h(\zeta,A)^2$.
 The first term contributes
 $L\norm{C_\zeta A}_h^2+h(\zeta,A)^2$.
@@ -2425,12 +2397,11 @@ Consequently
 Subtract \eqref{nu:N1} and \eqref{nu:N2} for nonzero real $A$.
 This proves \eqref{nu:null-norm}.  The strict inequality follows
 from $\zeta\ne0$ and the positivity of the actual angular metric.
-No sign was assigned to the augmented pairing or to a complex
-square.  
+
 
 If $\kappa>1$, Lemma~\ref{nu:associative} supplies semisimplicity
 automatically, and \eqref{nu:null-norm} is an immediate local
-contradiction.  Thus no separate continuation argument for positive nonunit curvature is required.
+contradiction.
 \end{proof}
 
 \paragraph{Geometric interpretation.}
@@ -2443,7 +2414,7 @@ with $s>0$ by Lemma~\ref{new:local-development}.  In its hyperbolic
 quadric development, $s$ is the restriction of an ambient linear
 functional with dual vector $\ell$.  The identity
 $\langle\ell,\ell\rangle=|\nabla^hs|_h^2+\kappa s^2=0$ makes $\ell$
-nonzero and null.  The levels of $s$ are local horospheres centered at
+nonzero and null.  The levels of $s$ are local horospheres centred at
 the ideal point determined by this null line.
 
 \section{A component cannot be everywhere nonsemisimple}\label{nu:nil-section}
@@ -2451,8 +2422,7 @@ the ideal point determined by this null line.
 \begin{proposition}\label{nu:nil-exhaustion}
 If $\kappa<1$, the connected full-insertion component $\Omega$
 contains a point at which the augmented Cartan algebra is semisimple.
-This conclusion does not assert semisimplicity at every point of
-$\Omega$ or continuation through an arbitrary nilpotent degeneration.
+
 \end{proposition}
 
 \begin{proof}
@@ -2483,7 +2453,7 @@ one-dimensional ideals on $\Omega$.  This maximum is attained,
 since it is an integer between zero and $n-1$.
 Their idempotents persist smoothly: the derivative of $r*r-r$
 in $r$ is $2\mathcal L_r-\Id$, an involution.
-Distinct persisted idempotents remain orthogonal, because their
+The distinct idempotents obtained by continuation remain orthogonal, because their
 product is an idempotent near zero, which is the isolated zero
 solution of the same equation.  Thus the maximum-$p$ locus is open.
 On it the residual multiplication trace divided by the residual
@@ -2506,7 +2476,7 @@ $s_i>0$, $\ip{f_i}{f_j}=\delta_{ij}$, and put
 \]
 Then $u\in W$, $\norm{u}_h^2=\delta$, and the $E_i$ are
 orthonormal and perpendicular to $u$.
-The space $S$ is positive definite.  In the residual local factor,
+The restriction of the pairing to $S$ is positive definite.  In the residual local factor,
 multiplication on the radical modulo its null socle is both
 self-adjoint and nilpotent, so it vanishes.  Pairing with the
 residual unit then gives $X*Y=h(X,Y)\eta$ for $X,Y\in S$.
@@ -2541,7 +2511,7 @@ For example $D_u\in S$ is killed by comparing the direct
 derivative on $S^3$ with the displayed pure-axis expression.
 Comparison on two orthogonal vectors of $S$ makes the remaining
 shape operator scalar; the cases $\dim S\le1$ are automatic.
-The same calculation horizontally has coefficients $\lambda_i$
+The horizontal calculation is identical, with coefficients $\lambda_i$
 instead of $d_i$.
 Differentiating the two repeated-axis expressions gives
 \[
@@ -2572,7 +2542,7 @@ All these statements follow by choosing the derivative slot so
 that the cubic under differentiation has distinct exterior
 arguments in \eqref{nu:nil-cubic}.
 If there are no positive axes, a single insertion of $u$ in the displayed
-formula makes $u$ a nonzero radical.  This contradicts full insertion.
+formula shows that $u$ is a nonzero vector in the radical.  This contradicts full insertion.
 Consequently there is at least one positive axis, so $p\ge1$.
 
 Choose, within the maximum-$p$ locus, a point where the number of
@@ -2608,7 +2578,7 @@ For any active $i$, the pure slot $B(X,E_i,E_i,E_i)=0$ gives
 $x_u=\sum_I t_I\sum_{j\in I}s_j^2$, since every edge from $i$ to a
 remaining component vanishes. Substitution in \eqref{nu:nil-slots}
 gives the converse, and disjoint axis supports give a direct sum.
-If $S=0$, its insertion tests are vacuous and $X_S=0$ holds directly. In the preceding residual shape calculation, a vector perpendicular to the residual axis with zero positive-axis components is then zero; if $\dim S=1$, scalarity of its shape operator is automatic.
+If $S=0$, its insertion tests are vacuous and $X_S=0$ holds directly. In the preceding residual shape calculation, a vector perpendicular to the residual axis with zero positive-axis components is then zero; if $\dim S=1$, its shape operator is automatically scalar.
 
 The actual radial field $d=H_\circ$, $h_u$, and $v$ satisfy
 \begin{equation}\label{nu:nil-brackets}
@@ -2625,7 +2595,7 @@ equation along its angular geodesics.  Thus
  v^2s_i+\kappa\delta s_i=0,\qquad
  h_us_i(t)=h_us_i(0)e^{-\delta t}.
 \end{equation}
-For the last identity apply $d$ to the scalar second-order
+For the last identity, apply $d$ to the scalar second-order
 equation and use \eqref{nu:nil-brackets}; the result is
 $v(h_us_i)=-\delta h_us_i$.
 
@@ -2647,7 +2617,7 @@ and $C_uE_i=\delta E_i$.  If $j\in Z$, it gives
 \end{equation}
 To verify the last equation, first obtain
 $(v+\delta)D_i=-d_iD_i$ for $i\in Z$ by evaluating
-\eqref{nu:nil-mixed} on three $E_i$ entries.
+\eqref{nu:nil-mixed} in the three $E_i$ slots.
 The mixed curvature equation on $u$ gives $H_id_i=0$ on the
 fixed-support open subset; here every derivative of
 $\lambda_i\equiv0$ vanishes.  For a nonzero edge joining two
@@ -2690,13 +2660,13 @@ At that endpoint the identities
 \]
 hold by continuity of the actual product.  Thus the positive
 primitive lines survive and the endpoint still has a nonzero
-square-zero element.  Maximality of $p$ allows no additional
+square-zero element.  Maximality of $p$ precludes any additional
 positive primitive line.  The implicit-function construction and
 residual trace therefore give the same smooth local algebraic
 description at the endpoint, with the same $u,E_i,c_i$.
 Maximality of the active support allows no new active label;
 its surviving values are also obtained from
-$-B(u,E_i^3)/c_i$.  The marked description restarts, and uniqueness
+$-B(u,E_i^3)/c_i$.  The marked local description can be restarted, and uniqueness
 of the angular geodesic contradicts the proposed first departure.
 This proves persistence up to $T_0$, by tensor rank restoration
 at every possible finite intermediate endpoint.
@@ -2715,7 +2685,7 @@ $-\delta\pm\sqrt{\delta^2-\delta}$ have negative real parts.
 In the repeated-root case the polynomial factor does not alter decay.
 Thus $y(t)\to0$, contradicting the positive distance of the compact
 unit indicatrix from zero.
-The supposition of everywhere nonsemisimplicity is impossible.
+The assumption that every algebra is nonsemisimple therefore leads to a contradiction.
 
 \end{proof}
 
@@ -2753,7 +2723,7 @@ and $\kappa<0$.  A finite-length angular curve in it is
 the following holds:
 \begin{enumerate}
 \item The algebra is real split, and the eigenvalue on its negative
-primitive ideal stays separated from all spectators.  A positive
+primitive ideal stays separated from the remaining (spectator) eigenvalues.  A positive
 lower bound for its absolute logarithmic gaps to same-sign
 spectators suffices.
 \item The real form $b_M(U,V)=\ip{MU}{V}$ is definite.
@@ -2768,15 +2738,15 @@ to zero.
 \begin{lemma}\label{nu:protected-endpoint}
 Along a finite-length spectrally protected angular curve, $M,\zeta$
 have finite limits, $M$ remains invertible at the endpoint, and
-the endpoint augmented algebra is semisimple of the incoming
+the augmented algebra at the endpoint is semisimple of the incoming
 type.  The actual quartic $B$ has full angular insertion there.
 \end{lemma}
 
 \begin{proof}
-The actual $h,C$ are smooth on the whole fixed indicatrix.
-The fixed numerical $L$ extends the augmented product smoothly
+The tensors $h,C$ are smooth on the fixed indicatrix.
+The constant $L$ extends the augmented product smoothly
 outside the constant-curvature open subset; associativity is
-not asserted there.  The norm and height equation of $\zeta$
+not asserted there.  The norm and height equations for $\zeta$
 give a bounded covariant derivative and a finite limit.
 In a parallel trivialization, the $M$ equation is a linear
 congruence equation with bounded coefficients, since
@@ -2785,17 +2755,16 @@ Its fundamental solution and inverse have finite limits.
 Thus $b_M$ has a nondegenerate congruence limit and $M$ has
 an invertible limit.
 
-On each incoming actual chart, $M$ commutes with every
+On each incoming chart, $M$ commutes with every
 $\mathcal L_X$.  Unit cyclicity gives
 \begin{equation}\label{nu:membership}
  MX=M\mathcal L_Xe=\mathcal L_XMe=(Me)*X,
  \qquad M=\mathcal L_{Me}.
 \end{equation}
-Actual curvature continuity gives the same $\kappa$ at the
+Continuity of the curvature gives the same $\kappa$ at the
 endpoint, so Gauss gives associativity there.
 Equation \eqref{nu:membership} passes to the limit.
-No membership of an independently continued operator beyond
-the endpoint has been presumed.
+This argument does not assume that $M$ extends beyond the endpoint.
 
 In the first protected case the isolated simple real root has
 a rank-one real Riesz projector at the endpoint.
@@ -2829,7 +2798,7 @@ definite and invariant under all actual multiplications.
 The commuting self-adjoint multiplications simultaneously
 diagonalize there.  If $Q$ projects to a common eigenspace,
 then $QX=Q\mathcal L_Xe=\mu(X)Qe$ makes it one-dimensional,
-with $Qe\ne0$.  Therefore the full endpoint algebra is
+with $Qe\ne0$.  Therefore the full algebra at the endpoint is
 semisimple of the same type, regardless of coincidences
 among spectator eigenvalues of $M$.
 At the endpoint choose an element $a$ whose multiplication
@@ -2877,25 +2846,21 @@ projectors are now the primitive projectors there.
 \begin{lemma}[Canonical reconstruction at a protected endpoint]
 \label{nu:reconstruction}
 Under the standing hypotheses, the limiting fields in
-Lemma~\ref{nu:protected-endpoint} extend to a total neighbourhood as
-the actual real, affine-gauge invariant fields $M,\zeta$ of
-Lemma~\ref{nu:mixed-calculation}.  All their local equations hold
+Lemma~\ref{nu:protected-endpoint} extend to a neighbourhood in the total space as the real fields $M,\zeta$ of Lemma~\ref{nu:mixed-calculation}, invariant under affine gauge transformations.  All their local equations hold
 there, including $M=\mathcal L_{Me}$, and the extensions agree
 canonically on overlaps.  Spectator eigenvalues of $M$ may coincide.
 No conclusion is asserted at an unprotected merger of the negative
 primitive eigenvalue, or when the protected complex phase tends to zero.
 \end{lemma}
 \begin{proof}
-Full insertion and the same scalar $\kappa$ on an actual total
-neighbourhood have already been recovered in
+Full insertion and the same scalar $\kappa$ on a neighbourhood in the total space have already been recovered in
 Lemma~\ref{nu:protected-endpoint}.  Its semisimple Cartan algebra has
 smooth primitive projectors of the Cartan product $\Pi_i$: apply the implicit function
 theorem to the idempotent equation and use a separating multiplication
 operator.  These projectors refer to the actual Cartan product,
 independently of any candidate extension of $M$.
 
-First work at the endpoint base.  On a small actual constant-curvature
-angular ball solve the height equation with its limiting value.  A
+First fix the base point of the endpoint. On a small angular ball of constant curvature, solve the height equation with its limiting value.  A
 local real quadric development of Lemma~\ref{new:local-development} gives a linear function $s$ with
 $s=1$ and $\dd s=-\zeta^\flat$ at the endpoint; it satisfies
 $(\nablah)^2s=-\kappa s h$.  After shrinking, the field
@@ -2914,7 +2879,7 @@ $\nabla^h e=0$ in the augmented connection give
 The right-hand side is self-adjoint as a map in $X$, and
 $w_{ij}\perp e$, hence $d\mu_i=0$.  The argument is bilinear for
 complex labels. On the angular ball choose $d\phi_i=\mu_i$.
-Choose an actual regular seed $q_0$ in the incoming open set near
+Choose a regular point $q_0$ in the incoming open set near
 a point of that tail, and set
 $\phi_i(q_0)=0$.  The diagonal vertical equations prescribe the
 smooth candidate
@@ -2923,10 +2888,9 @@ smooth candidate
  M=\sum_i m_i\Pi_i.
 \]
 In particular the candidate belongs to the actual multiplication
-algebra. It agrees with the incoming fields near the seed by
+algebra. It agrees with the incoming fields near $q_0$ by
 uniqueness of the height equation and the diagonal vertical equations.
-For nearby base values use the same angular seed and its smooth
-actual data, and take the smooth family of primitives defined by
+For nearby base values use the same angular seed and its smooth data, and take the smooth family of primitives defined by
 integration in a fixed small angular coordinate ball. The initial
 $\zeta$ is horizontally independent, so the height solution is also
 horizontally independent.
@@ -2953,8 +2917,8 @@ coordinate ball containing the seed, join it by a segment to a
 generic endpoint: segments to a dense set of endpoints avoid the
 finitely many pairwise wall intersections and meet each individual
 wall transversely, at most once.
-Consider a first possible failure of actual agreement on
-this path.  It lies on at most one repeated pair, so there are at
+Consider a first possible point where the fields fail to agree on
+this path.  At most one pair of indices coincides there, so there are at
 least three distinct times since $n\ge4$.
 
 At this point the incoming vertices
@@ -2963,8 +2927,7 @@ make $R_i$ and $-m_iR_i$ affine in the at least three distinct
 $m_i$, forcing $R_i$ to be constant.  Incidence gives equal $R_i$
 at a repeated pair, so this covers all labels.  Centering would then
 give $R_i=0$ for every $i$, contrary to $|\zeta|^2=-\kappa>0$.
-Choose three noncollinear anchors at distinct times.  The actual
-smooth slopes $P_{ij}=(\alpha_{ij},\beta_{ij})$ recover their
+Choose three noncollinear anchors at distinct times.  The smooth slopes $P_{ij}=(\alpha_{ij},\beta_{ij})$ recover their
 normalized times and ordinate vectors: with $t_p=0$, $t_q=1$,
 $r_p=0$, $r_q=P_{pq}$, solve
 \begin{equation}\label{nu:anchor}
@@ -2972,11 +2935,11 @@ $r_p=0$, $r_q=P_{pq}$, solve
 \end{equation}
 One fixed nonzero coordinate of the indicated slope difference is
 the denominator.  Every other vertex is recovered by two
-nonparallel anchor lines.  If its time duplicates one anchor, use
+nonparallel anchor lines.  If its time coordinate equals that of one anchor, use
 the other two.  Noncollinearity of the anchors guarantees a valid
 choice.  All denominators stay nonzero in a total neighbourhood.
-On each dense actual projective subset these formulas agree with
-the unique affine normalization of its actual divided differences.
+On each dense projective subset these formulas agree with
+the unique affine normalization of its divided differences.
 
 The absolute scale is recovered from a transverse horizontal
 derivative, rather than from a possibly collapsed spectator gap:
@@ -2986,31 +2949,26 @@ derivative, rather than from a possibly collapsed spectator gap:
 \end{equation}
 The numerator is a nonzero angular covector.  Its coefficients
 have sum zero, so the sole character relation cannot annihilate it.
-Some real $X$ detects it, also for complex anchors.  Since the
-incoming denominator has a finite nonzero limit, the actual smooth
-function on the left has a nonzero derivative at the limiting point.
-It therefore recovers $m_q-m_p$ smoothly nearby.  Every other
+A real vector $X$ detects this covector, even when the anchors are complex.  The incoming denominator has a finite nonzero limit, so $H_Xt_k$ has a nonzero limit at the endpoint. Solving for $m_q-m_p$ therefore recovers it smoothly nearby.  Every other
 difference follows from the normalized times; the first incidence
 equation and $\sum_iq_iR_i=0$ recover all $R_i$; an active equation
 $\beta_{ij}=-m_i\alpha_{ij}-R_j$ fixes the common offset of the
 $m_i$.  Thus both $M$ and $\zeta$ are smooth functions of the
-actual tensors and actual transverse derivatives on this total
-neighbourhood.
+the tensors and their transverse derivatives throughout this neighbourhood.
 
 The recovered fields agree with the canonical fields on the
-independently established dense actual projective sets.  Consequently
-their multiplication membership and their full first-order equations
-hold everywhere by continuity.  On an actual incoming total overlap
-they agree with the candidate; uniqueness of the height and diagonal vertical equations then gives agreement through the proposed simple wall, in
+projective sets whose density was established independently.  Consequently
+their membership in the multiplication algebra and their full first-order equations
+hold everywhere by continuity.  On an overlap with the incoming neighbourhood
+they agree with the candidate; uniqueness of the height and diagonal vertical equations then gives agreement across the proposed single-wall crossing, in
 each nearby base slice.  Hence it cannot be a first failure.
 
 Repeating this finite crossing argument reaches all generic endpoints
 in each slice.  Their complement consists of coincidence tests of
 positive codimension.  Continuity of the smooth candidate extends
 the equations and membership across simultaneous spectator walls.
-The extension is therefore an actual total neighbourhood, not just
-an extension along a fixed path.  Different fills agree on their
-dense actual projective subsets, because the recovered fields are
+The fields therefore extend to a neighbourhood in the total space, not merely along a fixed path.  Different local extensions agree on their
+dense projective subsets, because the recovered fields are
 affine-gauge invariant; continuity gives agreement everywhere.
 Conjugation gives the same reconstruction and proves its reality.
 This proves the lemma.
@@ -3038,7 +2996,7 @@ The diagonal matrix equation gives
 using real logarithms of moduli or local complex
 logarithms as appropriate.
 On a real unit angular vector every character is an
-eigenvalue of actual multiplication.  These eigenvalues
+eigenvalue of the multiplication operator.  These eigenvalues
 are bounded by a smooth auxiliary operator norm on the
 compact fibre.  Thus the following logarithmic-gap and
 phase derivatives have a uniform bound even if a
@@ -3061,16 +3019,16 @@ unit-speed angular curves is uniformly bounded by
 Join a point to a nearest point of the closed complement
 by a shortest full-indicatrix geodesic.  Its interior
 stays in the original open set.  A positive limiting $f$
-would protect the negative line and permit actual
+would protect the negative line and permit
 extension by Lemma~\ref{nu:reconstruction}, contrary to maximality.  Therefore
 $f\le Kd_h(\cdot,\partial U)$.
 Extension by zero is continuous on the compact
 indicatrix; if the open set is already the whole fibre,
 compactness applies directly.  There is a positive
 interior maximum.  At such a point the signed
-covectors $\pm(\mu_i-\mu_p)$ of all minimizing labels
+covectors $\pm(\mu_i-\mu_p)$ of all minimising labels
 are independent, being a subset of a simplex basis.
-A real tangent direction increases every minimizing
+A real tangent direction increases every minimising
 gap; the other gaps remain larger by continuity.
 This contradicts the maximum.
 
@@ -3091,7 +3049,7 @@ The exact eigenvalue equations also give
  (\norm{\zeta}_h^2-R_j-m_i\alpha_{ij})(m_i-m_j).
 \end{equation}
 For the global argument let $U$ be the maximal connected domain
-of the actual canonical fields on the fixed indicatrix on which
+of the canonical fields on the fixed indicatrix on which
 $b_M$ stays definite with its given sign. Lemma~\ref{nu:reconstruction}
 gives agreement of the fields on overlaps, including at repeated
 positive spectator values. If $U$ is proper, join an interior point
@@ -3124,7 +3082,7 @@ boundary.  A nonempty level $\theta=\theta_0$ with
 $0<\theta_0<\pi$ is thus a closed subset of the compact
 indicatrix.  It is regular since the two characters
 are distinct.
-On it consider the smooth symmetric function
+On it, consider the smooth symmetric function
 \[
  \varphi=\sum_{j\ {\rm real}}\log|m_j|
                       -(n-2)\log|m_+|,
@@ -3139,7 +3097,7 @@ have sum zero and are independent.  The only relation
 among the characters has nonzero coefficient sum, so
 these are linearly independent real covectors.
 The restriction of $\varphi$ has no critical point on
-the compact regular level, contradicting its maximum.
+the compact regular level set, contradicting its maximum.
 These cases exhaust the semisimple Lorentzian types.
 
 \end{proof}
@@ -3163,16 +3121,7 @@ Proposition~\ref{nu:negative-exclusion}, together with Lemma~\ref{nu:reconstruct
 \end{proof}
 
 \begin{remark}\label{nu:laugwitz-boundary}
-The nonunit-curvature argument does not use the smooth Laugwitz conjecture.
-That conjecture requires a Hessian metric flat on an
-entire punctured vector space, equivalently angular
-curvature one on its entire indicatrix.
-It cannot be applied to the local constant-curvature
-component considered here.  It does not replace the
-everywhere-nonsemisimple exhaustion or the protected
-reconstruction theorem.  Any application in the
-unit-curvature or transitive case must occur after
-the required global fibre hypothesis is established.
+The nonunit-curvature argument does not use the smooth Laugwitz conjecture: flatness of the Hessian metric on the entire punctured vector space is not available on a local nonunit-curvature component. In the unit-curvature case, that hypothesis would have to be established on the whole indicatrix before the conjecture could be invoked.
 \end{remark}
 
 
@@ -3182,7 +3131,7 @@ the required global fibre hypothesis is established.
 Let \(F\) be a regular smooth strongly convex Landsberg metric of dimension \(n\ge4\). On any open base set on whose entire slit tangent bundle \(R=0\), every point has a coordinate neighbourhood in which \(F(x,y)=F_0(y)\) for a fixed Minkowski norm \(F_0\).
 \end{flatlocal}
 \begin{proof}
-In a small base box, Lemma~\ref{lem:common-product} gives a canonical horizontal product with one whole compact indicatrix. If \(B\) does not vanish, Lemma~\ref{lem:fullinsertion} gives a full-insertion point. On its connected full-insertion component, Proposition~\ref{prop:scalar-component} gives one constant angular sectional curvature. Theorem~\ref{rd:exclusion} excludes the value one, and Proposition~\ref{nu:exclusion} excludes the other values. Hence \(B=0\) on the box.
+In a small base box, Lemma~\ref{lem:common-product} gives a canonical horizontal product with a single compact indicatrix. If \(B\) does not vanish, Lemma~\ref{lem:fullinsertion} gives a full-insertion point. On its connected full-insertion component, Proposition~\ref{prop:scalar-component} gives one constant angular sectional curvature. Theorem~\ref{rd:exclusion} excludes the value one, and Proposition~\ref{nu:exclusion} excludes the other values. Hence \(B=0\) on the box.
 
 The spray is now quadratic in \(y\), and its canonical connection is induced by a torsion-free affine connection. The latter is flat, because its curvature is exactly the linear coefficient of the already zero nonlinear curvature. Choose local affine coordinates. The canonical horizontal fields in these coordinates are the base partial derivatives; their conservation of \(F\) gives \(\partial_{x^i}F=0\). This is the desired local norm \(F_0\).
 \end{proof}
@@ -3199,8 +3148,6 @@ Local flat rigidity applied to a base ball in \(\mathcal O\) makes \(B=0\) there
 \begin{proof}[Proof of Theorem~\ref{thm:main}]
 Work on a connected component of $M$. Lemma~\ref{v2:isometry-type} makes its angular isometry type constant. If that type is transitive, apply Theorem~\ref{v2:transitive-case}; if it is nontransitive, apply Theorem~\ref{v2:nontransitive-case}. In either case $D_y^3G=0$ on the whole slit. Under a change of base coordinates the inhomogeneous spray term is quadratic in the velocity, so its third vertical derivative vanishes. This is precisely the coordinate-invariant Berwald condition. The conclusion holds on every connected component.
 \end{proof}
-
-Both cases begin with the fibrewise theorems of the closed-case article. The methods of proving canonical curvature vanishing differ. Transitivity supplies unit angular curvature on the whole indicatrix at the start; the nontransitive comparison must first eliminate the linear canonical curvature. Once it has been eliminated, local flat rigidity is the common conclusion. The transitive proof needs only its unit-curvature part; in the nontransitive proof constant angular curvature is initially confined to a full-insertion component, so rank recovery and spectral reconstruction are needed at its endpoints. The compactness used is that of an individual indicatrix (and that of smaller coordinate neighbourhoods for local uniform estimates), not that of the base. Neither argument invokes the general smooth Laugwitz conjecture.
 
 \begin{thebibliography}{99}
 \raggedright
@@ -3294,8 +3241,6 @@ School of Mathematical Sciences, Shanghai Key Laboratory of PMMP, East China Nor
 \noindent\textsc{Linfeng Zhou}\\
 School of Mathematical Sciences, Shanghai Key Laboratory of PMMP, East China Normal University, Shanghai 200241, China\\
 \textit{E-mail address:} \href{mailto:lfzhou@math.ecnu.edu.cn}{lfzhou@math.ecnu.edu.cn}
-
-
 
 
 \end{document}
