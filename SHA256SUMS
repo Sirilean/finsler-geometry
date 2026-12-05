@@ -18,3 +18,7 @@ c61a9ac3186f9f6cfd9473ac9c7ba11ee401de1840c3c71b51992fe8b74502e7  ./open-high-di
 373271a26919532d9c167e4187e2a9c6229291520e07c6f19dd99fe53e19c89f  ./open-high-dimensional/working-revision-2026-12-04/README.md
 a10caff69759b9754301878fb3b811fdb92f87ced7fe7f36d7c670ea0bf93560  ./open-high-dimensional/working-revision-2026-12-04/manuscript.pdf
 90f101ccb8b07c4aa098dff31de07221abf2630260f48aba516abc2fee5f0556  ./open-high-dimensional/working-revision-2026-12-04/manuscript.tex
+a4c08f85b596a9276d4046548d2d32098ea62ac22c5602a7d834109839671309  ./laugwitz/formalization/BUILD.md
+e5848c2109e7def0615ba3d5799db8c8c2bc60bd79802e2ceaf553f89af58b41  ./laugwitz/formalization/Conjecture.lean
+7163563edfee8f05998ddbc46b5daef1316dbd941edc49842edc78afa4e52d33  ./laugwitz/formalization/LaugwitzOriginalConclusion.lean
+237928f9095a43b6ac94b158e5fef9e92271c173c36642d7e8ca6b021a0d6dc6  ./laugwitz/lean-source.zip
