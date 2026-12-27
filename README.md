@@ -10,3 +10,11 @@ This is a versioned research archive. Preprints and manuscripts are listed separ
 | Laugwitz flat-Hessian rigidity, dimension at least four | [Lean source archive](laugwitz/lean-source.zip). Terminal declaration: [`Finsler.Paper.hessianEuclidean_quadratic_punctured`](laugwitz/formalization/LaugwitzOriginalConclusion.lean). [Build and audit instructions](laugwitz/formalization/BUILD.md). |
 
 Only source/configuration files and build documentation are distributed in the Lean archives; dependencies and compiled caches are not bundled. SHA-256 checksums identify the exact distributed files. Author lists and manuscript dates are preserved in the PDFs.
+
+## Research-process monographs
+
+Chinese research notes, with abstracts, tables of contents, derivations, documented successful and unsuccessful routes, source limitations, and references. These are research archives, not replacements for the manuscripts or new formal verification claims.
+
+- [Closed two-dimensional Landsberg counterexample](compact-2d/research-notes.pdf) (35 pages)
+- [Open-manifold Landsberg–Berwald proof, dimension at least four](open-high-dimensional/research-notes.pdf) (31 pages)
+- [Laugwitz flat-Hessian rigidity, dimension at least four](laugwitz/research-notes.pdf) (20 pages)
