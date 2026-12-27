@@ -11,6 +11,8 @@ a4ec35e1b1b84ce426bb384737695c619bd6ad81f9951eb1dbbf1b92a76a46ee  ./closed-high-
 79bcd7ac2b699d6c6e34beb54bee9500e0cf58cef328a0da467578c1e8c2ffe1  ./compact-2d/lean-source.zip
 00ef2720192a827b8405aad972547544eb8c10e620491e9b0f3723dfdd14560d  ./compact-2d/manuscript.pdf
 80435dcbc21748819e4e6dc3ded118fde542d47efe87fb3a28d86196c227d7a2  ./compact-2d/research-notes.pdf
+7f125962ebab9033d49edc26deb3760f03bb4e9c72048dbe1d1087b8b3c85d73  ./laugwitz/arxiv-2612.09426v1-source.tar.gz
+3dd6ea71bcc04f20315d3666c8a8d9c8b54749d2154743b5f7cc91a28a74971a  ./laugwitz/arxiv-2612.09426v1.pdf
 a4c08f85b596a9276d4046548d2d32098ea62ac22c5602a7d834109839671309  ./laugwitz/formalization/BUILD.md
 e5848c2109e7def0615ba3d5799db8c8c2bc60bd79802e2ceaf553f89af58b41  ./laugwitz/formalization/Conjecture.lean
 7163563edfee8f05998ddbc46b5daef1316dbd941edc49842edc78afa4e52d33  ./laugwitz/formalization/LaugwitzOriginalConclusion.lean
@@ -24,4 +26,4 @@ d9a1a4c3028e9ed86d2eeb785bfb24b23ef9fca51e9a01171a324581bfda7c89  ./open-high-di
 a10caff69759b9754301878fb3b811fdb92f87ced7fe7f36d7c670ea0bf93560  ./open-high-dimensional/working-revision-2026-12-04/manuscript.pdf
 90f101ccb8b07c4aa098dff31de07221abf2630260f48aba516abc2fee5f0556  ./open-high-dimensional/working-revision-2026-12-04/manuscript.tex
 373271a26919532d9c167e4187e2a9c6229291520e07c6f19dd99fe53e19c89f  ./open-high-dimensional/working-revision-2026-12-04/README.md
-3bd85428ba8b790c9d08be5f21015a1e94fad96b489495a6b007d05165c398f4  ./README.md
+d26df0532e9e89ab13ed98a70d71938fd6a432877565d64459a91857c9ea247f  ./README.md
