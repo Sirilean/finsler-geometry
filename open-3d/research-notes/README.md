@@ -27,4 +27,10 @@ This multi-volume collection archives the research process on the Landsberg–Be
 
 - [PDF, 357 pages](volume-06.pdf): 107 independent research notes, 349 pages of original mathematical text plus an eight-page scholarly guide and linked contents. The original scope restrictions, unfinished reductions, and corrections remain visible.
 
-Further volumes are being organized and will be added here. The selected revised manuscript and the Lean verification artifacts are separately versioned.
+## Volume VII — Overall reduction and branch research records
+
+- [PDF, 244 pages](volume-07.pdf): 65 independent research notes, including four overall-reduction reviews and 61 branch research records, with 238 pages of original mathematical text and a six-page guide and linked contents.
+
+## Collection coverage
+
+Volumes I–VII comprise 2,340 pages, covering all 647 independent research documents of the original collected notes. The 2,281 original mathematical pages are retained, six pages of exact nonduplicate missing passages are recovered, and 53 pages of scholarly guides and linked contents are added. The two original nonmathematical cover/index pages are replaced by the new guide and contents. Earlier research records and supplementary material are being organized separately. The selected revised manuscript and the Lean verification artifacts are separately versioned.

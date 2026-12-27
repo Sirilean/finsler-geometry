@@ -20,7 +20,7 @@ e5848c2109e7def0615ba3d5799db8c8c2bc60bd79802e2ceaf553f89af58b41  ./laugwitz/for
 7163563edfee8f05998ddbc46b5daef1316dbd941edc49842edc78afa4e52d33  ./laugwitz/formalization/LaugwitzOriginalConclusion.lean
 237928f9095a43b6ac94b158e5fef9e92271c173c36642d7e8ca6b021a0d6dc6  ./laugwitz/lean-source.zip
 440b043cc55e09f69c49229a885d4b2575d42282f25924951e874a739809bce9  ./laugwitz/research-notes.pdf
-5b3a8133967b2ff3b86ade712420784a778a76cb51263819a3f2dfc3c1c24af1  ./open-3d/research-notes/README.md
+e2e723f6dfd544663fd12b7143f3547aa5113daf669fe4bc866f054e0ae754dc  ./open-3d/research-notes/README.md
 1323668718b97ff97d5186d482fe975cf4c79ef9dff0e476e1a941e61fa6e98f  ./open-3d/research-notes/volume-01-latex-source.zip
 3a2b6fc89bf4107021320ba555acab196db88b4e8d3d309c4ee82bf0dc51dda0  ./open-3d/research-notes/volume-01.pdf
 671b1f65eb249a718ec283b71197d59c4ed4b75f28503f76f1ad812041128c4f  ./open-3d/research-notes/volume-02.pdf
@@ -28,6 +28,7 @@ e5848c2109e7def0615ba3d5799db8c8c2bc60bd79802e2ceaf553f89af58b41  ./laugwitz/for
 a516f8911291775fe72b3d3108ab8394b089f152a2f43bb1fcc25aaa505b5cda  ./open-3d/research-notes/volume-04.pdf
 c748c73e1164f719000535806459eb1c330f2b4cb6e16449df7a4c5568060481  ./open-3d/research-notes/volume-05.pdf
 93688ece8b15d3c963a51f007d59c6e25197c0a2db31525c7154d233627f589e  ./open-3d/research-notes/volume-06.pdf
+d32fb46c137569602263c365e64c8695158016ffbdb204414dbff0e2c675971a  ./open-3d/research-notes/volume-07.pdf
 a1935f56246297ea214ff468874d87a0690f5251762ada83a8559a15e0779330  ./open-high-dimensional/arxiv-2612.05320v1.pdf
 be615630fd1e6e05786474951e97b1424380345965c272ffd41d965f7ca0a12e  ./open-high-dimensional/formalization/BUILD.md
 9796b38f5374d9ecc1762814b0425928c2e948c4be469f9815f81f22d0dafa29  ./open-high-dimensional/formalization/NativeOriginalNonclosedGlobalAtlas.lean
@@ -36,4 +37,4 @@ d9a1a4c3028e9ed86d2eeb785bfb24b23ef9fca51e9a01171a324581bfda7c89  ./open-high-di
 a10caff69759b9754301878fb3b811fdb92f87ced7fe7f36d7c670ea0bf93560  ./open-high-dimensional/working-revision-2026-12-04/manuscript.pdf
 90f101ccb8b07c4aa098dff31de07221abf2630260f48aba516abc2fee5f0556  ./open-high-dimensional/working-revision-2026-12-04/manuscript.tex
 373271a26919532d9c167e4187e2a9c6229291520e07c6f19dd99fe53e19c89f  ./open-high-dimensional/working-revision-2026-12-04/README.md
-0f01a5b86fccd926051a95bc78d48c21782e29fe9704af70fa705944e3181ffa  ./README.md
+613ee3d07a2781c7b1c3411ab85ac99a9184be5a091931dad34b56fe7c3c988b  ./README.md
