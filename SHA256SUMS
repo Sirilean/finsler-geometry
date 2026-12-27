@@ -20,7 +20,7 @@ e5848c2109e7def0615ba3d5799db8c8c2bc60bd79802e2ceaf553f89af58b41  ./laugwitz/for
 7163563edfee8f05998ddbc46b5daef1316dbd941edc49842edc78afa4e52d33  ./laugwitz/formalization/LaugwitzOriginalConclusion.lean
 237928f9095a43b6ac94b158e5fef9e92271c173c36642d7e8ca6b021a0d6dc6  ./laugwitz/lean-source.zip
 440b043cc55e09f69c49229a885d4b2575d42282f25924951e874a739809bce9  ./laugwitz/research-notes.pdf
-48baf1dbded1f09eb51fa19b4952a8768291cd809f3ad9e753e62bb1f24e2f41  ./open-3d/research-notes/README.md
+6ff6493faf14515d62e79f2be2de31edea70f91e06fb495837e05a53a56cac14  ./open-3d/research-notes/README.md
 1323668718b97ff97d5186d482fe975cf4c79ef9dff0e476e1a941e61fa6e98f  ./open-3d/research-notes/volume-01-latex-source.zip
 3a2b6fc89bf4107021320ba555acab196db88b4e8d3d309c4ee82bf0dc51dda0  ./open-3d/research-notes/volume-01.pdf
 671b1f65eb249a718ec283b71197d59c4ed4b75f28503f76f1ad812041128c4f  ./open-3d/research-notes/volume-02.pdf
@@ -38,6 +38,7 @@ d9a1a4c3028e9ed86d2eeb785bfb24b23ef9fca51e9a01171a324581bfda7c89  ./open-high-di
 a10caff69759b9754301878fb3b811fdb92f87ced7fe7f36d7c670ea0bf93560  ./open-high-dimensional/working-revision-2026-12-04/manuscript.pdf
 90f101ccb8b07c4aa098dff31de07221abf2630260f48aba516abc2fee5f0556  ./open-high-dimensional/working-revision-2026-12-04/manuscript.tex
 373271a26919532d9c167e4187e2a9c6229291520e07c6f19dd99fe53e19c89f  ./open-high-dimensional/working-revision-2026-12-04/README.md
-24bab822670b84919fc4497a48a7141fe7c43b537fe0d39ddada42dce5f79b60  ./README.md
+41d756d84784ecd6b3cc951ebf2d3275bdb08b97873289784e0b29bcc2076e2f  ./README.md
 8b0ab4a3b804505e062066a9c720e887da7dde3f55dfff4732e79338fd7452bc  ./open-3d/research-notes/volume-09.pdf
 38d6a4f8afafab4fa4e41497574dd1b2b461953fc8c09c437516616b9a5547f8  ./open-3d/research-notes/volume-10.pdf
+a0c0393a1c7344f4ee2ff761a34834ab007881c2854bd4fe21f9ae73e5c724b3  ./open-3d/research-notes/volume-11.pdf

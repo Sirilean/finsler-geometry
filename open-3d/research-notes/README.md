@@ -48,3 +48,9 @@ Volumes I–VII comprise 2,340 pages, covering all 647 independent research docu
 - [PDF, 325 pages](volume-10.pdf): 319 original pages from 53 independent reports, together with a six-page scholarly guide and linked table of contents. Earlier unsuccessful approaches, the mathematical text, and references are retained.
 
 Volumes VIII–X contain 812 pages in total and preserve the full 791-page early collection, including 69 reports. Together with Volumes I–VII, the archive comprises 3,152 pages. Additional supplementary records are being organized.
+
+## Volume XI — Early independent derivations, completeness, and whole-sphere angular geometry
+
+- [PDF, 99 pages](volume-11.pdf): 95 pages from five full research reports and new sections from two previously archived reports, with a four-page scholarly guide and linked table of contents. Previously covered sections are omitted without combining unrelated manuscripts. The original conditions, incomplete routes and references are preserved.
+
+Volumes I–XI now comprise 3,251 pages.
