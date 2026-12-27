@@ -33,4 +33,8 @@ This multi-volume collection archives the research process on the Landsberg–Be
 
 ## Collection coverage
 
-Volumes I–VII comprise 2,340 pages, covering all 647 independent research documents of the original collected notes. The 2,281 original mathematical pages are retained, six pages of exact nonduplicate missing passages are recovered, and 53 pages of scholarly guides and linked contents are added. The two original nonmathematical cover/index pages are replaced by the new guide and contents. Earlier research records and supplementary material are being organized separately. The selected revised manuscript and the Lean verification artifacts are separately versioned.
+Volumes I–VII comprise 2,340 pages, covering all 647 independent research documents of the original collected notes. The 2,281 original mathematical pages are retained, six pages of exact nonduplicate missing passages are recovered, and 53 pages of scholarly guides and linked contents are added. The two original nonmathematical cover/index pages are replaced by the new guide and contents. Earlier research records and supplementary material are organized separately.
+
+## Volume VIII — Early-stage manuscripts, forward completeness, and single-fibre spectral parameters
+
+- [PDF, 259 pages](volume-08.pdf): 255 pages from the earlier research-report collection (the original 22-page guide and 15 independent reports), with a new four-page guide and linked table of contents. Original mathematical text, earlier limitations and bibliographic references are preserved. Further parts of the early collection will follow. The selected revised manuscript and the Lean verification artifacts are separately versioned.
