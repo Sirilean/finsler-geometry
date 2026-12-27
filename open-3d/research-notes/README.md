@@ -11,4 +11,8 @@ This multi-volume collection archives the research process on the Landsberg–Be
 
 - [PDF, 249 pages](volume-02.pdf): 156 independent research notes, with 238 pages of mathematical text, introductory guide, and linked table of contents. Recovered mathematical typography has been corrected against the original text; unsuccessful approaches and original scopes remain.
 
+## Volume III — Rank 52 double gradient: curves, poles, and actual lifts
+
+- [PDF, 364 pages](volume-03.pdf): 107 independent research notes, 356 pages of original mathematical text plus an eight-page guide and linked table of contents. The notes include the corrected and withdrawn routes concerning repeated roots, local obstructions, and actual lifts.
+
 Further volumes are being organized and will be added here. The selected revised manuscript and the Lean verification artifacts are separately versioned.
