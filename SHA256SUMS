@@ -2,6 +2,8 @@
 5e76934e020df5800e47bfd26d506fb33d5131f5f3f71e5317fbae6eaf0cabf0  ./closed-high-dimensional/formalization/BUILD.md
 428746f0b32ac381b48430d971c06af51a47a4b99ccb331329455ad12f424759  ./closed-high-dimensional/formalization/NativeClosedTheorem.lean
 f38490a74a9af5e6f97ba2816e1edca1d798ea61d02e8fadcadaea629a3993ed  ./closed-high-dimensional/lean-source.zip
+178adc072fe731e6a8499bfb5b133159a5802fb1c6f5ddef9b24f0417d88a313  ./closed-high-dimensional/research-notes.pdf
+4c7a24fda0e438f4933990a0ddca481200972ce5aca5e9edaa90e922bc9224ec  ./closed-high-dimensional/research-notes.tex
 a576d92343e04cfc490bbf5ce5ac90bae21676f25ae005557b565d1dfaf0235d  ./closed-high-dimensional/working-revision-2026-12-04/manuscript.pdf
 73ec787aeaa92e565b6e0da86445e19cda439dfde6e724b29d1ccd58b9275040  ./closed-high-dimensional/working-revision-2026-12-04/manuscript.tex
 a4ec35e1b1b84ce426bb384737695c619bd6ad81f9951eb1dbbf1b92a76a46ee  ./closed-high-dimensional/working-revision-2026-12-04/README.md
@@ -26,4 +28,4 @@ d9a1a4c3028e9ed86d2eeb785bfb24b23ef9fca51e9a01171a324581bfda7c89  ./open-high-di
 a10caff69759b9754301878fb3b811fdb92f87ced7fe7f36d7c670ea0bf93560  ./open-high-dimensional/working-revision-2026-12-04/manuscript.pdf
 90f101ccb8b07c4aa098dff31de07221abf2630260f48aba516abc2fee5f0556  ./open-high-dimensional/working-revision-2026-12-04/manuscript.tex
 373271a26919532d9c167e4187e2a9c6229291520e07c6f19dd99fe53e19c89f  ./open-high-dimensional/working-revision-2026-12-04/README.md
-d26df0532e9e89ab13ed98a70d71938fd6a432877565d64459a91857c9ea247f  ./README.md
+907db9615968df0fe4002fa71f7d29742643e6fd37695b49cd911e0060ff7018  ./README.md

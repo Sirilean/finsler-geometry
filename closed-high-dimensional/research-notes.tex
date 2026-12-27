@@ -1,0 +1,442 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage{fontspec}
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip=0pt plus 1pt
+\renewcommand{\contentsname}{目录}
+\renewcommand{\abstractname}{摘要}
+\renewcommand{\refname}{参考文献}
+\setlength{\parindent}{2em}
+\linespread{1.18}
+\usepackage{amsmath,amssymb,amsthm,mathtools,booktabs,longtable,geometry,hyperref}
+\setmainfont[AutoFakeSlant=0.16]{Noto Serif CJK SC}
+\setsansfont{Noto Sans CJK SC}
+\setmonofont{Noto Sans CJK SC}
+\geometry{left=27mm,right=27mm,top=26mm,bottom=26mm}
+\hypersetup{hidelinks,pdftitle={高维紧闭 Finsler 流形的 Landsberg--Berwald 刚性：研究过程专卷},pdfauthor={研究过程整理}}
+\newtheorem{theorem}{定理}[section]
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{remark}[theorem]{说明}
+\newcommand{\R}{\mathbb R}
+\newcommand{\C}{\mathbb C}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\rank}{\operatorname{rank}}
+\newcommand{\Ann}{\operatorname{Ann}}
+\newcommand{\id}{\operatorname{id}}
+\newcommand{\Lie}{\mathcal L}
+\title{高维紧闭 Finsler 流形的\\Landsberg--Berwald 刚性\\\large 研究过程专卷}
+\author{依据李卓奇早期稿、李卓奇、毛建宇、周林峰合著稿及形式化核验证据整理}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+本文梳理维数至少为四的紧闭光滑 Finsler 流形上 Landsberg 条件推出 Berwald 条件的研究路线。核心不在于预设线性平行移动，也不在于将纤维解析性添加为假设，而在于从 Hessian 锥结构和非线性曲率的角向 Killing 性出发，在非传递与传递等距群两种情形中分别获得纤维线性曲率。前者利用适当的符号方向与闭二形式的 Fourier 支撑；后者通过对称四阶张量、相对亏秩结构、角度量常曲率和圆球上线性化的分析完成。最后借助基底紧性排除沿测地线的非零仿射增长。本文区分早期独立稿、合著展开稿、公开预印本与实际形式化代码，也区分可确认的路线演进和事后的数学解释。研究结论限于全非零切向方向光滑、强凸且维数不少于四的紧闭情形。
+\end{abstract}
+\noindent\textbf{关键词：} Finsler 几何；Landsberg 度量；Berwald 度量；角度量；曲率线性化；形式化证明
+\clearpage
+\tableofcontents
+\clearpage
+\section{对象、证据及问题的定位}
+\subsection{定理边界}
+\begin{theorem}[合著预印本的主定理]
+设 $M$ 为紧闭光滑流形，$\dim M=n\ge4$。若 $F$ 在 $TM\setminus 0$ 上光滑、正且强凸，并满足 Landsberg 条件，则 $F$ 为 Berwald 度量。
+\end{theorem}
+这里的“紧闭”指基底紧且无边界；每一纤维的单位指示面紧是另一件事，不能替代基底紧性。定理不假设 $F(x,y)=F(x,-y)$，不要求纤维实解析，不预设对称群的类型，也不预设黎曼性。维数三的闭流形与非紧流形的论证分别属于其他问题。本文不将这些问题的结论相互替换。
+
+\subsection{现存版本与证据等级}
+现存早期独立稿为十页的 \emph{Landsberg--Berwald rigidity on closed manifolds}。其正文和圆角度量附录已经具备整体逻辑：曲率 Killing 性、真轨道、齐性情形、紧性终点。随后保留的同题合著展开稿 PDF 为四十九页，署名为 Zhuoqi Li、Jianyu Mao、Linfeng Zhou；同题 LaTeX 候选也已保留，但没有证据证明该候选与四十九页 PDF 按字节对应。公开预印本 \cite{LiMaoZhou} 为四十五页，其分节和数学内容是本文的主要外部依据。另有独立的闭流形 Lean 源包及逐模块核验材料，本文引用其真实的最终接口与既有核验结果，不宣称在编写本专卷时重跑了 Lean。
+
+这一组材料能够确认从简明独立稿到展开合著稿、再到公开稿的文献形态，以及形式化证明中的具体替换路线。不能由它们反推出每个想法最早何时提出、曾尝试多少次或每位作者的具体分工。后文称为“障碍”的若干条是论文和数学结构中明确呈现的限制；没有早期记录支持时，只作为回顾性的数学分析，不称为亲历的失败实验。
+
+\subsection{为何不直接平均}
+古典问题的诱惑来自如下类比：若平行移动保持范数，似乎可将某个纤维二次型平均成平行的黎曼度量。困难是 Landsberg 非线性平行移动 $P$ 保持的是指示面的角度量，而 $dP_y$ 随 $y$ 变化。将切向 Hessian 在指示面平均，不能直接把 $dP_y$ 从积分中提出。Szabó 的更正及 Matveev 的讨论说明这一步为何需要独立保证 \cite{Szabo,Matveev}。若已经知道 $P$ 线性，结论当然简单，但以此作为出发点便循环论证。
+
+因此早期稿所走的路线具有清晰的数学动机：首先只分析非线性曲率本身是否为纤维线性，再利用紧闭情形的曲率刚性把它转化为 Berwald 性。下列两条中间命题构成研究中的逻辑分工：
+\[
+\boxed{L=0\Longrightarrow R(x,\cdot)\text{ 线性}}
+\qquad
+\boxed{R\text{-quadratic}+L=0+M\text{ 紧闭}\Longrightarrow B=0.}
+\]
+左边是几何与分析的主要工作，右边是紧性下的终点。左边所用的纤维紧性并不意味着右边的基底紧性。
+
+\section{能量、角度量与曲率 Killing 性}
+\subsection{Finsler 能量与 Hessian 锥}
+固定 $x$，令 $V=T_xM$，能量 $E=F^2/2$，$g_y=D_y^2E$，$C_y=\tfrac12D_yg$。由正齐次性，
+\begin{align}
+ E(ty)&=t^2E(y) \quad(t>0),\\
+ dE_y(y)&=2E(y), &g_y(y,u)&=dE_y(u),\\
+ C_y(y,u,v)&=0, &g_{ty}&=g_y,\quad C_{ty}=t^{-1}C_y .
+\end{align}
+例如对 Euler 等式关于 $y$ 微分即有 $g_y(y,u)+dE_y(u)=2dE_y(u)$；再由 $g_{ty}$ 的零次齐次性得到 $C_y(y,\cdot,\cdot)=0$。这些公式未涉及负倍数齐次性，因此不需要可逆。
+在 $\Sigma=\{F=1\}$ 上，$T_y\Sigma=\ker dE_y$，角度量 $h=g|_{T\Sigma}$。写 $y=r\theta$ 得
+\[
+g=dr^2+r^2h,\qquad \nabla^g=D+C^\sharp.
+\]
+这里 $C_u$ 是由 $g(C_u v,w)=C(u,v,w)$ 定义的自伴随算子。若 $A=g^{-1}dg$，则 Levi--Civita 联络矩阵为 $A/2$；由 $dA+A\wedge A=0$，
+\[
+d(A/2)+(A/2)\wedge(A/2)=-\tfrac14A\wedge A.
+\]
+因此 $R^g(u,v)=-[C_u,C_v]$。由锥曲率公式，采用 $R_0(u,v)w=h(v,w)u-h(u,w)v$ 约定，
+\begin{equation}
+ R^h(u,v)=R_0(u,v)-[C_u,C_v].
+\end{equation}
+Hessian 微分的全对称性还给出 Cartan 张量的 Codazzi 关系。角度量曲率与 Cartan 交换子之间这条直接联系，正是后来齐性分支使用的接口。
+
+\subsection{非线性联络与固定标签曲率}
+令喷射系数 $G^m$ 二次齐次，记
+\[
+ N_i^m=\partial_{y^i}G^m,\quad
+ \Gamma^m_{ij}=\partial_{y^j}N_i^m,\quad
+ B^m{}_{ijk}=\partial_{y^i}\partial_{y^j}\partial_{y^k}G^m.
+\]
+于是 $B$ 关于三个下标对称。水平向量场
+$\delta_i=\partial_{x^i}-N_i^m\partial_{y^m}$，取
+\[
+ R^m{}_{ij}=\delta_jN_i^m-\delta_iN_j^m,
+ \qquad [\delta_i,\delta_j]=R^m{}_{ij}\partial_{y^m}.
+\]
+Landsberg 条件可写作 $E_mB^m{}_{ijk}=0$。水平相容 $\delta_iE=0$ 蕴含 $dE(R_{ij})=0$。Landsberg 条件又使水平移动保持 Hessian 度量，故两个这样的无穷小移动的交换子在纤维内是 Killing 场。这样对固定的 $u,v\in V$，$R(u,v)(y)$ 是一次齐次、切于能量等值面的向量场，在 $\Sigma$ 上为 Killing 场。
+
+必须保持标签 $u,v$ 固定。若令某个标签随 $y$ 变化，Killing 性不再由上述论证直接推出。这也是局部坐标计算与几何论证之间需要显式记录的约定。
+对 $R^m{}_{ij}$ 的求导得到
+\begin{align}
+\partial_{y^k}R^m{}_{ij}={}&\delta_j\Gamma^m_{ik}-\delta_i\Gamma^m_{jk}\\
+&-\Gamma^p_{jk}\Gamma^m_{ip}+\Gamma^p_{ik}\Gamma^m_{jp}.
+\end{align}
+循环求和并利用 $\Gamma^m_{ij}=\Gamma^m_{ji}$ 即得竖直 Bianchi 恒等式。它把 Killing 几何与固定标签的形式闭性联系起来。
+
+\subsection{两种轨道情形}
+沿基底曲线的非线性平行移动由
+$\dot y^m+N_i^m(x,y)\dot x^i=0$ 给出。它把单位指示面映成单位指示面，其微分保持角度量。因此自然研究指示面等距群的紧连通分支 $K$。若存在真轨道，轨道的法向空间提供曲率消失的方向；若作用传递，不能再使用真轨道，而需利用齐性角度量上的 Cartan 张量和四阶 Berwald 张量。这个分类不是添加对称性假设，而是对所有可能等距群作用的穷尽。
+
+\section{非传递分支：从真轨道到符号方向}
+\subsection{轨道法向与曲率消失}
+设 $Y=K\cdot y\subsetneq\Sigma$ 为真轨道，$T=T_yY$，$N=T_yY^{\perp_h}\cap T_y\Sigma$，于是 $V=\R y\oplus T\oplus N$。径向 Bianchi 恒等式和 Killing 性给出角空间上的自伴随算子
+$Mu=R(y,u)(y)$。其值属于 $T$，故 $M|_N=0$。对 $\nu\in N$，固定标签场 $S_\nu=R(y,\nu)$ 在 $y$ 消失；其一阶导数 $A_\nu=(\nabla^hS_\nu)_y$ 为反自伴随并保持切、法分解。Bianchi 的法块约束使法块也消失。
+
+以 $\mathrm{II}_\nu$ 表示轨道第二基本形式对应的形算子。在切块上，有自伴随的 $L_\nu$ 使
+\begin{align}
+ A_\nu+L_\nu&=-(\mathrm{II}_\nu+C_\nu)M,\\
+ A_\nu&=-\tfrac12[\mathrm{II}_\nu+C_\nu,M],\\
+ [\mathrm{II}_\nu-C_\nu,M]&=0.
+\end{align}
+因此 $A_\nu=-[\mathrm{II}_\nu,M]$。另一方面 $S_\nu$ 的局部等距流固定 $y$ 且保持轨道，故 $[A_\nu,\mathrm{II}_\nu]=0$。取迹，
+\[
+ \|A_\nu\|^2=-\tr(A_\nu^2)
+ =\tr\bigl(A_\nu[\mathrm{II}_\nu,M]\bigr)
+ =\tr\bigl([A_\nu,\mathrm{II}_\nu]M\bigr)=0 .
+\]
+这说明 Killing 场在一点的值和一阶导数同时为零，故由沿测地线的 Jacobi 方程与连通性，它在整个指示面消失。这里不能只凭某点的值为零断言场处处为零；形算子及迹计算正为补足这个缺口。
+\subsection{曲率标签空间的符号问题}
+设曲率标签映射 $\mathcal R:\Lambda^2 V\to\mathfrak X(\Sigma)$，$W=(\ker\mathcal R)^\circ\subset\Lambda^2 V^*$。从前述法向结论得到：对 $\omega\in W$，向量场 $X_\omega=g^{-1}\omega(y,\cdot)$ 在轨道上切于轨道。所需的符号结论是
+\begin{equation}
+ \exists\xi\ne0,\qquad W\cap(\xi\wedge V^*)=\{0\}.
+ \label{good}
+\end{equation}
+这是只要求存在一个好方向的命题；并不需要所有非零方向都满足椭圆性。证明分成轨道张成空间 $P=\operatorname{span}Y$ 的两种情况。
+
+若 $\dim P=\dim Y+1$，轨道为 $\Sigma\cap P$。选取接近 $\Ann(P)$ 但在 $P$ 上非零的 $\xi$，保证适当的法向投影不消失。若 $\xi\wedge\eta\in W$，在 $Y\cap\ker\xi$ 上由切向性得 $\eta(y)=0$，于是 $\eta|_P=\lambda\xi|_P$。减去 $\lambda\xi$ 不改变楔积；剩余 $\eta'$ 消去 $P$。在 $\xi(y)\ne0$ 的点，$X_{\xi\wedge\eta'}$ 同时切于轨道且对应消去 $P$ 的协向量，强凸性使其只能为零，从而 $\eta'=0$。
+
+若 $\dim P>\dim Y+1$，在一点 $y_0$ 选 $\xi$ 消去 $\R y_0+T_{y_0}Y$ 而不消去 $P$。若 $\xi\wedge\eta$ 非零，对应场在 $y_0$ 消失，其导数在平面 $\operatorname{span}(g^{-1}\xi,g^{-1}\eta)$ 上是非零反对称作用。此平面含法向，切空间不变性迫使它与切空间正交。对 Legendre 变换 $dE$ 做投影，其导数核恰为上述平面；相应投影在轨道上局部浸入，而 $X_{\xi\wedge\eta}$ 沿投影的纤维运动，故局部只能静止。再由连通性及法向性延拓，$\xi|_Y=0$，与选取 $\xi$ 不消去 $P$ 矛盾。这一论证的要点是利用局部浸入，而不是未经证明地假定 $Y$ 是线性截面。
+
+\section{非传递分支：闭形式与 Fourier 支撑}
+固定一个输出协向量，将曲率系数视为取值于 $W$ 的二形式 $u(y)$。它一次齐次，竖直 Bianchi 即 $du=0$。将其跨越原点作分布延拓可保持闭性：对半径 $\varepsilon$ 的小球边界，$|u|=O(\varepsilon)$，边界积分量级 $O(\varepsilon^n)$，因此没有遗留原点源项。它至多线性增长，所以是温和分布。
+
+Fourier 变换满足
+\[
+ \xi\wedge\widehat u(\xi)=0,qquad \widehat u\in W.
+\]
+式 \eqref{good} 给出一个非零的最大子式，多项式 $p(\xi)$ 不恒为零。只有在 $p\ne0$ 的区域方可直接消去 $\widehat u$。但还需排除支撑在某个非零代数子集的分布，这是“仅凭一个好方向”最大的分析障碍。
+
+取原点附近的光滑截断，非紧部分 $u_\infty$ 满足
+$\partial_{y_j}^m(y^\alpha u_\infty)\in L^1$，只要 $m>n+1+|\alpha|$。在 $\xi_j\ne0$ 处，用 Fourier 分部积分得到任意阶光滑性；紧支撑部分的 Fourier 变换本身光滑。因此 $\widehat u$ 在 $V^*\setminus0$ 为光滑函数。它在 $p\ne0$ 处为零，而这一集合稠密，故在全部非零方向为零。于是
+\[
+ \operatorname{supp}\widehat u\subset\{0\}.
+\]
+点支撑分布是有限阶 Dirac 导数的线性组合，逆变换说明 $u$ 为多项式 \cite{Hormander}。再由正的一次齐次性，多项式只能是线性的。逐输出分量使用这一结论，即得到固定 $x$ 的纤维曲率线性性。
+
+这一路线刻意不依赖纤维解析性。不能将“多项式最大子式的非零点稠密”误写成原曲率的解析延拓；必需的是 Fourier 变换在穿孔空间的光滑性。也不能从 $u$ 在原点的连续延拓直接推出线性：一般一次齐次函数在原点并不具有导数。点支撑结论正为解决这一障碍。
+\section{传递分支：四阶张量与最大秩}
+\subsection{从 Landsberg 条件到对称四次型}
+将 Berwald 张量降低一个指标：$B_{lijk}=g_{lm}B^m{}_{ijk}$。由 $E_mB^m{}_{ijk}=0$ 关于 $y^l$ 微分，
+\[
+ B_{lijk}=-E_m\partial_{y^l}\partial_{y^i}
+ \partial_{y^j}\partial_{y^k}G^m .
+\]
+因此四个指标完全对称。它是负一次齐次的，且每个径向槽均为零，故可视为指示面上的对称四阶张量。其角度量导数满足扭曲 Codazzi 关系
+\begin{equation}
+ (\nabla^h_pB)_{lijk}-(\nabla^h_lB)_{pijk}
+ =C_{li}{}^mB_{pmjk}-C_{pi}{}^mB_{lmjk}.
+ \label{twist}
+\end{equation}
+交换 $i,j$ 可得到相容性恒等式。几何分支由插入映射 $v\mapsto B(v,\cdot,\cdot,\cdot)$ 的最大秩 $q$ 控制。记 $m=n-1$。若 $q=0$，$B=0$，无需继续传递分析；若 $0<q<m$，要处理亏秩的根分布；若 $q=m$，必须通过满秩的相容代数证明角度量曲率各向同性。
+
+最大秩处是开集，但最大秩不必在整个指示面恒定。点态谱分解也不自动给出可微子丛。下文的传输和谱论需要把这一限制保留下来。
+
+\subsection{亏秩根分布与周期比较}
+在秩固定区域分解根空间与有效空间，利用式 \eqref{twist} 得到根叶的局部几何性质：适当的根方向曲线由中心仿射平面截线描述。沿根方向，商空间上的分裂算子 $S$ 和有效四阶插入映射 $\mathcal M$ 满足
+\begin{equation}
+ S'=S^2+a(t)I,\qquad \mathcal M'=\mathcal M S,
+ \qquad a(t)>0.
+ \label{riccati}
+\end{equation}
+此处写成统一的随曲线移动的坐标表示，不等同于任意坐标下的分量导数。
+令 $Y''+aY=0$，$Y(0)=I$、$Y'(0)=-S(0)$，则在 $Y$ 可逆时
+\[
+ S=-Y'Y^{-1},\qquad
+ (\mathcal M Y)'=\mathcal M SY+\mathcal M Y'=0.
+\]
+由此得到守恒式 $\mathcal M(t)Y(t)=\mathcal M(0)$。初始有效插入单射，故不能在有限端点出现 $Y$ 奇异而张量和几何曲线依然光滑的情形；同样的守恒关系约束秩下降。它为把局部根方向分析延续到平面周期曲线提供了一条不依靠全局恒秩假设的途径。
+
+平面振子写作 $Y=f I-gS(0)$，其中 $f,g$ 为标量基本解。若 $S(0)$ 有实特征值 $\lambda$，其特征方向上 $Yv=(f-\lambda g)v$。平面闭轨道与正的振子系数使该实组合发生零点，和可逆性矛盾。因此真正允许的分裂算子没有实谱。不同根方向的分裂算子相容并可取共同复特征向量；若根空间维数至少为二，特征值的虚部线性泛函有非零核，从而某个非零根方向具有实特征值。这同样矛盾。因此根空间至多一维，亏秩时恰为一维，有效空间维数为偶数。
+
+这里“周期”并非把某个任意参数强行规定为周期。原几何证明须核对平面闭曲线的同位置、同速度返回，并与相应振子参数和张量传输相容。形式化中根叶、局部方程、平面时钟、端点延拓、实际返回分别有独立模块；只证明局部 Riccati 方程不足以结束这一分支。
+
+\subsection{两种实际的代数闭合路线}
+合著稿处理亏秩时，对复化后的主分解使用互素主多项式和中国剩余型投影，再结合相容性与正定性限制横向 cubic 槽。复特征协向量与其共轭的配对为正是排除伪相消的关键，不能把复双线性零与实正定零混淆。
+
+已保留的 Lean 代码来源说明明确记录了另一条闭合路线：用实的无实谱 Cartan 代数及根槽消失替代原稿的复杂主多项式投影组织。两条路线服务于同一亏秩目标；后一条是可核实的实际编码替换，而不是证据表明前一条数学论证已经失败。编码依次处理无实谱、亏秩奇偶性、真实局部 Cartan 法则、根槽消失与最大秩闭合。本文不把二者的不同证明对象合并成未经证明的新命题。
+
+\section{满秩分支：相容代数与角曲率}
+\subsection{四阶张量的自伴随交换子}
+记 $B_{uv}$ 为由 $B(u,v,\cdot,\cdot)$ 升指标得到的自伴随算子，考虑
+\[
+ \mathcal Z_B=\{A=A^*:[A,B_{uv}]=0\ \forall u,v\}.
+\]
+倘若在开集上存在非标量的相容算子，就需从点态条件提升为光滑场。有限维线性系统的秩在适当开集恒定，才能用非零子式取光滑核截面；再分离谱簇，使用局部光滑谱投影 \cite{Kato}。这一步避免对一个随点无规律变化的特征向量直接求导。
+
+谱投影分解 $T\Sigma=P\oplus Q$ 后，交换关系与 $B$ 的完全对称性迫使混合 $B$ 槽为零；式 \eqref{twist} 的相容性和满秩进一步限制混合 Cartan 槽。分解经 Codazzi 分析为平行分解，混合截面曲率应为零。但 Gauss 公式在混合 Cartan 槽消失时给出单位球的混合截面曲率 $1$。矛盾排除非标量的交换子结构，使泛型相容代数具有不可约性。
+
+\subsection{Jordan 生成与曲率各向同性}
+设 $K(u,v)=[C_u,C_v]$。由扭曲 Codazzi 相容性考虑满足
+\[
+ K(x,y)Az+K(y,z)Ax+K(z,x)Ay=0
+\]
+的自伴随算子。合著稿的满秩论证利用这一相容空间的 Jordan 闭合与非零四阶张量所产生的秩一投影；前一步是独立的代数引理而非“所有相容空间必含秩一投影”。下面展开投影已有之后的生成原理。
+
+若 $v$ 是单位向量，$P_v=v\otimes v^*$，令 $H(u,w)=u\otimes w^*+w\otimes u^*$。对 Jordan 乘积 $A\circ B=(AB+BA)/2$，
+\begin{align}
+ 2A\circ P_v &=H(v,Av),\\
+ H(v,u)\circ H(v,w)&=\tfrac12 H(u,w)+h(u,w)P_v
+ \quad(u,w\perp v).
+\end{align}
+后一公式逐项乘开即可：$H(v,u)H(v,w)=h(u,w)P_v+u\otimes w^*$，反向乘法交换 $u,w$。当生成空间在全部相容算子下不变，且相容作用不可约时，生成推出全部自伴随算子属于相容空间。
+
+令 $A=P_z$，当 $x,y\perp z$ 时相容式给出 $K(x,y)z=0$。于是每个 $K(e_i,e_j)$ 只能在 $\operatorname{span}(e_i,e_j)$ 上有非零反对称作用。再把正交基替换为 $e_j\pm e_k$，比较重叠平面中的系数，得到全部平面系数相同，即
+\[
+ [C_x,C_y]=sR_0(x,y).
+\]
+这里 $m\ge3$ 使三个正交方向的比较具有内容。这也解释为何不能将本证明直接移植到二维角空间。
+
+\subsection{从点态各向同性到全局常曲率}
+亏秩与满秩分析导向各向同性角曲率的点态条件。齐性分支此时发挥作用：$K$ 传递作用于指示面且保持 $h$，一点的各向同性传播至全指示面，因而 $R^h=\kappa R_0$，$\kappa$ 为常数。若 Cartan 张量消失，Gauss 公式已给出 $\kappa=1$；一般情形仍要排除其他常数。齐性并没有直接推出 Cartan 张量为零。
+
+\section{由紧指示面得到单位圆角度量}
+令 $\tau=\tr_h C$，取 $f=\tfrac14\log\det g|_\Sigma$，则 $\tau=2df$。角 Gauss 公式收缩后得到
+\begin{equation}
+ m(m-1)(1-\kappa)=|\tau|^2-|C|^2.
+ \label{tracegauss}
+\end{equation}
+$f$ 在紧指示面有极值，极值处 $\tau=0$，所以 $\kappa\ge1$。假设 $\kappa>1$，定义
+$t^2=\kappa/(\kappa-1)$，并在角空间定义
+$\nabla^t=\nabla^h+tC^\sharp$。由于 $C$ 对称，联络无挠；由 Codazzi 关系，曲率中关于 $t$ 的一次项消失。交换子由 Gauss 公式为 $(1-\kappa)R_0$，故
+\[
+ R^{\nabla^t}
+ =\bigl[\kappa+t^2(1-\kappa)\bigr]R_0=0 .
+\]
+指示面径向辨识于 $S^m$，$m\ge3$，故单连通且紧。平坦联络有全局非零平行一形式 $\alpha$；无挠性给 $d\alpha=0$，故 $\alpha=du$。然而光滑函数 $u$ 在紧流形有极值，其微分在那里为零，和非零平行性矛盾。遂 $\kappa=1$。
+
+逻辑上，这一结论只说明角度量为单位圆角度量，并得到 $[C_x,C_y]=0$。不能跳到 $C=0$、$F$ 为黎曼范数或发展映射为线性。下一节独立处理圆角度量下固定标签曲率的真正线性化。
+\section{圆角度量：为何仍需独立线性化}
+\subsection{齐次发展映射与固定标签}
+由 $R^h=R_0$、指示面紧且单连通，可用单位球的全局等距映射 $\iota$ 定义齐次 Euclidean 发展映射
+$\Phi(r\theta)=r\iota(\theta)$。其 Jacobian $Q=D\Phi$ 在穿孔空间可逆，并将 Hessian 锥度量送到 Euclidean 度量。对发展坐标 $z=\Phi(y)$，定义
+\[
+ A_z(\xi)=Q C^\sharp(Q^{-1}\xi)Q^{-1}.
+\]
+有 $\partial_\xi Q=A_z(\xi)Q$、$A_z(\xi)\eta=A_z(\eta)\xi$、$A_z(z)=0$。各 $A_z(\xi)$ 自伴随且两两交换，$dA=0$。故可同时正交对角化，完全对称的 cubic 写作
+\[
+ \widehat C=\sum_i\lambda_i(e_i^*)^{\otimes3},
+ \quad e_i\perp z,\qquad
+ G=\nabla\log|\det Q|=\sum_i\lambda_i e_i.
+\]
+特别 $|G|^2=|\widehat C|^2$。记 $\varphi=\log|\det Q|$。
+
+Euclidean 空间中的一次齐次 Killing 场必为反对称矩阵生成的线性场，故存在固定标签 $\beta(u,v)$ 使
+\[
+ R(u,v)(y)=Q(y)^{-1}\beta(u,v)\Phi(y).
+ \label{pullback}
+\]
+但右边含可变的 $Q(y)$；从发展坐标线性不能直接推出物理坐标线性。将 Bianchi 恒等式在发展坐标展开得到
+\[
+ \sum_{\mathrm{cyc}}\beta(u,v)Qw
+ =\sum_{\mathrm{cyc}}A(Qw)\beta(u,v)z.
+ \label{developed}
+\]
+若 $C=0$，则 $Q$ 常值，式 \eqref{pullback} 即为线性。否则需分析非恒定 $\varphi$ 的水平集与还原过程，这正是早期简稿附录扩展为详细论证之处。
+
+\subsection{紧正则水平集上的秩一机制}
+以下是合著稿中紧正则水平集论证的主要估计；细部的框架延续须保持秩最小片，并以残余 cubic 的微分估计保证不能离开该片。
+由于 $dA=0$ 且 $[A(\xi),A(\eta)]=0$，平坦联络笔束 $d+sA$ 可在单连通穿孔空间全局发展。以 $H_s$ 表示其平行传输矩阵，则沿路径 $H_s'=-sA(z')H_s$。对固定 $s$，$H_s$ 在单位球上有界。
+
+在紧正则水平集的最小正秩处选取正交框架，假设有两个非零特征槽 $i,j$。向量场
+\[
+ V=e_i/\lambda_i-e_j/\lambda_j
+\]
+满足 $d\varphi(V)=0$，所以切于水平集。残余 cubic 的微分估计使所选框架及秩沿轨道维持；最小秩的紧框架集提供完整轨道及框架导数界 $b$。这是重要的紧性和正则性步骤，若只用点态对角化，则除以 $\lambda_i$ 并控制框架的导数均无依据。
+沿此轨道取 $h=H_sv_*$，使初值 $h=e_j$，则
+$h'=s(P_j-P_i)h$。写 $f=\langle h,e_j\rangle$、$p=\langle h,e_i\rangle$、$U=2f^2-|h|^2$。直接计算
+\begin{align}
+ (|h|^2)'&=2s(f^2-p^2),\\
+ f'&=sf+\langle h,e_j'\rangle,\\
+ U'&=2s(f^2+p^2)+4f\langle h,e_j'\rangle .
+\end{align}
+当 $U\ge0$，有 $|h|\le\sqrt2|f|\le2|f|$，故选取足够大的 $s$ 可得到严格正的增长率。例如 $U'\ge(2s-8b)f^2\ge(2s-8b)U$，这里可自由选 $s>4b$。由 $U(0)=1$，比较原理给出指数增长，和紧球面上固定 $s$ 的有界性矛盾。因此正则最小秩只能为一。
+
+\subsection{秩一弧与相对曲率算子的还原}
+沿 $z'=G/|G|^2$ 的梯度弧，需再核对秩一维持以及物理标签的传输。取相对曲率算子 $\mathcal R_t$，其为自伴随算子，像空间恒定。若秩一方向记为 $e$，相应楔积投影记为 $\Pi$，则从式 \eqref{developed} 还原得到
+\[
+ \mathcal R'=-\mathcal R\Pi,\qquad [\mathcal R,\Pi]=0.
+\]
+求导得 $[\mathcal R,\Pi']=0$，再求导利用 $\mathcal R'$ 得
+$[\mathcal R,\Pi'']=\mathcal R[\Pi,\Pi']$。结合投影恒等式 $\Pi^2=\Pi$，按投影的对角与非对角块比较，在曲率像空间上 $\Pi'=0$。这一步将变化的秩一方向和不变的曲率结构联系起来。
+
+同一梯度弧上两个时刻的方向不可能始终平行，否则弧退化为与球相交的直线。采用这两个方向生成的平面 $W_1$ 及其正交补 $W_2$，相对曲率在混合楔积上消失。用初值 $Q(0)$ 拉回固定标签分解 $V=V_1\oplus V_2$。由 Bianchi 等式，纯块的曲率函数沿另一个块的方向变化为零，从而归结为商空间的一次齐次函数。
+
+最后一条常被忽视的细节是商空间原点。若 $f$ 定义在 $V_1\setminus0$，并一次齐次，仅有 $f(0)=0$ 的连续延拓不能推出线性。但原函数在完整穿孔 $V\setminus0$ 上光滑：在 $V_2$ 取非零 $v_2$，沿仿射切片 $v_2+V_1$ 便在商空间原点获得光滑性。于是
+\[
+ f(u)=\lim_{t\downarrow0}\frac{f(tu)-f(0)}{t}=Df(0)u.
+\]
+这才完成物理标签上的线性化，也揭示全非零切向方向光滑为什么不可用锥域光滑替代。
+
+\section{紧闭终点与研究结论}
+\subsection{由线性曲率得到 \texorpdfstring{$R$}{R}-quadratic 条件}
+设 $\rho_v(y)=R(y,v)(y)$ 为 Jacobi 曲率表达。按固定标签的 Bianchi 恒等式及 Euler 公式求导，有
+\[
+ \partial_u\rho_v-\partial_v\rho_u=3R(u,v).
+\]
+若 $R(u,v)$ 关于 $y$ 线性，则 $\rho_v$ 二次齐次且为二次多项式；反之 Jacobi 表达为二次多项式时，上式给出曲率线性。如此得到 $R$-quadratic 的几何接口。
+公开稿结合紧闭 Landsberg 的 $R$-quadratic 刚性获得 Berwald 结论 \cite{Crampin2011,Crampin2024,MaoZhou,Shen}。形式化闭稿使用的紧性终点为沿测地线的有界仿射增长论证：单位切丛在紧基底上紧，相关张量的连续量有界，而由曲率线性与 Landsberg 恒等式得到沿完整测地线的仿射演化；非零斜率会破坏有界性。故斜率必须消失，达到 Berwald 消失条件。这里仅概述实际核验材料明确的端点机制，不引入未经核对的具体仿射标量公式。
+
+\subsection{完整依赖结构}
+\begin{center}
+\begin{tabular}{p{.29\textwidth}p{.6\textwidth}}
+\toprule
+共同入口&全 slit 光滑强凸能量；Landsberg；Hessian 锥、Bianchi、Killing\\
+\midrule
+非传递&真轨道法向消失；好符号方向；Fourier 光滑支撑；物理线性\\
+传递亏秩&四阶对称与扭曲 Codazzi；根叶；Riccati 与周期；无实谱与 Cartan 槽限制\\
+传递满秩&自伴随交换子；光滑谱投影；混合曲率矛盾；Jordan 生成与各向同性\\
+共同齐性出口&常曲率；紧极值；平坦无挠联络矛盾；单位圆角度量；发展映射还原\\
+紧闭终点&Jacobi 曲率二次；完整测地线上的有界仿射增长；Berwald\\
+\bottomrule
+\end{tabular}
+\end{center}
+右侧每一格均不是独立新假设，而是相应阶段的目标。特别 $B=0$ 的零秩情况可提前返回，不必经过整个齐性论证。
+
+\section{哪些路线不能直接奏效}
+以下梳理的是可以由现存稿件及其论证结构确证的障碍；不是把没有保存的试验记录编造成个人研究历史。
+\begin{enumerate}
+\item \textbf{平均线性化。} 非线性平行移动的 Jacobian 依赖纤维点，不能直接换成线性等距。合理的替代是先证明曲率作为固定标签的纤维函数线性。
+\item \textbf{真轨道切向性不足。} 轨道存在不意味着轨道为线性截面，必须分别处理其张成空间维数。仅凭 Killing 场在一点为零也不能证明全局消失；一阶导数的迹论证不可省略。
+\item \textbf{解析方法的适用边界。} 文献 \cite{LiLiu} 处理纤维实解析高维情形；本定理不能采用实解析性作为隐藏假设。实际非传递路线利用温和分布与穿孔区域光滑性，而非对原函数作解析延拓。
+\item \textbf{局部代数不能直接全局化。} 点态存在非标量交换子不保证可微的谱子丛；需先定秩、再光滑谱投影。根方向的局部解也不自动具有闭轨道返回，必须有端点控制。
+\item \textbf{圆角度量不等于线性坐标。} 即使曲率在发展坐标线性，回到物理坐标时可变 Jacobian 仍在。秩一还原与商原点的光滑性补足此步，不能调用另一项未先证明的猜想代替。
+\item \textbf{不能把基底紧性移走。} 指示面的紧性用于水平集、极值、闭平面曲线；基底紧性用于最后完整测地线有界性。删去后一条件不是本文所证明的定理。
+\end{enumerate}
+实际可确认的路线演进包括：简明早期稿的主链已经形成；合著展开稿显式组织了四阶张量、亏秩根分布、谱投影和圆角度量的还原；形式化对亏秩代数采用实无实谱路线重组。这些结论不要求虚构早期走过所有候选路线，也不意味着稿件中未采用的方法必然错误。
+\clearpage
+\section{Lean 形式化：从研究论证到精确接口}
+\subsection{独立闭稿工程的范围}
+保留的闭流形源包，既有独立核验材料报告共 $941$ 个 Lean 源模块，在空目录重新编译 $941/941$，核验 $9581$ 条声明；从两个终端出发可达所有这些内部源模块，另有 $173$ 个外部 Mathlib 依赖。核验静态扫描在排除注释后未发现禁止占位符命中；另对 $24$ 个重复定理体复核，没有发现不一致。报告区分仅代码生成环境中的五个 partial \texttt{\_unsafe\_rec} 项与重放内核环境，后者不包含这些额外项。使用 Lean 4.24.0 与精确固定的 Mathlib 版本。上述数字来自已有独立核验，不是本专卷新编译的结果。
+
+\subsection{最终声明及真实参数}
+工程公开入口 \texttt{NativeClosedTheorem} 中的最终声明为
+\begin{quote}
+\ttfamily\small
+closed\_smooth\_landsberg\_is\_berwald\ (E : TM → $\mathbb R$)\\
+\quad(hE : RegularGlobalFinslerEnergy E)\\
+\quad(hL : GlobalLandsbergOnAtlas E)\\
+\quad(hDim : 4 ≤ Module.finrank $\mathbb R$ V) :\\
+\quad GlobalBerwaldOnAtlas E
+\end{quote}
+它在命名空间 \texttt{Landsberg.Uniform} 中，基底 $M$ 需要拓扑、紧性、Hausdorff 条件与 $V$ 型图册；模型空间 $V$ 是有限维实内积空间，实际接口采用相容的 $C^2$ 流形图册条件。能量局部正、二次齐次、在完整 slit 上 $C^\infty$、纤维 Hessian 正定。此处应区分公开论文的光滑基底措辞与实际程序接口所列的各类条件，不将二者未核对的细节强行当作完全相同的形式对象。
+
+终端先应用 \texttt{closed\_smooth\_landsberg\_is\_berwald\_of\_local\_radical\_laws}，然后从真实的 $hE,hL$、有限维基和实际局部数据推出 \texttt{native\_radical\_local\_Cartan\_laws}，不是把根分布局部定律作为额外前提留给调用者。独立消费者 \texttt{NativeClosedSignature} 核对公开签名。两个最终目标的公理审计均只报告
+\[
+ \texttt{propext},\quad \texttt{Classical.choice},\quad
+ \texttt{Quot.sound}.
+\]
+这说明形式化结果的具体依赖；不能据此声称外部读者已经完成数学论文的同行评议。
+
+\subsection{模块与数学结构的对应}
+\footnotesize
+\begin{longtable}{p{.44\textwidth}p{.48\textwidth}}
+\toprule
+真实模块（省略公共前缀）&论证作用\\
+\midrule
+\endfirsthead
+\toprule 真实模块&论证作用\\\midrule\endhead
+\texttt{NativeActualNontransitive} & 非传递物理曲率线性出口\\
+\texttt{NativeKillingOrbitChart} & Killing 轨道局部图\\
+\texttt{NativeStrongProperOrbit} & 真轨道的实际前提及结论\\
+\texttt{NontransitiveStrongOrbit} & 真轨道强结论\\
+\texttt{NonminimalFourierBridge} & Fourier 支撑接口\\
+\texttt{NativeActualRankSplitFinal} & 实际最大秩分类\\
+\texttt{HomogeneousNativePhysicalFullRank} & 满秩物理分支\\
+\texttt{HomogeneousNativeFullRankIsotropic} & 满秩各向同性结论\\
+\texttt{HomogeneousNativeNoPureProjector} & 投影与相容代数排除\\
+\texttt{HomogeneousActualIsotropy} & 齐性各向同性接口\\
+\texttt{HomogeneousNativeDeficientMaxRank} & 亏秩最大秩区域\\
+\texttt{HomogeneousNativeNoReal} & 无实谱\\
+\texttt{HomogeneousNativeDeficientParity} & 亏秩奇偶分支\\
+\texttt{HomogeneousNativeRadicalLocalLaws} & 实际局部根 Cartan 定律\\
+\texttt{HomogeneousRealNoSpectrumCartan} & 实无实谱 Cartan 闭合\\
+\texttt{HomogeneousNativeTwistedCodazzi} & 四阶扭曲 Codazzi\\
+\texttt{HomogeneousNativeRadicalAtlas} & 根分布局部图\\
+\texttt{HomogeneousNativeResidentAtlas} & 局部片和驻留接口\\
+\texttt{HomogeneousNativePlanarClock} & 平面时钟\\
+\texttt{HomogeneousDeficientDenominatorODE} & 分母振子常微分方程\\
+\texttt{HomogeneousNativeEndpointContinuation} & 端点延续\\
+\texttt{HomogeneousNativeRadicalPeriod} & 实际根轨道周期\\
+\texttt{HomogeneousNativeRadicalSlotZero} & 根槽消失\\
+\texttt{HomogeneousNativeDeficientCartanAtMax} & 最大秩处 Cartan 结论\\
+\texttt{NativeKillingGroupTransport} & 实际 Killing 群传输\\
+\texttt{NativeActualFinalInterface} & 分支共同实际出口\\
+\texttt{NativeHomogeneousRoundExit} & 单位圆角度量出口\\
+\texttt{RoundSardComplete} & 圆度量正则水平集完备性\\
+\texttt{NativeComponentReduction} & 全局分量归约\\
+\texttt{CompactEndpoint} & 紧性终点\\
+\texttt{NativeGlobalMaxRankReduction} & 全局最大秩归约\\
+\texttt{NativeClosedLocalLawReduction} & 实际局部定律归约\\
+\texttt{NativeClosedTheorem} & 最终公开定理\\
+\texttt{NativeClosedSignature} & 公开签名核对\\
+\bottomrule
+\end{longtable}
+\normalsize
+代码中另有名字包含 \texttt{ClosedFour} 的复用模块；保留的来源说明明确将其解释为与维数无关的平面事实。在组装 $n\ge4$ 的全局定理时不应误解为只核验 $n=4$。同样，涉及平面根叶的二维局部事实不等同于整个基底为二维。
+
+\section{文献关系、未恢复材料与结语}
+早期文献中关于 Landsberg 与 Berwald 的关系、$R$-quadratic 条件及特殊曲率类别的结果提供了问题背景 \cite{BCS,Numata,Matsumoto,Bacso,Crampin2011,Crampin2024}。Xu--Matveev 的对称类研究 \cite{XuMatveev}、Li--Liu 的纤维实解析高维研究 \cite{LiLiu}、Mao--Zhou 的三维闭流形研究 \cite{MaoZhou} 均值得对照，但各自的假设和目标不能替换本文高维光滑紧闭的假设。本文对亏秩和满秩的展开以及 Fourier 处理，以公开合著稿 \cite{LiMaoZhou} 为数学依据。特别是从局部代数到全局几何的步骤，须对照该稿完整命题；本文的研究过程导读并不取代原证明的所有技术细节。
+
+本专卷已核对早期独立稿、合著展开稿、公开稿和闭稿形式化材料的相互定位。未恢复的是完整逐轮原始探索对话、四十九页 PDF 与同标题 LaTeX 候选的一一版本对应，以及个别想法最初提出者和先后顺序。相应空白没有用虚构的时间线填补。
+
+高维紧闭的核心转折是把 Landsberg 条件转化为固定标签曲率的几何、解析和代数问题，最终通过紧性完成 Berwald 消失。本文将其作为独立成果整理，既不将非紧版本结果混入，也不在高维紧闭之外追加未经核验的维数、正则性或反例主张。
+
+\begin{thebibliography}{99}
+\bibitem{LiMaoZhou} Z. Li, J. Mao and L. Zhou. \emph{Rigidity of Closed Landsberg Manifolds in Higher Dimensions}. arXiv:2611.35968v1, 2026.
+\bibitem{BCS} D. Bao, S.-S. Chern and Z. Shen. \emph{An Introduction to Riemann--Finsler Geometry}. Graduate Texts in Mathematics 200, Springer, 2000.
+\bibitem{Crampin2011} M. Crampin. On Landsberg spaces and the Landsberg--Berwald problem. \emph{Houston Journal of Mathematics}, 37 (2011), 1103--1124.
+\bibitem{Crampin2024} M. Crampin. The current state of play in the Landsberg--Berwald problem. \emph{Extracta Mathematicae}, 39 (2024), 57--95. DOI: 10.17398/2605-5686.39.1.57.
+\bibitem{Shen} Z. Shen. \emph{Publications Mathematicae Debrecen}, 58 (2001), 263--274.
+\bibitem{Szabo} Z. I. Szabó. \emph{Annals of Global Analysis and Geometry}, 35 (2009), 227--230.
+\bibitem{Matveev} V. S. Matveev. \emph{Balkan Journal of Geometry and Its Applications}, 14(2) (2009), 50--52.
+\bibitem{LiLiu} Li and Liu. \emph{Fibrewise Real-Analytic Landsberg Metrics in Dimension at Least Four Are Berwald}. arXiv:2611.05067v1, 2026.
+\bibitem{MaoZhou} J. Mao and L. Zhou. \emph{The rigidity of the closed three-dimensional regular Landsberg metrics}. arXiv:2609.11718v1, 2026.
+\bibitem{Numata} S. Numata. On Landsberg spaces of scalar curvature. \emph{Journal of the Korean Mathematical Society}, 12 (1975), 97--100.
+\bibitem{Matsumoto} M. Matsumoto. \emph{Publications Mathematicae Debrecen}, 64 (2004), 489--500.
+\bibitem{Bacso} S. Bácsó, I. Ilosvay and I. Kis. \emph{Publications Mathematicae Debrecen}, 42 (1993), 139--144.
+\bibitem{XuMatveev} M. Xu and V. S. Matveev. \emph{Canadian Journal of Mathematics}, 74 (2022), 1486--1516.
+\bibitem{Hormander} L. Hörmander. \emph{The Analysis of Linear Partial Differential Operators I}. Springer, 2003.
+\bibitem{Kato} T. Kato. \emph{Perturbation Theory for Linear Operators}. Springer, 1995.
+\end{thebibliography}
+\end{document}

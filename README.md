@@ -16,6 +16,7 @@ Only source/configuration files and build documentation are distributed in the L
 Chinese research notes, with abstracts, tables of contents, derivations, documented successful and unsuccessful routes, source limitations, and references. These are research archives, not replacements for the manuscripts or new formal verification claims.
 
 - [Closed two-dimensional Landsberg counterexample](compact-2d/research-notes.pdf) (35 pages)
+- [Closed-manifold Landsberg–Berwald proof, dimension at least four](closed-high-dimensional/research-notes.pdf) (14 pages), [LaTeX source](closed-high-dimensional/research-notes.tex)
 - [Open-manifold Landsberg–Berwald proof, dimension at least four](open-high-dimensional/research-notes.pdf) (31 pages)
 - [Laugwitz flat-Hessian rigidity, dimension at least four](laugwitz/research-notes.pdf) (20 pages)
  
