@@ -37,4 +37,14 @@ Volumes I–VII comprise 2,340 pages, covering all 647 independent research docu
 
 ## Volume VIII — Early-stage manuscripts, forward completeness, and single-fibre spectral parameters
 
-- [PDF, 259 pages](volume-08.pdf): 255 pages from the earlier research-report collection (the original 22-page guide and 15 independent reports), with a new four-page guide and linked table of contents. Original mathematical text, earlier limitations and bibliographic references are preserved. Further parts of the early collection will follow. The selected revised manuscript and the Lean verification artifacts are separately versioned.
+- [PDF, 259 pages](volume-08.pdf): 255 pages from the earlier research-report collection (the original 22-page guide and 15 independent reports), with a new four-page guide and linked table of contents. Original mathematical text, earlier limitations and bibliographic references are preserved. The selected revised manuscript and the Lean verification artifacts are separately versioned.
+
+## Volume IX — Whole-sphere compatibility families and angular curvature
+
+- [PDF, 228 pages](volume-09.pdf): the complete 217-page whole-sphere manuscript, including its 169 sections, plus an eleven-page guide and linked contents. It preserves the original derivations, corrections, applicability conditions, and references.
+
+## Volume X — Minimal surfaces, spectral branches, global propagation, and early local equations
+
+- [PDF, 325 pages](volume-10.pdf): 319 original pages from 53 independent reports, together with a six-page scholarly guide and linked table of contents. Earlier unsuccessful approaches, the mathematical text, and references are retained.
+
+Volumes VIII–X contain 812 pages in total and preserve the full 791-page early collection, including 69 reports. Together with Volumes I–VII, the archive comprises 3,152 pages. Additional supplementary records are being organized.

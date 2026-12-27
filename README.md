@@ -19,6 +19,6 @@ Chinese research notes, with abstracts, tables of contents, derivations, documen
 - [Closed-manifold Landsberg–Berwald proof, dimension at least four](closed-high-dimensional/research-notes.pdf) (14 pages), [LaTeX source](closed-high-dimensional/research-notes.tex)
 - [Open-manifold Landsberg–Berwald proof, dimension at least four](open-high-dimensional/research-notes.pdf) (31 pages)
 - [Laugwitz flat-Hessian rigidity, dimension at least four](laugwitz/research-notes.pdf) (20 pages)
-- [Open three-dimensional case: multi-volume research notes](open-3d/research-notes/) (Volumes I–VII, 2,340 pages; 647 independent research notes, original collected mathematical text fully covered; the earlier archival Vol. VIII adds 259 pages; further early and supplementary records being organized). The Lean verification is ongoing.
+- [Open three-dimensional case: multi-volume research notes](open-3d/research-notes/) (Volumes I–X, 3,152 pages; Volumes I–VII cover 647 independent research notes; Volumes VIII–X preserve the complete 791-page earlier research-report collection with 69 reports and new guides; supplementary records being organized). The Lean verification is ongoing.
  
 The Laugwitz manuscript and source reproduce the publicly available [arXiv:2612.09426v1](https://arxiv.org/abs/2612.09426v1) as posted, with authors and source contents unchanged. The arXiv submission uses the [arXiv non-exclusive distribution license](https://arxiv.org/licenses/nonexclusive-distrib/1.0/); this archive does not relicense the work.
