@@ -7,4 +7,8 @@ This multi-volume collection archives the research process on the Landsberg–Be
 - [PDF, 423 pages](volume-01.pdf): 419 pages of mathematical text from twelve independent manuscripts, plus a four-page scholarly guide, abstract, linked table of contents and references.
 - [LaTeX source archive](volume-01-latex-source.zip): corresponding source documents and mathematical figure; research date fields removed.
 
+## Volume II — Rank 51 double gradient: angular degeneration and common kernel
+
+- [PDF, 249 pages](volume-02.pdf): 156 independent research notes, with 238 pages of mathematical text, introductory guide, and linked table of contents. Recovered mathematical typography has been corrected against the original text; unsuccessful approaches and original scopes remain.
+
 Further volumes are being organized and will be added here. The selected revised manuscript and the Lean verification artifacts are separately versioned.
