@@ -19,4 +19,8 @@ This multi-volume collection archives the research process on the Landsberg–Be
 
 - [PDF, 322 pages](volume-04.pdf): 100 independent research notes, 314 pages of original mathematical text and an eight-page guide and linked table of contents. The collection preserves original conditions, corrections and the boundary of applicability.
 
+## Volume V — Rank 53 single gradient: slopes, multiple zeros, and higher-degree closure
+
+- [PDF, 381 pages](volume-05.pdf): 100 independent research notes, 367 pages of original mathematical text, six pages of recovered nonduplicate passages from two expanded manuscripts, and an eight-page scholarly guide and linked contents. All mathematical conditions and later corrections are retained.
+
 Further volumes are being organized and will be added here. The selected revised manuscript and the Lean verification artifacts are separately versioned.
