@@ -15,4 +15,8 @@ This multi-volume collection archives the research process on the Landsberg–Be
 
 - [PDF, 364 pages](volume-03.pdf): 107 independent research notes, 356 pages of original mathematical text plus an eight-page guide and linked table of contents. The notes include the corrected and withdrawn routes concerning repeated roots, local obstructions, and actual lifts.
 
+## Volume IV — Rank 53 single gradient: rotation, boundary, and algebraic closure
+
+- [PDF, 322 pages](volume-04.pdf): 100 independent research notes, 314 pages of original mathematical text and an eight-page guide and linked table of contents. The collection preserves original conditions, corrections and the boundary of applicability.
+
 Further volumes are being organized and will be added here. The selected revised manuscript and the Lean verification artifacts are separately versioned.

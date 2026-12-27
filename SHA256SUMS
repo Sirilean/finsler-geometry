@@ -20,11 +20,12 @@ e5848c2109e7def0615ba3d5799db8c8c2bc60bd79802e2ceaf553f89af58b41  ./laugwitz/for
 7163563edfee8f05998ddbc46b5daef1316dbd941edc49842edc78afa4e52d33  ./laugwitz/formalization/LaugwitzOriginalConclusion.lean
 237928f9095a43b6ac94b158e5fef9e92271c173c36642d7e8ca6b021a0d6dc6  ./laugwitz/lean-source.zip
 440b043cc55e09f69c49229a885d4b2575d42282f25924951e874a739809bce9  ./laugwitz/research-notes.pdf
-56861393f64e85c17255495fbd690440f137b5ac2cc0e6c21db844d52c081090  ./open-3d/research-notes/README.md
+efafdac2b15e436e208dd11736e88b10f8e27c81f9bbade3b46fa4391c815005  ./open-3d/research-notes/README.md
 1323668718b97ff97d5186d482fe975cf4c79ef9dff0e476e1a941e61fa6e98f  ./open-3d/research-notes/volume-01-latex-source.zip
 3a2b6fc89bf4107021320ba555acab196db88b4e8d3d309c4ee82bf0dc51dda0  ./open-3d/research-notes/volume-01.pdf
 671b1f65eb249a718ec283b71197d59c4ed4b75f28503f76f1ad812041128c4f  ./open-3d/research-notes/volume-02.pdf
 1c6493d617cd142887af4f42409f9d8b9c6ffa53cbb55e67aa53d28d49583c48  ./open-3d/research-notes/volume-03.pdf
+a516f8911291775fe72b3d3108ab8394b089f152a2f43bb1fcc25aaa505b5cda  ./open-3d/research-notes/volume-04.pdf
 a1935f56246297ea214ff468874d87a0690f5251762ada83a8559a15e0779330  ./open-high-dimensional/arxiv-2612.05320v1.pdf
 be615630fd1e6e05786474951e97b1424380345965c272ffd41d965f7ca0a12e  ./open-high-dimensional/formalization/BUILD.md
 9796b38f5374d9ecc1762814b0425928c2e948c4be469f9815f81f22d0dafa29  ./open-high-dimensional/formalization/NativeOriginalNonclosedGlobalAtlas.lean
@@ -33,4 +34,4 @@ d9a1a4c3028e9ed86d2eeb785bfb24b23ef9fca51e9a01171a324581bfda7c89  ./open-high-di
 a10caff69759b9754301878fb3b811fdb92f87ced7fe7f36d7c670ea0bf93560  ./open-high-dimensional/working-revision-2026-12-04/manuscript.pdf
 90f101ccb8b07c4aa098dff31de07221abf2630260f48aba516abc2fee5f0556  ./open-high-dimensional/working-revision-2026-12-04/manuscript.tex
 373271a26919532d9c167e4187e2a9c6229291520e07c6f19dd99fe53e19c89f  ./open-high-dimensional/working-revision-2026-12-04/README.md
-25c43afa50f0a47651d7dd1b7453b4f6fadfc2a0d90c9ce5661576fe72289abd  ./README.md
+1b9b3ef2d9ebd4056dd2ecef862c98e4419819bfab2d367d240c09a277e201a0  ./README.md
