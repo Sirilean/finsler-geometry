@@ -22,3 +22,11 @@ Chinese research notes, with abstracts, tables of contents, derivations, documen
 - [Open three-dimensional case: multi-volume research notes](open-3d/research-notes/) (Volumes I–XI, 3,251 pages; Volumes I–VII cover 647 independent research notes; Volumes VIII–X preserve the complete 791-page earlier research-report collection with 69 reports and new guides; Vol. XI adds 99 pages of supplementary reports and previously unpublished sections; further supplementary records being organized). The Lean verification is ongoing.
  
 The Laugwitz manuscript and source reproduce the publicly available [arXiv:2612.09426v1](https://arxiv.org/abs/2612.09426v1) as posted, with authors and source contents unchanged. The arXiv submission uses the [arXiv non-exclusive distribution license](https://arxiv.org/licenses/nonexclusive-distrib/1.0/); this archive does not relicense the work.
+
+## Further research articles
+
+- [Non-Zoll Finsler two-spheres of constant flag curvature without Killing fields](open-problems/non-zoll-no-killing/paper.pdf) (15 pages).
+- [Randers rigidity of homogeneous Finsler spheres](open-problems/homogeneous-randers-rigidity/paper.pdf) (15 pages).
+- [Frankel's intersection problem in Finsler geometry](open-problems/frankel-intersection/paper.pdf) (15 pages).
+
+[Article index](open-problems/README.md).
