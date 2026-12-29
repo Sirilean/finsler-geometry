@@ -25,8 +25,8 @@ The Laugwitz manuscript and source reproduce the publicly available [arXiv:2612.
 
 ## Further research articles
 
-- [Non-Zoll Finsler two-spheres of constant flag curvature without Killing fields](open-problems/non-zoll-no-killing/paper.pdf) (15 pages).
+- [Non-Zoll Finsler two-spheres of constant flag curvature without Killing fields](open-problems/non-zoll-no-killing/paper.pdf) (13 pages).
 - [Randers rigidity of homogeneous Finsler spheres](open-problems/homogeneous-randers-rigidity/paper.pdf) (15 pages).
-- [Frankel's intersection problem in Finsler geometry](open-problems/frankel-intersection/paper.pdf) (15 pages).
+- [Frankel's intersection problem in Finsler geometry](open-problems/frankel-intersection/paper.pdf) (16 pages).
 
 [Article index](open-problems/README.md).
