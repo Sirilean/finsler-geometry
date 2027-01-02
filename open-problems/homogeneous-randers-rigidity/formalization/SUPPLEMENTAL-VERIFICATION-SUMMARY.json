@@ -1,0 +1,163 @@
+{
+  "aggregate_import_only_not_independently_compiled": "HomogeneousRanders.OptionalSupplemental",
+  "base_source_manifest_sha256": "493c4a6a14beee5613af58c868d89daa7f08d485430ead52772c2bd733cc868d",
+  "base_verification_summary_sha256": "b27743cf6555f6535ddfd817992811993efc8ab6f6237896ff055c9c8fa3649e",
+  "classification": "source-only-supplementary-release",
+  "external_classical_boundary": "ClassicalBillerLinearModelGoal remains explicitly assumed, not independently proved or added as an axiom.",
+  "modules": {
+    "HomogeneousRanders.OptionalConstantTwoSphereQuotient": {
+      "classification": "actual_supplemental_dual",
+      "dual_receipt_sha256": "69a781572415d6edbe7a369d02cd51101f910618f2b390a27c9751d2b0bdca7a",
+      "endpoint": "HomogeneousRanders.optionalActualHomogeneousConstantTwoSphereQuotientClassification",
+      "import_object_sha256": {
+        "HomogeneousRanders.AbstractActualBillerCoverInput": "6ac02f301c4454ab9674fa0bfafc59baf134946e5eff57c079b15ecc277abc68",
+        "HomogeneousRanders.AbstractActualHomogeneousScalarQuotientClassification": "634f389a8cde9057a0bf9c22a9fc64f336851e5d3d3a5f650e4399d34daf9524",
+        "HomogeneousRanders.AbstractActualSmoothGroupOrbit": "b4f8fe6f3bd8f9d8c555814479d81212e5b9acb47f4cc25811807e096aee8505",
+        "HomogeneousRanders.AbstractActualUniversalSphere": "66e7377be47ac1a4259401a052f7bd9290511c82cb3b6d40f34880d9dd447ca4",
+        "Init": "1385bebe46eb1353b63655ad3a6aec55cb2f27c7cb2b1b6dba6385505b60f640"
+      },
+      "named_audits": [
+        [
+          "HomogeneousRanders.optionalActualConstantBillerStandardPresentation",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.optionalActualConstantCoverCentralizerTransitive",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.optionalTwoSphereNavigationWindZero",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.optionalTwoSphereRoundDeckAlgebra",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.optionalActualHomogeneousConstantTwoSphereQuotientClassification",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ]
+      ],
+      "object_sha256": "d6a81ffc4cb557c54dca4695d9731cc5162f4ecaa40a59a73030cf1a960329ac",
+      "original_source_sha256": "c0060432a889c6cd657f4df3f91db60b624c4f46a502fa44794772b08d424881",
+      "scope": "For an abstract homogeneous smooth Finsler atlas of dimension two with normalized constant flag curvature one and a surjective simply-connected covering, conditional on ClassicalBillerLinearModelGoal: the constructed normalized round sphere has a finite free smooth homogeneous quotient with the actual base homeomorphism and deck matrices in {I,-I}.",
+      "selected_source_sha256": "a0e5b247424658d87d1292914fb3b5aab0da8996f74658624b09946469ddf1fd",
+      "strict_fresh_distinct_current_inodes_verified": true
+    },
+    "HomogeneousRanders.OptionalPositiveWindQuotientClassification": {
+      "classification": "actual_supplemental_dual",
+      "dual_receipt_sha256": "f79dac1e0917b6ed28ceb95810114968f2c6c7e08a9d99819c269bc2fa9a33d8",
+      "endpoint": "HomogeneousRanders.actualPositiveWindQuotientIsometryClassification",
+      "import_object_sha256": {
+        "HomogeneousRanders.ActualNonzeroWindCW": "914b8b0341c5d9b27e46cc1109e435490f5b823027d232339bc2332140263507",
+        "HomogeneousRanders.ActualOrthogonalComplexConjugacy": "2a0d77279d641fa1ed20fc14932587fd6dbe44b4c43f1c017a7c84150864093d",
+        "HomogeneousRanders.OptionalQuotientIsometryEndpoints": "0110ac30009c021a1ba0300a3fa730865af061318a31bcf0161f25805678c99a",
+        "Init": "1385bebe46eb1353b63655ad3a6aec55cb2f27c7cb2b1b6dba6385505b60f640",
+        "Mathlib.Algebra.Group.Subgroup.Finite": "36ecc103d95f757fe4315808c4ab6febd64e9b75a2a020746158de3b7d2c9c34",
+        "Mathlib.LinearAlgebra.Complex.Module": "4a99812f570316fe989167e1d06a99569b6a86b544eeb0ac9d4e3ec9ebad0dca",
+        "Mathlib.RingTheory.RootsOfUnity.Complex": "ce5102dc89db23890deba9f49e2e058e191d9d93ee6153ca5e733d4b96ca1556"
+      },
+      "named_audits": [
+        [
+          "HomogeneousRanders.actualFiniteComplexUnitsSubgroupRoots",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualFiniteComplexUnitsSubgroupSameCard",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualWindComplexEmbedFormula",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualWindComplexEmbedInjective",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualWindCircleEquiv",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualWindCircleSameCardIntertwines",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualDeckMatrixCarrierEquiv",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualDeckIntertwiningCard",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualTangentSupportCongr",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualNavigationBetweenParameterEq",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualCrossNavigationMatrixIsometry",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualPositiveWindQuotientIsometryClassification",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ]
+      ],
+      "object_sha256": "1c9505df6d79e588408199d33b5512b4fb6a84859d9240af6e3616ca3f8fd66a",
+      "original_source_sha256": "fb587123f0beaae82be955a9e915b12e7ad5728f78403fcfe5ceed024401f425",
+      "scope": "For n >= 2, normalized navigation metrics with strictly positive wind speeds below one, skew constant-length winds, finite free smooth deck actions, and Clifford-Wolf deck matrices: quotient local isometry in both directions iff wind speeds and finite deck group orders agree.",
+      "selected_source_sha256": "88274e71bb12afbadd975eace74f9001c359c0e9fb102ad8d17d544f72bcbde9",
+      "strict_fresh_distinct_current_inodes_verified": true
+    },
+    "HomogeneousRanders.OptionalQuotientIsometryEndpoints": {
+      "classification": "actual_supplemental_dual",
+      "dual_receipt_sha256": "504348a57388e84e15f25b6d0da40079c0d3d58504145ee9ec98499057f9838e",
+      "endpoint": "HomogeneousRanders.actualRoundQuotientIsometryClassification",
+      "import_object_sha256": {
+        "HomogeneousRanders.ActualNavigationParameterUnique": "f91c83d92454b91a2291740f31407c6fe93ebad9901f4732296a7076d0bad085",
+        "HomogeneousRanders.ActualQuotientSmoothDescent": "151bd3d966be168dabaa01d4b914a1c7b1f29d361a090ffcdacc606c58f1c73e",
+        "HomogeneousRanders.ActualUniversalQuotientSphereIsometry": "a1d2cb9a5d896a9374cf94997c4b7fbfad8e8655b532e23955f8e182593fa655",
+        "Init": "1385bebe46eb1353b63655ad3a6aec55cb2f27c7cb2b1b6dba6385505b60f640"
+      },
+      "named_audits": [
+        [
+          "HomogeneousRanders.actualQuotientLiftDescendIff",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualDeckIntertwiningMatrixIff",
+          "propext, Classical.choice, Quot.sound"
+        ],
+        [
+          "HomogeneousRanders.actualRoundQuotientIsometryClassification",
+          "propext,\n Classical.choice,\n Quot.sound"
+        ]
+      ],
+      "object_sha256": "0110ac30009c021a1ba0300a3fa730865af061318a31bcf0161f25805678c99a",
+      "original_source_sha256": "084e89e5196fdafb57659b886ca4cead98b9ccc39370dca70d0dc2e097cdd250",
+      "scope": "For n >= 2, finite free genuine smooth round-sphere actions: quotient local isometry in both directions iff the exact orthogonal deck matrix sets are conjugate by an orthogonal matrix.",
+      "selected_source_sha256": "6f1e356980fed0bd7c8cca7572e1ef9b0d6b8e9b6e2834bf819c717784967055",
+      "strict_fresh_distinct_current_inodes_verified": true
+    }
+  },
+  "new_full_lake_build_not_run": true,
+  "original_fixed_targets": 848,
+  "original_support_only_dual": 1,
+  "original_umbrella_untouched": true,
+  "permitted_named_theorem_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "positive_wind_data_helpers": {
+    "actualDeckMatrixCarrierEquiv": "def of identical Equiv type",
+    "actualWindCircleEquiv": "def of identical Equiv type",
+    "included_in_12_named_axiom_audits": true
+  },
+  "positive_wind_exact_mathlib_mirror_modules": 2455,
+  "supplemental_verified_modules": 3
+}

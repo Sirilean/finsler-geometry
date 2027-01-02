@@ -1,0 +1,98 @@
+{
+  "dependency_revisions": {
+    "Cli": "91c18fa62838ad0ab7384c03c9684d99d306e1da",
+    "LeanSearchClient": "99657ad92e23804e279f77ea6dbdeebaa1317b98",
+    "Qq": "dea6a3361fa36d5a13f87333dc506ada582e025c",
+    "aesop": "725ac8cd67acd70a7beaf47c3725e23484c1ef50",
+    "batteries": "8da40b72fece29b7d3fe3d768bac4c8910ce9bee",
+    "importGraph": "d768126816be17600904726ca7976b185786e6b9",
+    "plausible": "dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805",
+    "proofwidgets": "556caed0eadb7901e068131d1be208dd907d07a2"
+  },
+  "lean_executable_sha256": "8fadc3ed92cc9decb94c96ee9c0876e91e03a3a5e69138f32114f02789e2766c",
+  "locally_rebuilt_public_dual": {
+    "Mathlib.RingTheory.RootsOfUnity.Complex": {
+      "current_distinct_inodes_verified": true,
+      "dual_receipt_sha256": "58ee33102d448da596defca75ed305dbe1e77c36a7be61d15396e4b4b3e9cdb0",
+      "flags": [
+        "-j2",
+        "-M3072",
+        "-DwarningAsError=true",
+        "-Dpp.unicode.fun=true",
+        "-DautoImplicit=false",
+        "-DmaxSynthPendingDepth=3"
+      ],
+      "import_object_sha256": {
+        "Init": "1385bebe46eb1353b63655ad3a6aec55cb2f27c7cb2b1b6dba6385505b60f640",
+        "Mathlib.Analysis.SpecialFunctions.Complex.Log": "671b86e64b512f7bbb1f7bc2d500af54d5fc36304014d07fc8b1af9a585ccc6c",
+        "Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots": "6a24cefd70da094f923ac59da01ff6a600b6645ebb4c6cedd4e0c48647775a78",
+        "Mathlib.Tactic.Rify": "265544bc6b3826f85779779bf5d4aa75904875fd877a9992148fe26791d1d0ce"
+      },
+      "object_sha256": "ce5102dc89db23890deba9f49e2e058e191d9d93ee6153ca5e733d4b96ca1556",
+      "source_sha256": "6b6b2edf090ef8184bb7c6cc4988c8076a74b2a4a901897000a084a9873fcad7"
+    },
+    "Mathlib.RingTheory.RootsOfUnity.PrimitiveRoots": {
+      "current_distinct_inodes_verified": true,
+      "dual_receipt_sha256": "2ae823a2eccca0d6b4021ed06ba6c2ffc1fc4b4f986131150db150700341044c",
+      "flags": [
+        "-j2",
+        "-M3072",
+        "-DwarningAsError=true",
+        "-Dpp.unicode.fun=true",
+        "-DautoImplicit=false",
+        "-DmaxSynthPendingDepth=3"
+      ],
+      "import_object_sha256": {
+        "Init": "1385bebe46eb1353b63655ad3a6aec55cb2f27c7cb2b1b6dba6385505b60f640",
+        "Mathlib.Algebra.Group.TypeTags.Finite": "5101aef0d850ea8fd5422fde37d0d29e43bc29929155088a2d24bf0117109ed2",
+        "Mathlib.Data.Nat.Factorization.LCM": "8b66126450ac34c90f9c208130305e88c5ee1ff4a096eef3fed19b3422bee5f6",
+        "Mathlib.RingTheory.RootsOfUnity.Basic": "a75fa963b4831af0ad5338074bd1a2df18b926c669b48e72ad78d9832b8e5770"
+      },
+      "object_sha256": "6a24cefd70da094f923ac59da01ff6a600b6645ebb4c6cedd4e0c48647775a78",
+      "source_sha256": "7212a793a09c138878bf4d3ac611857d13bcb96e01122d7148222a8589577cce"
+    },
+    "Mathlib.Tactic.Qify": {
+      "current_distinct_inodes_verified": true,
+      "dual_receipt_sha256": "1f4e257d806f446d039a79a6c995f79d7e15f3acf37b6f9ca2bcc449761611cd",
+      "flags": [
+        "-j2",
+        "-M3072",
+        "-DwarningAsError=true",
+        "-Dpp.unicode.fun=true",
+        "-DautoImplicit=false",
+        "-DmaxSynthPendingDepth=3"
+      ],
+      "import_object_sha256": {
+        "Init": "1385bebe46eb1353b63655ad3a6aec55cb2f27c7cb2b1b6dba6385505b60f640",
+        "Mathlib.Algebra.Order.Ring.Cast": "b6f8e830da0ded8f57362943edc0fe3be04df4813a9753c34b008afc3985282b",
+        "Mathlib.Data.Int.Cast.Lemmas": "d5a3165e9a2b1e14224c3bd9270a2f443edef372a6f37f7e35970009e1bf78b0",
+        "Mathlib.Data.NNRat.Defs": "8ee1a58e7973e17050783e17576f379004e00d8fa09319536112fd06ce4542f6",
+        "Mathlib.Tactic.Basic": "c388ad8302d899cf0d541dbc8f5e123b53303c08aca6ecad1759d2d8136c64c6",
+        "Mathlib.Tactic.Zify": "9b2cc973d3d3ec552c60ac5a701c33e6f763d308462c9ca44f672b02f0417c3f"
+      },
+      "object_sha256": "e0e6acadf60086a976dfd22e18cfdbbda896eaf3e203f92fcced0644370a44ec",
+      "source_sha256": "524d373ed0bee6b7f2104bd624755081b5fd9d95d1394cd4eb40801dcc33010a"
+    },
+    "Mathlib.Tactic.Rify": {
+      "current_distinct_inodes_verified": true,
+      "dual_receipt_sha256": "9cfba2c8187a7af5a232f7662d65925bc6d79cd14cb322af88a78f5e24c1180c",
+      "flags": [
+        "-j2",
+        "-M3072",
+        "-DwarningAsError=true",
+        "-Dpp.unicode.fun=true",
+        "-DautoImplicit=false",
+        "-DmaxSynthPendingDepth=3"
+      ],
+      "import_object_sha256": {
+        "Init": "1385bebe46eb1353b63655ad3a6aec55cb2f27c7cb2b1b6dba6385505b60f640",
+        "Mathlib.Data.Rat.Cast.Order": "fc59c7bb1977e165cb19d9496d8113213ffbf63ef826efa95450dbf15424c8f9",
+        "Mathlib.Data.Real.Basic": "478dd2568150d38ac061bfdb65b24a71aa79fd0f2dc2cbb45c57ed9ac969bb83",
+        "Mathlib.Tactic.Qify": "e0e6acadf60086a976dfd22e18cfdbbda896eaf3e203f92fcced0644370a44ec"
+      },
+      "object_sha256": "265544bc6b3826f85779779bf5d4aa75904875fd877a9992148fe26791d1d0ce",
+      "source_sha256": "2ceaf9505e5a5359589f0a51720dc931761986f495d235e2673f648768dba4aa"
+    }
+  },
+  "mathlib_revision": "f897ebcf72cd16f89ab4577d0c826cd14afaafc7"
+}
